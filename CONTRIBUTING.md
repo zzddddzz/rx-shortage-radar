@@ -11,6 +11,15 @@ python -m pip install -e .
 python -m unittest discover -s tests
 ```
 
+To check medication grouping in the dashboard, install Google Chrome and run:
+
+```bash
+python -m pip install -r tests/browser/requirements.txt
+python tests/browser/test_grouping.py
+```
+
+The browser test uses synthetic records and serves the dashboard files locally through Playwright.
+
 Run the dashboard locally:
 
 ```bash
