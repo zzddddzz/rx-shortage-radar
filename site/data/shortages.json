@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:28:26+00:00",
+  "generated_at": "2026-12-02T09:27:52+00:00",
   "records": [
     {
       "brand_names": [
@@ -1843,7 +1843,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -1901,7 +1901,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -1959,7 +1959,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -2017,7 +2017,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -2075,7 +2075,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -2133,7 +2133,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -3214,7 +3214,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -3266,7 +3266,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -3318,7 +3318,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -3370,7 +3370,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -3422,7 +3422,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -3847,7 +3847,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -3912,7 +3912,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -4042,7 +4042,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -4107,7 +4107,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -4172,7 +4172,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -4237,7 +4237,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -4745,7 +4745,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
+      ],
       "company_name": "Granules Pharmaceuticals Inc.",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -4753,16 +4755,46 @@
       "id": "5b06b94d5d3a249e",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "70010-111-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "70010-111-01",
+        "70010-111-03",
+        "70010-112-01",
+        "70010-112-03",
+        "70010-113-01",
+        "70010-113-03",
+        "70010-114-01",
+        "70010-114-03",
+        "70010-115-01",
+        "70010-115-03",
+        "70010-116-01",
+        "70010-116-03",
+        "70010-117-01",
+        "70010-117-03"
+      ],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 1.25 mg; 1.25 mg; 1.25 mg; 1.25 mg (NDC 70010-111-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "70010-111",
+        "70010-112",
+        "70010-113",
+        "70010-114",
+        "70010-115",
+        "70010-116",
+        "70010-117"
+      ],
       "related_info": "Estimated recovery: November 2026",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 70010 111 01 granules pharmaceuticals inc estimated recovery november 2026 70010 111 01 psychiatry",
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 70010 111 01 granules pharmaceuticals inc estimated recovery november 2026 70010 111 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 70010 111 70010 112 70010 113 70010 114 70010 115 70010 116 70010 117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "DEXTROAMPHETAMINE SACCHARATE",
+        "AMPHETAMINE ASPARTATE MONOHYDRATE",
+        "DEXTROAMPHETAMINE SULFATE",
+        "AMPHETAMINE SULFATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4770,7 +4802,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
+      ],
       "company_name": "Granules Pharmaceuticals Inc.",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -4778,16 +4812,46 @@
       "id": "e33af72453f88f6d",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "70010-112-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "70010-111-01",
+        "70010-111-03",
+        "70010-112-01",
+        "70010-112-03",
+        "70010-113-01",
+        "70010-113-03",
+        "70010-114-01",
+        "70010-114-03",
+        "70010-115-01",
+        "70010-115-03",
+        "70010-116-01",
+        "70010-116-03",
+        "70010-117-01",
+        "70010-117-03"
+      ],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 1.875 mg; 1.875 mg; 1.875 mg; 1.875 mg (NDC 70010-112-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "70010-112",
+        "70010-111",
+        "70010-113",
+        "70010-114",
+        "70010-115",
+        "70010-116",
+        "70010-117"
+      ],
       "related_info": "Estimated recovery: December 2026",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 70010 112 01 granules pharmaceuticals inc estimated recovery december 2026 70010 112 01 psychiatry",
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 70010 112 01 granules pharmaceuticals inc estimated recovery december 2026 70010 112 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 70010 112 70010 111 70010 113 70010 114 70010 115 70010 116 70010 117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "DEXTROAMPHETAMINE SACCHARATE",
+        "AMPHETAMINE ASPARTATE MONOHYDRATE",
+        "DEXTROAMPHETAMINE SULFATE",
+        "AMPHETAMINE SULFATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4795,7 +4859,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
+      ],
       "company_name": "Granules Pharmaceuticals Inc.",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -4803,16 +4869,46 @@
       "id": "ba6688a3b4a799ce",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "70010-113-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "70010-111-01",
+        "70010-111-03",
+        "70010-112-01",
+        "70010-112-03",
+        "70010-113-01",
+        "70010-113-03",
+        "70010-114-01",
+        "70010-114-03",
+        "70010-115-01",
+        "70010-115-03",
+        "70010-116-01",
+        "70010-116-03",
+        "70010-117-01",
+        "70010-117-03"
+      ],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 2.5 mg; 2.5 mg; 2.5 mg; 2.5 mg (NDC 70010-113-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "70010-113",
+        "70010-111",
+        "70010-112",
+        "70010-114",
+        "70010-115",
+        "70010-116",
+        "70010-117"
+      ],
       "related_info": "Estimated recovery: November 2026",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 70010 113 01 granules pharmaceuticals inc estimated recovery november 2026 70010 113 01 psychiatry",
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 70010 113 01 granules pharmaceuticals inc estimated recovery november 2026 70010 113 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 70010 113 70010 111 70010 112 70010 114 70010 115 70010 116 70010 117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "DEXTROAMPHETAMINE SACCHARATE",
+        "AMPHETAMINE ASPARTATE MONOHYDRATE",
+        "DEXTROAMPHETAMINE SULFATE",
+        "AMPHETAMINE SULFATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4820,7 +4916,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
+      ],
       "company_name": "Granules Pharmaceuticals Inc.",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -4828,16 +4926,46 @@
       "id": "65e2a936db3dd59c",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "70010-114-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "70010-111-01",
+        "70010-111-03",
+        "70010-112-01",
+        "70010-112-03",
+        "70010-113-01",
+        "70010-113-03",
+        "70010-114-01",
+        "70010-114-03",
+        "70010-115-01",
+        "70010-115-03",
+        "70010-116-01",
+        "70010-116-03",
+        "70010-117-01",
+        "70010-117-03"
+      ],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 3.125 mg; 3.125 mg; 3.125 mg; 3.125 mg (NDC 70010-114-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "70010-114",
+        "70010-111",
+        "70010-112",
+        "70010-113",
+        "70010-115",
+        "70010-116",
+        "70010-117"
+      ],
       "related_info": "Estimated recovery: December 2026",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 125 mg 3 125 mg 3 125 mg 3 125 mg ndc 70010 114 01 granules pharmaceuticals inc estimated recovery december 2026 70010 114 01 psychiatry",
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 125 mg 3 125 mg 3 125 mg 3 125 mg ndc 70010 114 01 granules pharmaceuticals inc estimated recovery december 2026 70010 114 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 70010 114 70010 111 70010 112 70010 113 70010 115 70010 116 70010 117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "DEXTROAMPHETAMINE SACCHARATE",
+        "AMPHETAMINE ASPARTATE MONOHYDRATE",
+        "DEXTROAMPHETAMINE SULFATE",
+        "AMPHETAMINE SULFATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4845,7 +4973,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
+      ],
       "company_name": "Granules Pharmaceuticals Inc.",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -4853,16 +4983,46 @@
       "id": "5d8121d9ec993eea",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "70010-115-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "70010-111-01",
+        "70010-111-03",
+        "70010-112-01",
+        "70010-112-03",
+        "70010-113-01",
+        "70010-113-03",
+        "70010-114-01",
+        "70010-114-03",
+        "70010-115-01",
+        "70010-115-03",
+        "70010-116-01",
+        "70010-116-03",
+        "70010-117-01",
+        "70010-117-03"
+      ],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 3.75 mg; 3.75 mg; 3.75 mg; 3.75 mg (NDC 70010-115-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "70010-115",
+        "70010-111",
+        "70010-112",
+        "70010-113",
+        "70010-114",
+        "70010-116",
+        "70010-117"
+      ],
       "related_info": "Estimated recovery: November 2026",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 70010 115 01 granules pharmaceuticals inc estimated recovery november 2026 70010 115 01 psychiatry",
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 70010 115 01 granules pharmaceuticals inc estimated recovery november 2026 70010 115 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 70010 115 70010 111 70010 112 70010 113 70010 114 70010 116 70010 117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "DEXTROAMPHETAMINE SACCHARATE",
+        "AMPHETAMINE ASPARTATE MONOHYDRATE",
+        "DEXTROAMPHETAMINE SULFATE",
+        "AMPHETAMINE SULFATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4870,7 +5030,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
+      ],
       "company_name": "Granules Pharmaceuticals Inc.",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -4878,16 +5040,46 @@
       "id": "f33ebf173c76ebc4",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "70010-116-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "70010-111-01",
+        "70010-111-03",
+        "70010-112-01",
+        "70010-112-03",
+        "70010-113-01",
+        "70010-113-03",
+        "70010-114-01",
+        "70010-114-03",
+        "70010-115-01",
+        "70010-115-03",
+        "70010-116-01",
+        "70010-116-03",
+        "70010-117-01",
+        "70010-117-03"
+      ],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 5 mg; 5 mg; 5 mg; 5 mg (NDC 70010-116-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "70010-116",
+        "70010-111",
+        "70010-112",
+        "70010-113",
+        "70010-114",
+        "70010-115",
+        "70010-117"
+      ],
       "related_info": "Estimated recovery: November 2026",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 70010 116 01 granules pharmaceuticals inc estimated recovery november 2026 70010 116 01 psychiatry",
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 70010 116 01 granules pharmaceuticals inc estimated recovery november 2026 70010 116 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 70010 116 70010 111 70010 112 70010 113 70010 114 70010 115 70010 117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "DEXTROAMPHETAMINE SACCHARATE",
+        "AMPHETAMINE ASPARTATE MONOHYDRATE",
+        "DEXTROAMPHETAMINE SULFATE",
+        "AMPHETAMINE SULFATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4895,7 +5087,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
+      ],
       "company_name": "Granules Pharmaceuticals Inc.",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -4903,16 +5097,46 @@
       "id": "39a809b02a4c663b",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "70010-117-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "70010-111-01",
+        "70010-111-03",
+        "70010-112-01",
+        "70010-112-03",
+        "70010-113-01",
+        "70010-113-03",
+        "70010-114-01",
+        "70010-114-03",
+        "70010-115-01",
+        "70010-115-03",
+        "70010-116-01",
+        "70010-116-03",
+        "70010-117-01",
+        "70010-117-03"
+      ],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 7.5 mg; 7.5 mg; 7.5 mg; 7.5 mg (NDC 70010-117-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "70010-117",
+        "70010-111",
+        "70010-112",
+        "70010-113",
+        "70010-114",
+        "70010-115",
+        "70010-116"
+      ],
       "related_info": "Estimated recovery: November 2026",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 70010 117 01 granules pharmaceuticals inc estimated recovery november 2026 70010 117 01 psychiatry",
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 70010 117 01 granules pharmaceuticals inc estimated recovery november 2026 70010 117 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 70010 117 70010 111 70010 112 70010 113 70010 114 70010 115 70010 116",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "AMPHETAMINE ASPARTATE MONOHYDRATE",
+        "DEXTROAMPHETAMINE SULFATE",
+        "AMPHETAMINE SULFATE",
+        "DEXTROAMPHETAMINE SACCHARATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4971,7 +5195,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -5026,7 +5250,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -5081,7 +5305,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -5136,7 +5360,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -5191,7 +5415,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -5222,7 +5446,7 @@
         "0409-4910",
         "0409-4911"
       ],
-      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery: February 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -5231,7 +5455,7 @@
         "1190551",
         "1190552"
       ],
-      "search_text": "atropine sulfate injection current injection atropine sulfate injection 1 mg 10 ml 0 1 mg ml syringes ndc 0409 1630 10 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 1630 10 atropine sulfate 1190546 1190551 1190552 anesthesia neurology pediatric 0409 1630 0409 9630 0409 4910 0409 4911",
+      "search_text": "atropine sulfate injection current injection atropine sulfate injection 1 mg 10 ml 0 1 mg ml syringes ndc 0409 1630 10 hospira inc a pfizer company next delivery february 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 1630 10 atropine sulfate 1190546 1190551 1190552 anesthesia neurology pediatric 0409 1630 0409 9630 0409 4910 0409 4911",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5242,7 +5466,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-09",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -5273,7 +5497,7 @@
         "0409-4910",
         "0409-4911"
       ],
-      "related_info": "",
+      "related_info": "Next Delivery: May 2027; Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -5282,7 +5506,7 @@
         "1190551",
         "1190552"
       ],
-      "search_text": "atropine sulfate injection current injection atropine sulfate injection 0 25 mg 5 ml 0 05 mg ml syringes ndc 0409 9630 05 hospira inc a pfizer company 0409 9630 05 atropine sulfate 1190546 1190551 1190552 anesthesia neurology pediatric 0409 9630 0409 1630 0409 4910 0409 4911",
+      "search_text": "atropine sulfate injection current injection atropine sulfate injection 0 25 mg 5 ml 0 05 mg ml syringes ndc 0409 9630 05 hospira inc a pfizer company next delivery may 2027 estimated recovery june 2027 shortage per manufacturer manufacturing delay 0409 9630 05 atropine sulfate 1190546 1190551 1190552 anesthesia neurology pediatric 0409 9630 0409 1630 0409 4910 0409 4911",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5293,8 +5517,8 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-09",
-      "update_type": "Reverified"
+      "update_date": "2026-11-30",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -5337,7 +5561,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -5381,8 +5605,8 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-01",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -5471,7 +5695,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-10-17",
+      "update_date": "2026-11-16",
       "update_type": "Reverified"
     },
     {
@@ -5565,7 +5789,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-10-17",
+      "update_date": "2026-11-16",
       "update_type": "Reverified"
     },
     {
@@ -5587,7 +5811,7 @@
       "product_ndcs": [
         "16729-512"
       ],
-      "related_info": "Estimated recovery: TBD",
+      "related_info": "Discontinuation of the manufacture of the drug",
       "routes": [
         "ENDOTRACHEAL",
         "INTRAMEDULLARY",
@@ -5598,7 +5822,7 @@
       "rxcuis": [
         "1190776"
       ],
-      "search_text": "atropine sulfate injection current injection atropine sulfate injection 4 mg 1 ml ndc 16729 512 43 accord healthcare inc estimated recovery tbd 16729 512 43 atropine sulfate 1190776 anesthesia neurology pediatric 16729 512",
+      "search_text": "atropine sulfate injection current injection atropine sulfate injection 4 mg 1 ml ndc 16729 512 43 accord healthcare inc discontinuation of the manufacture of the drug 16729 512 43 atropine sulfate 1190776 anesthesia neurology pediatric 16729 512",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5609,8 +5833,8 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-10-03",
-      "update_type": "Reverified"
+      "update_date": "2026-11-16",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -5655,8 +5879,8 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-02",
-      "update_type": "Revised"
+      "update_date": "2026-11-16",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [],
@@ -5703,7 +5927,7 @@
       "product_ndcs": [
         "63323-580"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Next release December 2026. Check wholesalers for inventory.",
       "routes": [
         "ENDOTRACHEAL",
         "INTRAMEDULLARY",
@@ -5714,7 +5938,7 @@
       "rxcuis": [
         "1190776"
       ],
-      "search_text": "atropine sulfate injection current injection atropine sulfate injection 4 mg 1 ml ndc 63323 580 20 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 580 20 atropine sulfate 1190776 anesthesia neurology pediatric 63323 580",
+      "search_text": "atropine sulfate injection current injection atropine sulfate injection 4 mg 1 ml ndc 63323 580 20 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 580 20 atropine sulfate 1190776 anesthesia neurology pediatric 63323 580",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5725,7 +5949,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-11-18",
       "update_type": "Revised"
     },
     {
@@ -5765,7 +5989,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -6050,7 +6274,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -6127,7 +6351,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -6405,7 +6629,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -6495,7 +6719,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -6585,7 +6809,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -6671,7 +6895,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -6757,7 +6981,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -6844,7 +7068,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -6931,7 +7155,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7016,7 +7240,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7102,7 +7326,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7188,7 +7412,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7274,7 +7498,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7376,7 +7600,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7419,7 +7643,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -7462,7 +7686,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7563,7 +7787,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7664,7 +7888,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7767,7 +7991,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7805,7 +8029,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -7907,7 +8131,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -8010,7 +8234,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -10291,7 +10515,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -10395,7 +10619,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -10499,7 +10723,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -10602,7 +10826,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -10705,7 +10929,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -10807,7 +11031,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -10908,7 +11132,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -10972,7 +11196,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -11037,7 +11261,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -11103,7 +11327,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -11166,7 +11390,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -11231,7 +11455,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -11320,7 +11544,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -11409,7 +11633,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -11496,7 +11720,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -11584,7 +11808,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -11672,7 +11896,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -11758,7 +11982,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -12506,7 +12730,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -16223,7 +16447,7 @@
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16251,7 +16475,7 @@
         "1718909",
         "1718910"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml 4 mcg ml ndc 0409 0155 02 pfizer inc 0409 0155 02 precedex 1718906 1718907 1718909 1718910 anesthesia 0409 0155 0409 4596",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml 4 mcg ml ndc 0409 0155 02 hospira inc a pfizer company 0409 0155 02 precedex 1718906 1718907 1718909 1718910 anesthesia 0409 0155 0409 4596",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16260,14 +16484,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16304,7 +16528,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml 4 mcg ml ndc 0409 1174 10 pfizer inc 0409 1174 10 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1174 0409 1454 0409 3301 0409 2815",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml 4 mcg ml ndc 0409 1174 10 hospira inc a pfizer company 0409 1174 10 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1174 0409 1454 0409 3301 0409 2815",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16313,14 +16537,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16372,7 +16596,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 1000 mcg 250 ml single dose glass bottle ndc 0409 1434 01 pfizer inc 0409 1434 01 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1434 0409 1660 0409 1638 0409 1596 0409 7838 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 1000 mcg 250 ml single dose glass bottle ndc 0409 1434 01 hospira inc a pfizer company 0409 1434 01 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1434 0409 1660 0409 1638 0409 1596 0409 7838 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16381,14 +16605,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16425,7 +16649,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml 4 mcg ml ndc 0409 1454 20 pfizer inc 0409 1454 20 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1454 0409 3301 0409 1174 0409 2815",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml 4 mcg ml ndc 0409 1454 20 hospira inc a pfizer company 0409 1454 20 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1454 0409 3301 0409 1174 0409 2815",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16434,14 +16658,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16493,7 +16717,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml 4 mcg ml ndc 0409 1596 10 pfizer inc 0409 1596 10 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1596 0409 1660 0409 1638 0409 1434 0409 7838 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml 4 mcg ml ndc 0409 1596 10 hospira inc a pfizer company 0409 1596 10 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1596 0409 1660 0409 1638 0409 1434 0409 7838 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16502,14 +16726,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16561,7 +16785,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 2 ml 100 mcg ml ndc 0409 1638 02 pfizer inc next delivery february 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 1638 02 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1638 0409 1660 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 2 ml 100 mcg ml ndc 0409 1638 02 hospira inc a pfizer company next delivery february 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 1638 02 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1638 0409 1660 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16570,14 +16794,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16629,7 +16853,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 80 mcg 20 ml 4 mcg ml ndc 0409 1660 20 pfizer inc next delivery november 2026 estimated recovery december 2026 0409 1660 20 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 80 mcg 20 ml 4 mcg ml ndc 0409 1660 20 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 0409 1660 20 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16638,14 +16862,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16697,7 +16921,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml 4 mcg ml ndc 0409 1660 50 pfizer inc 0409 1660 50 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml 4 mcg ml ndc 0409 1660 50 hospira inc a pfizer company 0409 1660 50 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16706,14 +16930,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16750,7 +16974,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 1000 mcg 250 ml glass bottle novaplus ndc 0409 2815 01 pfizer inc 0409 2815 01 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 2815 0409 1454 0409 3301 0409 1174",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 1000 mcg 250 ml glass bottle novaplus ndc 0409 2815 01 hospira inc a pfizer company 0409 2815 01 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 2815 0409 1454 0409 3301 0409 1174",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16759,14 +16983,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16803,7 +17027,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 80 mcg 20 ml 4 mcg ml ndc 0409 3301 10 pfizer inc 0409 3301 10 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 3301 0409 1454 0409 1174 0409 2815",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 80 mcg 20 ml 4 mcg ml ndc 0409 3301 10 hospira inc a pfizer company 0409 3301 10 precedex 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 3301 0409 1454 0409 1174 0409 2815",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16812,14 +17036,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16847,7 +17071,7 @@
         "1718909",
         "1718910"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml 4 mcg ml ndc 0409 4596 20 pfizer inc 0409 4596 20 precedex 1718906 1718907 1718909 1718910 anesthesia 0409 4596 0409 0155",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml 4 mcg ml ndc 0409 4596 20 hospira inc a pfizer company 0409 4596 20 precedex 1718906 1718907 1718909 1718910 anesthesia 0409 4596 0409 0155",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16856,14 +17080,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16915,7 +17139,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml ndc 0409 7838 24 pfizer inc 0409 7838 24 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 7838 0409 1660 0409 1638 0409 1434 0409 1596 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 50 ml ndc 0409 7838 24 hospira inc a pfizer company 0409 7838 24 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 7838 0409 1660 0409 1638 0409 1434 0409 1596 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16924,14 +17148,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16983,7 +17207,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml ndc 0409 7853 24 pfizer inc 0409 7853 24 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 7853 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 400 mcg 100 ml ndc 0409 7853 24 hospira inc a pfizer company 0409 7853 24 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 7853 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16992,14 +17216,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -17051,7 +17275,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 1000 mcg 250 ml ndc 0409 7875 12 pfizer inc 0409 7875 12 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 7875 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 1000 mcg 250 ml ndc 0409 7875 12 hospira inc a pfizer company 0409 7875 12 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 7875 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -17060,7 +17284,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -17227,7 +17451,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-09-15",
+      "update_date": "2026-11-16",
       "update_type": "Reverified"
     },
     {
@@ -17252,7 +17476,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-09-15",
+      "update_date": "2026-11-16",
       "update_type": "Reverified"
     },
     {
@@ -17295,7 +17519,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -17338,7 +17562,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -17381,7 +17605,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -21436,7 +21660,7 @@
         "0409-6648",
         "0409-7517"
       ],
-      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -21444,7 +21668,7 @@
         "727517",
         "1795514"
       ],
-      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 6648 02 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 6648 02 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 6648 0409 7517",
+      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 6648 02 hospira inc a pfizer company 0409 6648 02 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 6648 0409 7517",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -21455,7 +21679,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-09",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -21480,7 +21704,7 @@
         "0409-7517",
         "0409-6648"
       ],
-      "related_info": "Next Delivery: November 2026; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -21488,7 +21712,7 @@
         "727517",
         "1795514"
       ],
-      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 7517 16 hospira inc a pfizer company next delivery november 2026 estimated recovery september 2027 shortage per manufacturer manufacturing delay 0409 7517 16 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 7517 0409 6648",
+      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 7517 16 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 7517 16 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 7517 0409 6648",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -21499,7 +21723,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-09",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -21893,7 +22117,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -21941,7 +22165,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -21989,7 +22213,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -22032,7 +22256,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -22075,7 +22299,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -22118,7 +22342,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -22158,7 +22382,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -22497,7 +22721,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -22548,7 +22772,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -22641,7 +22865,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -22721,7 +22945,7 @@
       "therapeutic_categories": [
         "Ophthalmology"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -22798,7 +23022,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -22876,8 +23100,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
-      "update_type": "Revised"
+      "update_date": "2026-11-30",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -22954,7 +23178,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -23032,7 +23256,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -23110,7 +23334,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -23190,7 +23414,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -23268,7 +23492,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -23346,7 +23570,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -23424,7 +23648,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -23504,7 +23728,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -25473,7 +25697,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-09",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -25516,7 +25740,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -26078,7 +26302,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -26138,7 +26362,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -26198,7 +26422,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -26258,7 +26482,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -26318,7 +26542,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -26378,7 +26602,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -27393,7 +27617,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -28006,7 +28230,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FUROSEMIDE"
+      ],
       "company_name": "Baxter Healthcare",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -28014,16 +28240,34 @@
       "id": "6e41095098ca7326",
       "initial_posting_date": "2020-04-07",
       "package_ndc": "36000-282-25",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "36000-063-05",
+        "36000-064-05",
+        "36000-065-05",
+        "36000-282-25",
+        "36000-283-25",
+        "36000-284-25"
+      ],
       "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 36000-282-25)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "36000-282",
+        "36000-063",
+        "36000-064",
+        "36000-065",
+        "36000-283",
+        "36000-284"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 282 25 baxter healthcare 36000 282 25 cardiovascular",
+      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 282 25 baxter healthcare 36000 282 25 furosemide cardiovascular 36000 282 36000 063 36000 064 36000 065 36000 283 36000 284",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FUROSEMIDE"
+      ],
       "therapeutic_categories": [
         "Cardiovascular"
       ],
@@ -28031,7 +28275,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FUROSEMIDE"
+      ],
       "company_name": "Baxter Healthcare",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -28039,16 +28285,34 @@
       "id": "baf505459fd7a36f",
       "initial_posting_date": "2020-04-07",
       "package_ndc": "36000-283-25",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "36000-063-05",
+        "36000-064-05",
+        "36000-065-05",
+        "36000-282-25",
+        "36000-283-25",
+        "36000-284-25"
+      ],
       "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 36000-283-25)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "36000-283",
+        "36000-063",
+        "36000-064",
+        "36000-065",
+        "36000-282",
+        "36000-284"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 283 25 baxter healthcare 36000 283 25 cardiovascular",
+      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 283 25 baxter healthcare 36000 283 25 furosemide cardiovascular 36000 283 36000 063 36000 064 36000 065 36000 282 36000 284",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FUROSEMIDE"
+      ],
       "therapeutic_categories": [
         "Cardiovascular"
       ],
@@ -28056,7 +28320,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FUROSEMIDE"
+      ],
       "company_name": "Baxter Healthcare",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -28064,16 +28330,34 @@
       "id": "86e5fd9dbcd84b43",
       "initial_posting_date": "2020-04-07",
       "package_ndc": "36000-284-25",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "36000-063-05",
+        "36000-064-05",
+        "36000-065-05",
+        "36000-282-25",
+        "36000-283-25",
+        "36000-284-25"
+      ],
       "presentation": "Furosemide, Injection, 10 mg/1 mL (NDC 36000-284-25)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "36000-284",
+        "36000-063",
+        "36000-064",
+        "36000-065",
+        "36000-282",
+        "36000-283"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 284 25 baxter healthcare 36000 284 25 cardiovascular",
+      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 284 25 baxter healthcare 36000 284 25 furosemide cardiovascular 36000 284 36000 063 36000 064 36000 065 36000 282 36000 283",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FUROSEMIDE"
+      ],
       "therapeutic_categories": [
         "Cardiovascular"
       ],
@@ -28895,7 +29179,7 @@
       "therapeutic_categories": [
         "Hematology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -28939,7 +29223,7 @@
       "therapeutic_categories": [
         "Hematology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -29099,7 +29383,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -29177,7 +29461,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -29243,7 +29527,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -29321,7 +29605,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -29399,7 +29683,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -29453,7 +29737,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -29498,7 +29782,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -29543,7 +29827,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -29588,7 +29872,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -29654,7 +29938,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -29708,7 +29992,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -29866,7 +30150,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -30452,7 +30736,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-12-01",
       "update_type": "Revised"
     },
     {
@@ -31047,7 +31331,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -31096,7 +31380,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -32482,7 +32766,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -32524,7 +32808,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -32623,7 +32907,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -32722,7 +33006,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -32821,7 +33105,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -32920,7 +33204,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33019,7 +33303,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33118,7 +33402,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33219,7 +33503,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33320,7 +33604,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -33421,7 +33705,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33465,7 +33749,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33566,7 +33850,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33667,7 +33951,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -33768,7 +34052,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -33811,7 +34095,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -38867,7 +39151,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -38922,7 +39206,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -38977,7 +39261,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -39032,7 +39316,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -39087,7 +39371,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -39142,7 +39426,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -39197,7 +39481,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -41334,7 +41618,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -41420,7 +41704,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -41506,7 +41790,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -41592,7 +41876,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -41678,7 +41962,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -41764,7 +42048,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -41850,7 +42134,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -43456,7 +43740,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -43542,7 +43826,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -43628,7 +43912,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -43714,7 +43998,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -43800,7 +44084,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -43886,7 +44170,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -44241,7 +44525,7 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -44814,7 +45098,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -44884,7 +45168,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -44954,7 +45238,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -45236,8 +45520,8 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-16",
-      "update_type": "Revised"
+      "update_date": "2026-12-01",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -45330,8 +45614,8 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-16",
-      "update_type": "Revised"
+      "update_date": "2026-12-01",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -45465,7 +45749,7 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -45510,7 +45794,7 @@
         "Oncology",
         "Rheumatology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -45557,7 +45841,7 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -45604,7 +45888,7 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -45652,7 +45936,7 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -45700,7 +45984,7 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -46641,7 +46925,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -46733,7 +47017,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -47696,7 +47980,7 @@
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -47733,7 +48017,7 @@
         "1358617",
         "1358619"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 20 mg 1 ml ndc 0009 0274 01 pfizer inc 0009 0274 01 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0274 0009 0280 0009 0306",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 20 mg 1 ml ndc 0009 0274 01 hospira inc a pfizer company 0009 0274 01 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0274 0009 0280 0009 0306",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -47742,14 +48026,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -47786,7 +48070,7 @@
         "1358617",
         "1358619"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 02 pfizer inc limited supply available next delivery november 2026 estimated recovery december 2026 0009 0280 02 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 02 hospira inc a pfizer company limited supply available next delivery november 2026 estimated recovery december 2026 0009 0280 02 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -47795,14 +48079,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -47839,7 +48123,7 @@
         "1358617",
         "1358619"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 03 pfizer inc limited supply available next delivery and estimated recovery december 2026 0009 0280 03 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 03 hospira inc a pfizer company limited supply available next delivery and estimated recovery december 2026 0009 0280 03 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -47848,14 +48132,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -47892,7 +48176,7 @@
         "1358617",
         "1358619"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 51 pfizer inc limited supply available next delivery and estimated recovery december 2026 0009 0280 51 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 51 hospira inc a pfizer company limited supply available next delivery and estimated recovery december 2026 0009 0280 51 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -47901,14 +48185,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -47945,7 +48229,7 @@
         "1358617",
         "1358619"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 52 pfizer inc next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0009 0280 52 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 0280 52 hospira inc a pfizer company next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0009 0280 52 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0280 0009 0274 0009 0306",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -47954,14 +48238,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -47998,7 +48282,7 @@
         "1358617",
         "1358619"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 0306 02 pfizer inc 0009 0306 02 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0306 0009 0274 0009 0280",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 0306 02 hospira inc a pfizer company 0009 0306 02 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0306 0009 0274 0009 0280",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48007,14 +48291,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -48051,7 +48335,7 @@
         "1358617",
         "1358619"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 0306 12 pfizer inc 0009 0306 12 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0306 0009 0274 0009 0280",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 0306 12 hospira inc a pfizer company 0009 0306 12 depo medrol 1358510 1358512 1358610 1358612 1358617 1358619 rheumatology 0009 0306 0009 0274 0009 0280",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48060,14 +48344,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -48103,7 +48387,7 @@
         "1743855",
         "1743856"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 01 pfizer inc limited supply available next delivery february 2027 estimated recovery march 2027 0009 3073 01 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 01 hospira inc a pfizer company limited supply available next delivery february 2027 estimated recovery march 2027 0009 3073 01 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48112,14 +48396,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -48155,7 +48439,7 @@
         "1743855",
         "1743856"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 03 pfizer inc limited supply available next delivery november 2026 estimated recovery march 2027 0009 3073 03 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 03 hospira inc a pfizer company limited supply available next delivery november 2026 estimated recovery march 2027 0009 3073 03 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48164,14 +48448,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -48207,7 +48491,7 @@
         "1743855",
         "1743856"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 22 pfizer inc 0009 3073 22 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 22 hospira inc a pfizer company 0009 3073 22 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48216,14 +48500,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
-      "update_type": "Revised"
+      "update_date": "2026-11-30",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -48259,7 +48543,7 @@
         "1743855",
         "1743856"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 23 pfizer inc 0009 3073 23 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 40 mg 1 ml ndc 0009 3073 23 hospira inc a pfizer company 0009 3073 23 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3073 0009 3475",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48268,14 +48552,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
-      "update_type": "Revised"
+      "update_date": "2026-11-30",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -48306,7 +48590,7 @@
         "1743855",
         "1743856"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 3475 01 pfizer inc limited supply available next delivery and estimated recovery december 2026 0009 3475 01 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3475 0009 3073",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 3475 01 hospira inc a pfizer company limited supply available next delivery and estimated recovery december 2026 0009 3475 01 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3475 0009 3073",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48315,14 +48599,14 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "DEPO-MEDROL"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Methylprednisolone Acetate Injection",
@@ -48353,7 +48637,7 @@
         "1743855",
         "1743856"
       ],
-      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 3475 03 pfizer inc limited supply available next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0009 3475 03 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3475 0009 3073",
+      "search_text": "methylprednisolone acetate injection current injection depo medrol injection 80 mg 1 ml ndc 0009 3475 03 hospira inc a pfizer company limited supply available next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0009 3475 03 depo medrol 1743779 1743781 1743855 1743856 rheumatology 0009 3475 0009 3073",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -48362,7 +48646,7 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -48522,7 +48806,7 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -48996,7 +49280,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -49055,7 +49339,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -49114,7 +49398,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -49173,7 +49457,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -49232,8 +49516,8 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
-      "update_type": "Revised"
+      "update_date": "2026-11-30",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -49291,7 +49575,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -49350,7 +49634,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -49409,7 +49693,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -49455,7 +49739,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -49501,7 +49785,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -49547,7 +49831,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -50578,7 +50862,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -50639,7 +50923,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -50700,7 +50984,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -50725,7 +51009,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -50765,7 +51049,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -50805,7 +51089,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -50849,7 +51133,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -50893,7 +51177,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -51760,7 +52044,7 @@
       "brand_names": [
         "BICILLIN L-A"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Penicillin G Benzathine Injection",
@@ -51793,7 +52077,7 @@
         "731570",
         "731571"
       ],
-      "search_text": "penicillin g benzathine injection current injection bicillin l a injection 600000 iu 1 ml ndc 60793 700 10 pfizer inc next delivery october 2027 estimated recovery december 2027 shortage per manufacturer manufacturing delay 60793 700 10 bicillin l a 731564 731566 731567 731568 731570 731571 anti infective 60793 700 60793 701 60793 702",
+      "search_text": "penicillin g benzathine injection current injection bicillin l a injection 600000 iu 1 ml ndc 60793 700 10 hospira inc a pfizer company next delivery october 2027 estimated recovery december 2027 shortage per manufacturer manufacturing delay 60793 700 10 bicillin l a 731564 731566 731567 731568 731570 731571 anti infective 60793 700 60793 701 60793 702",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -51802,14 +52086,14 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "BICILLIN L-A"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Penicillin G Benzathine Injection",
@@ -51842,7 +52126,7 @@
         "731570",
         "731571"
       ],
-      "search_text": "penicillin g benzathine injection current injection bicillin l a injection 1200000 iu 2 ml ndc 60793 701 10 pfizer inc limited supply available next delivery april 2027 estimated recovery september 2027 shortage per manufacturer manufacturing delay 60793 701 10 bicillin l a 731564 731566 731567 731568 731570 731571 anti infective 60793 701 60793 700 60793 702",
+      "search_text": "penicillin g benzathine injection current injection bicillin l a injection 1200000 iu 2 ml ndc 60793 701 10 hospira inc a pfizer company limited supply available next delivery april 2027 estimated recovery september 2027 shortage per manufacturer manufacturing delay 60793 701 10 bicillin l a 731564 731566 731567 731568 731570 731571 anti infective 60793 701 60793 700 60793 702",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -51851,14 +52135,14 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "BICILLIN L-A"
       ],
-      "company_name": "Pfizer Inc.",
+      "company_name": "Hospira, Inc., a Pfizer Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Penicillin G Benzathine Injection",
@@ -51891,7 +52175,7 @@
         "731570",
         "731571"
       ],
-      "search_text": "penicillin g benzathine injection current injection bicillin l a injection 2400000 iu 4 ml ndc 60793 702 10 pfizer inc limited supply available next delivery november 2026 estimated recovery september 2027 shortage per manufacturer manufacturing delay 60793 702 10 bicillin l a 731564 731566 731567 731568 731570 731571 anti infective 60793 702 60793 700 60793 701",
+      "search_text": "penicillin g benzathine injection current injection bicillin l a injection 2400000 iu 4 ml ndc 60793 702 10 hospira inc a pfizer company limited supply available next delivery november 2026 estimated recovery september 2027 shortage per manufacturer manufacturing delay 60793 702 10 bicillin l a 731564 731566 731567 731568 731570 731571 anti infective 60793 702 60793 700 60793 701",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -51900,7 +52184,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -51959,7 +52243,7 @@
       "product_ndcs": [
         "0409-0801"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -51967,7 +52251,7 @@
         "105607",
         "240573"
       ],
-      "search_text": "pentostatin injection current injection nipent injection 10 mg single dose vial ndc 0409 0801 01 hospira inc a pfizer company next delivery and estimated recovery december 2028 0409 0801 01 nipent 105607 240573 oncology 0409 0801",
+      "search_text": "pentostatin injection current injection nipent injection 10 mg single dose vial ndc 0409 0801 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 0409 0801 01 nipent 105607 240573 oncology 0409 0801",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -51976,7 +52260,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-09",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -52737,7 +53021,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -52783,7 +53067,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -52829,7 +53113,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -52875,7 +53159,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -53364,7 +53648,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -53408,7 +53692,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -53452,7 +53736,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -54056,7 +54340,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -54100,7 +54384,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -54144,7 +54428,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -54188,7 +54472,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -54232,7 +54516,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -54276,7 +54560,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-03",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -54816,7 +55100,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -54857,7 +55141,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -54898,7 +55182,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -54939,7 +55223,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -56045,7 +56329,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "company_name": "Caplin Steriles, Ltd.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -56053,16 +56339,36 @@
       "id": "da24da5c7635dea6",
       "initial_posting_date": "2020-12-22",
       "package_ndc": "43066-015-10",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "43066-015-01",
+        "43066-015-10",
+        "43066-019-01",
+        "43066-019-10",
+        "43066-023-01",
+        "43066-023-10",
+        "43066-027-01",
+        "43066-027-10"
+      ],
       "presentation": "Ropivacaine Hydrochloride, Injection, 2 mg/1 mL (NDC 43066-015-10)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "43066-015",
+        "43066-019",
+        "43066-023",
+        "43066-027"
+      ],
       "related_info": "Check wholesalers for inventory; Marketed by Baxter",
-      "routes": [],
+      "routes": [
+        "EPIDURAL",
+        "INFILTRATION",
+        "PERINEURAL"
+      ],
       "rxcuis": [],
-      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 2 mg 1 ml ndc 43066 015 10 caplin steriles ltd check wholesalers for inventory marketed by baxter 43066 015 10 anesthesia",
+      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 2 mg 1 ml ndc 43066 015 10 caplin steriles ltd check wholesalers for inventory marketed by baxter 43066 015 10 ropivacaine hydrochloride anesthesia 43066 015 43066 019 43066 023 43066 027",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -56070,7 +56376,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "company_name": "Caplin Steriles, Ltd.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -56078,16 +56386,36 @@
       "id": "5180351c0759419e",
       "initial_posting_date": "2020-12-22",
       "package_ndc": "43066-019-10",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "43066-015-01",
+        "43066-015-10",
+        "43066-019-01",
+        "43066-019-10",
+        "43066-023-01",
+        "43066-023-10",
+        "43066-027-01",
+        "43066-027-10"
+      ],
       "presentation": "Ropivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 43066-019-10)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "43066-019",
+        "43066-015",
+        "43066-023",
+        "43066-027"
+      ],
       "related_info": "Check wholesalers for inventory; Marketed by Baxter",
-      "routes": [],
+      "routes": [
+        "EPIDURAL",
+        "INFILTRATION",
+        "PERINEURAL"
+      ],
       "rxcuis": [],
-      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 5 mg 1 ml ndc 43066 019 10 caplin steriles ltd check wholesalers for inventory marketed by baxter 43066 019 10 anesthesia",
+      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 5 mg 1 ml ndc 43066 019 10 caplin steriles ltd check wholesalers for inventory marketed by baxter 43066 019 10 ropivacaine hydrochloride anesthesia 43066 019 43066 015 43066 023 43066 027",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -56095,7 +56423,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "company_name": "Caplin Steriles, Ltd.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -56103,16 +56433,36 @@
       "id": "9c43869c038d40be",
       "initial_posting_date": "2020-12-22",
       "package_ndc": "43066-023-10",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "43066-015-01",
+        "43066-015-10",
+        "43066-019-01",
+        "43066-019-10",
+        "43066-023-01",
+        "43066-023-10",
+        "43066-027-01",
+        "43066-027-10"
+      ],
       "presentation": "Ropivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 43066-023-10)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "43066-023",
+        "43066-015",
+        "43066-019",
+        "43066-027"
+      ],
       "related_info": "Limited supply; Check wholesalers for inventory; Marketed by Baxter",
-      "routes": [],
+      "routes": [
+        "EPIDURAL",
+        "INFILTRATION",
+        "PERINEURAL"
+      ],
       "rxcuis": [],
-      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 5 mg 1 ml ndc 43066 023 10 caplin steriles ltd limited supply check wholesalers for inventory marketed by baxter 43066 023 10 anesthesia",
+      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 5 mg 1 ml ndc 43066 023 10 caplin steriles ltd limited supply check wholesalers for inventory marketed by baxter 43066 023 10 ropivacaine hydrochloride anesthesia 43066 023 43066 015 43066 019 43066 027",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -56120,7 +56470,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "company_name": "Caplin Steriles, Ltd.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -56128,16 +56480,36 @@
       "id": "c3df2bb2c4fffdaa",
       "initial_posting_date": "2020-12-22",
       "package_ndc": "43066-027-10",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "43066-015-01",
+        "43066-015-10",
+        "43066-019-01",
+        "43066-019-10",
+        "43066-023-01",
+        "43066-023-10",
+        "43066-027-01",
+        "43066-027-10"
+      ],
       "presentation": "Ropivacaine Hydrochloride, Injection, 10 mg/1 mL (NDC 43066-027-10)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "43066-027",
+        "43066-015",
+        "43066-019",
+        "43066-023"
+      ],
       "related_info": "Check wholesalers for inventory; Marketed by Baxter",
-      "routes": [],
+      "routes": [
+        "EPIDURAL",
+        "INFILTRATION",
+        "PERINEURAL"
+      ],
       "rxcuis": [],
-      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 10 mg 1 ml ndc 43066 027 10 caplin steriles ltd check wholesalers for inventory marketed by baxter 43066 027 10 anesthesia",
+      "search_text": "ropivacaine hydrochloride injection current injection ropivacaine hydrochloride injection 10 mg 1 ml ndc 43066 027 10 caplin steriles ltd check wholesalers for inventory marketed by baxter 43066 027 10 ropivacaine hydrochloride anesthesia 43066 027 43066 015 43066 019 43066 023",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "ROPIVACAINE HYDROCHLORIDE"
+      ],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -59664,7 +60036,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -59711,7 +60083,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -59758,7 +60130,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -59805,7 +60177,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -59848,7 +60220,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -59891,7 +60263,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -59996,14 +60368,14 @@
       "product_ndcs": [
         "63323-032"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Check wholesalers for inventory",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "312965"
       ],
-      "search_text": "sodium acetate injection current injection sodium acetate injection 4 meq 100 ml ndc 63323 032 00 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 032 00 sodium acetate 312965 endocrinology metabolism gastroenterology pediatric total parenteral nutrition 63323 032",
+      "search_text": "sodium acetate injection current injection sodium acetate injection 4 meq 100 ml ndc 63323 032 00 fresenius kabi usa llc check wholesalers for inventory 63323 032 00 sodium acetate 312965 endocrinology metabolism gastroenterology pediatric total parenteral nutrition 63323 032",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -60015,8 +60387,8 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-03",
-      "update_type": "Reverified"
+      "update_date": "2026-11-18",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -60140,7 +60512,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-15",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -60185,7 +60557,7 @@
       "therapeutic_categories": [
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-15",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -60230,7 +60602,7 @@
       "therapeutic_categories": [
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-15",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -60278,7 +60650,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-15",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -60320,7 +60692,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -60362,7 +60734,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -60404,7 +60776,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -60446,7 +60818,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -60798,7 +61170,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -60839,7 +61211,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -60887,7 +61259,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -60935,7 +61307,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -60983,7 +61355,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -61031,7 +61403,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Reverified"
     },
     {
@@ -61303,7 +61675,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -61723,7 +62095,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-11-30",
       "update_type": "Revised"
     },
     {
@@ -61910,7 +62282,7 @@
       "therapeutic_categories": [
         "Medical Imaging"
       ],
-      "update_date": "2026-11-17",
+      "update_date": "2026-12-01",
       "update_type": "Reverified"
     },
     {
@@ -70001,6 +70373,104 @@
     },
     {
       "brand_names": [
+        "SANDIMMUNE"
+      ],
+      "company_name": "Novartis Pharmaceuticals Corporation",
+      "discontinued_date": "2026-12-01",
+      "dosage_form": "Capsule",
+      "generic_name": "Cyclosporine Capsule",
+      "id": "8d7e61bd5a2feb3f",
+      "initial_posting_date": "2026-12-01",
+      "package_ndc": "0078-0240-15",
+      "package_ndcs": [
+        "0078-0240-61",
+        "0078-0240-15",
+        "0078-0241-61",
+        "0078-0241-15",
+        "0078-0109-61",
+        "0078-0109-01"
+      ],
+      "presentation": "Sandimmune, Capsule, 25 mg (NDC 0078-0240-15)",
+      "product_ndcs": [
+        "0078-0240",
+        "0078-0241",
+        "0078-0109"
+      ],
+      "related_info": "Novartis Pharmaceuticals has made a business decision to permanently discontinue Sandimmune (cyclosporine) 25mg SGC and Sandimmune (cyclosporine) 100mg SGC; Distribution of both presentations will cease by the summer of  2027.",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "197552",
+        "197553",
+        "205175",
+        "212810",
+        "212844",
+        "328160"
+      ],
+      "search_text": "cyclosporine capsule to be discontinued capsule sandimmune capsule 25 mg ndc 0078 0240 15 novartis pharmaceuticals corporation novartis pharmaceuticals has made a business decision to permanently discontinue sandimmune cyclosporine 25mg sgc and sandimmune cyclosporine 100mg sgc distribution of both presentations will cease by the summer of 2027 0078 0240 15 sandimmune 197552 197553 205175 212810 212844 328160 transplant 0078 0240 0078 0241 0078 0109",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CYCLOSPORINE"
+      ],
+      "therapeutic_categories": [
+        "Transplant"
+      ],
+      "update_date": "2026-12-01",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "SANDIMMUNE"
+      ],
+      "company_name": "Novartis Pharmaceuticals Corporation",
+      "discontinued_date": "2026-12-01",
+      "dosage_form": "Capsule",
+      "generic_name": "Cyclosporine Capsule",
+      "id": "322ca018241209d4",
+      "initial_posting_date": "2026-12-01",
+      "package_ndc": "0078-0241-15",
+      "package_ndcs": [
+        "0078-0240-61",
+        "0078-0240-15",
+        "0078-0241-61",
+        "0078-0241-15",
+        "0078-0109-61",
+        "0078-0109-01"
+      ],
+      "presentation": "Sandimmune, Capsule, 100 mg (NDC 0078-0241-15)",
+      "product_ndcs": [
+        "0078-0241",
+        "0078-0240",
+        "0078-0109"
+      ],
+      "related_info": "Novartis Pharmaceuticals has made a business decision to permanently discontinue Sandimmune (cyclosporine) 25mg SGC and Sandimmune (cyclosporine) 100mg SGC; Distribution of both presentations will cease by the summer of  2027.",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "197552",
+        "197553",
+        "205175",
+        "212810",
+        "212844",
+        "328160"
+      ],
+      "search_text": "cyclosporine capsule to be discontinued capsule sandimmune capsule 100 mg ndc 0078 0241 15 novartis pharmaceuticals corporation novartis pharmaceuticals has made a business decision to permanently discontinue sandimmune cyclosporine 25mg sgc and sandimmune cyclosporine 100mg sgc distribution of both presentations will cease by the summer of 2027 0078 0241 15 sandimmune 197552 197553 205175 212810 212844 328160 transplant 0078 0241 0078 0240 0078 0109",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CYCLOSPORINE"
+      ],
+      "therapeutic_categories": [
+        "Transplant"
+      ],
+      "update_date": "2026-12-01",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
         "VIZIMPRO"
       ],
       "company_name": "Pfizer Inc.",
@@ -74667,51 +75137,6 @@
         "GADOTERATE MEGLUMINE"
       ],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-06-30",
-      "dosage_form": "Injection",
-      "generic_name": "Gadoterate Meglumine Injection",
-      "id": "ee95d38fe9db694e",
-      "initial_posting_date": "2026-06-30",
-      "package_ndc": "65219-082-10",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
-      "product_ndcs": [
-        "65219-082",
-        "65219-080",
-        "65219-084",
-        "65219-086"
-      ],
-      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "therapeutic_categories": [
-        "Medical Imaging"
-      ],
-      "update_date": "2026-06-30",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
@@ -74757,12 +75182,12 @@
         "GADOTERATE MEGLUMINE"
       ],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-05-21",
+      "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "d9f7c2f5b4111faf",
-      "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-084-15",
+      "id": "ee95d38fe9db694e",
+      "initial_posting_date": "2026-06-30",
+      "package_ndc": "65219-082-10",
       "package_ndcs": [
         "65219-080-01",
         "65219-080-05",
@@ -74773,19 +75198,19 @@
         "65219-086-01",
         "65219-086-20"
       ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
       "product_ndcs": [
-        "65219-084",
-        "65219-080",
         "65219-082",
+        "65219-080",
+        "65219-084",
         "65219-086"
       ],
-      "related_info": "Discontinuation of the manufacture of the drug",
+      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -74794,7 +75219,7 @@
       "therapeutic_categories": [
         "Medical Imaging"
       ],
-      "update_date": "2026-05-21",
+      "update_date": "2026-06-30",
       "update_type": "New"
     },
     {
@@ -74850,9 +75275,9 @@
       "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "983c82fe00083f4e",
+      "id": "d9f7c2f5b4111faf",
       "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-086-20",
+      "package_ndc": "65219-084-15",
       "package_ndcs": [
         "65219-080-01",
         "65219-080-05",
@@ -74863,19 +75288,19 @@
         "65219-086-01",
         "65219-086-20"
       ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
       "product_ndcs": [
-        "65219-086",
+        "65219-084",
         "65219-080",
         "65219-082",
-        "65219-084"
+        "65219-086"
       ],
       "related_info": "Discontinuation of the manufacture of the drug",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -74930,6 +75355,51 @@
         "Medical Imaging"
       ],
       "update_date": "2026-06-30",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "discontinued_date": "2026-05-21",
+      "dosage_form": "Injection",
+      "generic_name": "Gadoterate Meglumine Injection",
+      "id": "983c82fe00083f4e",
+      "initial_posting_date": "2026-05-21",
+      "package_ndc": "65219-086-20",
+      "package_ndcs": [
+        "65219-080-01",
+        "65219-080-05",
+        "65219-082-01",
+        "65219-082-10",
+        "65219-084-01",
+        "65219-084-15",
+        "65219-086-01",
+        "65219-086-20"
+      ],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "product_ndcs": [
+        "65219-086",
+        "65219-080",
+        "65219-082",
+        "65219-084"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [],
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "therapeutic_categories": [
+        "Medical Imaging"
+      ],
+      "update_date": "2026-05-21",
       "update_type": "New"
     },
     {
@@ -79247,56 +79717,6 @@
       "update_type": "New"
     },
     {
-      "brand_names": [],
-      "company_name": "Advanz Pharma (US) Corp.",
-      "discontinued_date": "2025-12-01",
-      "dosage_form": "Tablet",
-      "generic_name": "Nilutamide Tablet",
-      "id": "07de6eb2d2a5988b",
-      "initial_posting_date": "2025-12-01",
-      "package_ndc": "59212-111-14",
-      "package_ndcs": [],
-      "presentation": "Nilandron, Tablet, 150 mg (NDC 59212-111-14)",
-      "product_ndcs": [],
-      "related_info": "Product to expire in March 2026; Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "nilutamide tablet to be discontinued tablet nilandron tablet 150 mg ndc 59212 111 14 advanz pharma us corp product to expire in march 2026 discontinuation of the manufacture of the drug 59212 111 14 oncology",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Oncology"
-      ],
-      "update_date": "2025-12-01",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Advanz Pharma (US) Corp.",
-      "discontinued_date": "2025-12-01",
-      "dosage_form": "Tablet",
-      "generic_name": "Nilutamide Tablet",
-      "id": "6d2618f1f5c5c62c",
-      "initial_posting_date": "2025-12-01",
-      "package_ndc": "66993-212-38",
-      "package_ndcs": [],
-      "presentation": "Nilandron, Tablet, 150 mg (NDC 66993-212-38)",
-      "product_ndcs": [],
-      "related_info": "Product to expire in March 2026; Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "nilutamide tablet to be discontinued tablet nilandron tablet 150 mg ndc 66993 212 38 advanz pharma us corp product to expire in march 2026 discontinuation of the manufacture of the drug 66993 212 38 oncology",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Oncology"
-      ],
-      "update_date": "2025-12-01",
-      "update_type": "New"
-    },
-    {
       "brand_names": [
         "NITROFURANTOIN"
       ],
@@ -79643,6 +80063,52 @@
         "Oncology"
       ],
       "update_date": "2026-04-22",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "IBRANCE"
+      ],
+      "company_name": "Pfizer Inc.",
+      "discontinued_date": "2026-12-01",
+      "dosage_form": "Capsule",
+      "generic_name": "Palbociclib Capsule",
+      "id": "e7ae0dc4bd38c47f",
+      "initial_posting_date": "2026-12-01",
+      "package_ndc": "0069-0189-21",
+      "package_ndcs": [
+        "0069-0187-21",
+        "0069-0188-21",
+        "0069-0189-21"
+      ],
+      "presentation": "Ibrance, Capsule, 125 mg; Bottle of 21 capsules (NDC 0069-0189-21)",
+      "product_ndcs": [
+        "0069-0189",
+        "0069-0187",
+        "0069-0188"
+      ],
+      "related_info": "Supply is expected to exhaust December 2026. Discontinuation is for the 125 mg capsule presentation. NDC 0069-0688-03 will continue to be manufactured.",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "1601380",
+        "1601386",
+        "1601388",
+        "1601390",
+        "1601392",
+        "1601394"
+      ],
+      "search_text": "palbociclib capsule to be discontinued capsule ibrance capsule 125 mg bottle of 21 capsules ndc 0069 0189 21 pfizer inc supply is expected to exhaust december 2026 discontinuation is for the 125 mg capsule presentation ndc 0069 0688 03 will continue to be manufactured 0069 0189 21 ibrance 1601380 1601386 1601388 1601390 1601392 1601394 oncology 0069 0189 0069 0187 0069 0188",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "PALBOCICLIB"
+      ],
+      "therapeutic_categories": [
+        "Oncology"
+      ],
+      "update_date": "2026-12-01",
       "update_type": "New"
     },
     {
@@ -80145,81 +80611,6 @@
         "Renal"
       ],
       "update_date": "2026-03-10",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Advanz Pharma (US) Corp.",
-      "discontinued_date": "2025-12-01",
-      "dosage_form": "Capsule",
-      "generic_name": "Phenoxybenzamine Hydrochloride Capsule",
-      "id": "e8c0cf59db24bb92",
-      "initial_posting_date": "2025-12-01",
-      "package_ndc": "59212-001-01",
-      "package_ndcs": [],
-      "presentation": "Dibenzyline, Capsule, 10 mg (NDC 59212-001-01)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "phenoxybenzamine hydrochloride capsule to be discontinued capsule dibenzyline capsule 10 mg ndc 59212 001 01 advanz pharma us corp discontinuation of the manufacture of the drug 59212 001 01 cardiovascular",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Cardiovascular"
-      ],
-      "update_date": "2025-12-01",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Advanz Pharma (US) Corp.",
-      "discontinued_date": "2025-12-01",
-      "dosage_form": "Capsule",
-      "generic_name": "Phenoxybenzamine Hydrochloride Capsule",
-      "id": "226a052c0f2dcaf0",
-      "initial_posting_date": "2025-12-01",
-      "package_ndc": "59212-001-02",
-      "package_ndcs": [],
-      "presentation": "Dibenzyline, Capsule, 10 mg (NDC 59212-001-02)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "phenoxybenzamine hydrochloride capsule to be discontinued capsule dibenzyline capsule 10 mg ndc 59212 001 02 advanz pharma us corp discontinuation of the manufacture of the drug 59212 001 02 cardiovascular",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Cardiovascular"
-      ],
-      "update_date": "2025-12-01",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Advanz Pharma (US) Corp.",
-      "discontinued_date": "2025-12-01",
-      "dosage_form": "Capsule",
-      "generic_name": "Phenoxybenzamine Hydrochloride Capsule",
-      "id": "bf27e449622c8d0b",
-      "initial_posting_date": "2025-12-01",
-      "package_ndc": "66993-066-02",
-      "package_ndcs": [],
-      "presentation": "Dibenzyline, Capsule, 10 mg (NDC 66993-066-02)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "phenoxybenzamine hydrochloride capsule to be discontinued capsule dibenzyline capsule 10 mg ndc 66993 066 02 advanz pharma us corp discontinuation of the manufacture of the drug 66993 066 02 cardiovascular",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Cardiovascular"
-      ],
-      "update_date": "2025-12-01",
       "update_type": "New"
     },
     {
@@ -80998,6 +81389,44 @@
         "Cardiovascular"
       ],
       "update_date": "2026-11-13",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "EVISTA"
+      ],
+      "company_name": "Eli Lilly and Co.",
+      "discontinued_date": "2026-12-01",
+      "dosage_form": "Tablet",
+      "generic_name": "Raloxifene Hydrochloride Tablet",
+      "id": "c4db0a6733b053f7",
+      "initial_posting_date": "2026-12-01",
+      "package_ndc": "0002-4184-30",
+      "package_ndcs": [
+        "0002-4184-30"
+      ],
+      "presentation": "Evista, Tablet, 60 mg (NDC 0002-4184-30)",
+      "product_ndcs": [
+        "0002-4184"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug effective May 31, 2027",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "1490065",
+        "1490067"
+      ],
+      "search_text": "raloxifene hydrochloride tablet to be discontinued tablet evista tablet 60 mg ndc 0002 4184 30 eli lilly and co discontinuation of the manufacture of the drug effective may 31 2027 0002 4184 30 evista 1490065 1490067 endocrinology metabolism 0002 4184",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "RALOXIFENE HYDROCHLORIDE"
+      ],
+      "therapeutic_categories": [
+        "Endocrinology/Metabolism"
+      ],
+      "update_date": "2026-12-01",
       "update_type": "New"
     },
     {
@@ -82524,7 +82953,7 @@
     "api_url": "https://api.fda.gov/drug/shortages.json",
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "docs_url": "https://open.fda.gov/apis/drug/drugshortages/",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "license_url": "https://open.fda.gov/license/",
     "name": "openFDA Drug Shortages",
     "terms_url": "https://open.fda.gov/terms/"
@@ -82533,8 +82962,8 @@
     "status_counts": {
       "Current": 1116,
       "Resolved": 59,
-      "To Be Discontinued": 402
+      "To Be Discontinued": 401
     },
-    "total_records": 1577
+    "total_records": 1576
   }
 }
