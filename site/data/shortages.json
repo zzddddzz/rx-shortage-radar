@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-08T09:22:12+00:00",
+  "generated_at": "2026-12-09T09:26:17+00:00",
   "records": [
+    {
+      "brand_names": [
+        "LUMIZYME"
+      ],
+      "company_name": "Sanofi-Aventis U.S. LLC",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Alglucosidase Alfa Injection",
+      "id": "ed02da753a229f6f",
+      "initial_posting_date": "2026-12-08",
+      "package_ndc": "58468-0160-1",
+      "package_ndcs": [
+        "58468-0160-1",
+        "58468-0160-2"
+      ],
+      "presentation": "Lumizyme, Injection, 50 mg/vial, lyophilized powder (NDC 58468-0160-1)",
+      "product_ndcs": [
+        "58468-0160"
+      ],
+      "related_info": "Supply concerns from manufacturing delays could occur between December 2026 to late February 2027; See the following site for additional information from Sanofi: https://www.sanofi.com/en/our-science/therapeutic-areas/rare-diseases/supply-update",
+      "routes": [
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [
+        "629568",
+        "993072"
+      ],
+      "search_text": "alglucosidase alfa injection current injection lumizyme injection 50 mg vial lyophilized powder ndc 58468 0160 1 sanofi aventis u s llc supply concerns from manufacturing delays could occur between december 2026 to late february 2027 see the following site for additional information from sanofi https www sanofi com en our science therapeutic areas rare diseases supply update 58468 0160 1 lumizyme 629568 993072 endocrinology metabolism 58468 0160",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "ALGLUCOSIDASE ALFA"
+      ],
+      "therapeutic_categories": [
+        "Endocrinology/Metabolism"
+      ],
+      "update_date": "2026-12-08",
+      "update_type": "New"
+    },
     {
       "brand_names": [
         "TROPHAMINE"
@@ -6314,7 +6353,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -6745,92 +6784,6 @@
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Bupivacaine Hydrochloride Injection",
-      "id": "3fc6a9a9d2d6a923",
-      "initial_posting_date": "2018-02-20",
-      "package_ndc": "0409-1160-01",
-      "package_ndcs": [
-        "0409-1159-18",
-        "0409-1159-01",
-        "0409-1159-19",
-        "0409-1159-02",
-        "0409-1160-18",
-        "0409-1160-01",
-        "0409-1162-18",
-        "0409-1162-01",
-        "0409-1162-19",
-        "0409-1162-02",
-        "0409-1163-18",
-        "0409-1163-01",
-        "0409-1165-18",
-        "0409-1165-01",
-        "0409-1165-19",
-        "0409-1165-02",
-        "0409-9043-11",
-        "0409-9043-01",
-        "0409-9046-11",
-        "0409-9046-01",
-        "0409-9045-11",
-        "0409-9045-01",
-        "0409-9045-16",
-        "0409-9045-17",
-        "0409-9042-11",
-        "0409-9042-01",
-        "0409-9042-16",
-        "0409-9042-17"
-      ],
-      "presentation": "Bupivacaine Hydrochloride, Injection, 125 mg/50 mL (2.5 mg/mL) (NDC 0409-1160-01)",
-      "product_ndcs": [
-        "0409-1160",
-        "0409-1159",
-        "0409-1162",
-        "0409-1163",
-        "0409-1165",
-        "0409-9043",
-        "0409-9046",
-        "0409-9045",
-        "0409-9042"
-      ],
-      "related_info": "",
-      "routes": [
-        "INFILTRATION",
-        "PERINEURAL"
-      ],
-      "rxcuis": [
-        "1012377",
-        "1012384",
-        "1012396",
-        "1012404",
-        "1672917",
-        "1672919",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082",
-        "1867594",
-        "1867596"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 125 mg 50 ml 2 5 mg ml ndc 0409 1160 01 hospira inc a pfizer company 0409 1160 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1160 0409 1159 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045 0409 9042",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "therapeutic_categories": [
-        "Anesthesia"
-      ],
-      "update_date": "2026-12-07",
-      "update_type": "Reverified"
-    },
-    {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "company_name": "Hospira, Inc., a Pfizer Company",
-      "discontinued_date": null,
-      "dosage_form": "Injection",
-      "generic_name": "Bupivacaine Hydrochloride Injection",
       "id": "234ec8f5c0c5772f",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "0409-1160-01",
@@ -6898,6 +6851,92 @@
         "1867596"
       ],
       "search_text": "bupivacaine hydrochloride injection current injection marcaine injection marcaine 125 mg 50 ml 2 5 mg ml ndc 0409 1160 01 hospira inc a pfizer company 0409 1160 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1160 0409 1159 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045 0409 9042",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "therapeutic_categories": [
+        "Anesthesia"
+      ],
+      "update_date": "2026-12-07",
+      "update_type": "Reverified"
+    },
+    {
+      "brand_names": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "id": "3fc6a9a9d2d6a923",
+      "initial_posting_date": "2018-02-20",
+      "package_ndc": "0409-1160-01",
+      "package_ndcs": [
+        "0409-1159-18",
+        "0409-1159-01",
+        "0409-1159-19",
+        "0409-1159-02",
+        "0409-1160-18",
+        "0409-1160-01",
+        "0409-1162-18",
+        "0409-1162-01",
+        "0409-1162-19",
+        "0409-1162-02",
+        "0409-1163-18",
+        "0409-1163-01",
+        "0409-1165-18",
+        "0409-1165-01",
+        "0409-1165-19",
+        "0409-1165-02",
+        "0409-9043-11",
+        "0409-9043-01",
+        "0409-9046-11",
+        "0409-9046-01",
+        "0409-9045-11",
+        "0409-9045-01",
+        "0409-9045-16",
+        "0409-9045-17",
+        "0409-9042-11",
+        "0409-9042-01",
+        "0409-9042-16",
+        "0409-9042-17"
+      ],
+      "presentation": "Bupivacaine Hydrochloride, Injection, 125 mg/50 mL (2.5 mg/mL) (NDC 0409-1160-01)",
+      "product_ndcs": [
+        "0409-1160",
+        "0409-1159",
+        "0409-1162",
+        "0409-1163",
+        "0409-1165",
+        "0409-9043",
+        "0409-9046",
+        "0409-9045",
+        "0409-9042"
+      ],
+      "related_info": "",
+      "routes": [
+        "INFILTRATION",
+        "PERINEURAL"
+      ],
+      "rxcuis": [
+        "1012377",
+        "1012384",
+        "1012396",
+        "1012404",
+        "1672917",
+        "1672919",
+        "1724786",
+        "1724787",
+        "1724880",
+        "1724884",
+        "1725078",
+        "1725082",
+        "1867594",
+        "1867596"
+      ],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 125 mg 50 ml 2 5 mg ml ndc 0409 1160 01 hospira inc a pfizer company 0409 1160 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1160 0409 1159 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -7568,7 +7607,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -9111,7 +9150,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9206,7 +9245,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9301,7 +9340,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9380,7 +9419,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9475,7 +9514,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9570,7 +9609,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9665,7 +9704,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9743,7 +9782,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9806,7 +9845,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -9869,7 +9908,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -10956,7 +10995,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -11092,7 +11131,7 @@
         "0409-4208",
         "0409-6581"
       ],
-      "related_info": "",
+      "related_info": "Next Delivery: February 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -11111,7 +11150,7 @@
         "1867612",
         "1867614"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection marcaine with epinephrine injection marcaine 0 25 125 mg 50 ml 2 5 mg ml with epinephrine 1 200 000 as bitartrate multiple dose vial novaplus ndc 0409 3812 01 hospira inc a pfizer company 0409 3812 01 marcaine with epinephrine 1012377 1012381 1012384 1012388 1672917 1672919 1673242 1673243 1867594 1867596 1867612 1867614 anesthesia 0409 3812 0409 5738 0409 1541 0409 8126 0409 4208 0409 6581",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection marcaine with epinephrine injection marcaine 0 25 125 mg 50 ml 2 5 mg ml with epinephrine 1 200 000 as bitartrate multiple dose vial novaplus ndc 0409 3812 01 hospira inc a pfizer company next delivery february 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 3812 01 marcaine with epinephrine 1012377 1012381 1012384 1012388 1672917 1672919 1673242 1673243 1867594 1867596 1867612 1867614 anesthesia 0409 3812 0409 5738 0409 1541 0409 8126 0409 4208 0409 6581",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -11121,8 +11160,8 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
-      "update_type": "Reverified"
+      "update_date": "2026-12-07",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -11436,7 +11475,7 @@
         "0409-9046",
         "0409-9045"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -11459,7 +11498,7 @@
         "1867594",
         "1867596"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 25 mg 10 ml 2 5 mg ml ndc 0409 9042 01 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 9042 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9042 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 25 mg 10 ml 2 5 mg ml ndc 0409 9042 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 9042 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9042 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -11469,7 +11508,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -11525,7 +11564,7 @@
         "0409-9046",
         "0409-9045"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -11548,7 +11587,7 @@
         "1867594",
         "1867596"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 75 mg 30 ml 2 5 mg ml ndc 0409 9042 17 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 9042 17 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9042 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 75 mg 30 ml 2 5 mg ml ndc 0409 9042 17 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 9042 17 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9042 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -11558,7 +11597,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -11614,7 +11653,7 @@
         "0409-9045",
         "0409-9042"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -11635,7 +11674,7 @@
         "1867594",
         "1867596"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 125 mg 50 ml 2 5 mg ml ndc 0409 9043 01 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 9043 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9043 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9046 0409 9045 0409 9042",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 125 mg 50 ml 2 5 mg ml ndc 0409 9043 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 9043 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9043 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9046 0409 9045 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -11645,7 +11684,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -11701,7 +11740,7 @@
         "0409-9046",
         "0409-9042"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INTRACAUDAL",
@@ -11723,7 +11762,7 @@
         "1867594",
         "1867596"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 50 mg 10 ml 5 mg ml ndc 0409 9045 01 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 9045 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9045 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9042",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 50 mg 10 ml 5 mg ml ndc 0409 9045 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 9045 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9045 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -11733,7 +11772,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -11789,7 +11828,7 @@
         "0409-9046",
         "0409-9042"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INTRACAUDAL",
@@ -11811,7 +11850,7 @@
         "1867594",
         "1867596"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 150 mg 30 ml 5 mg ml ndc 0409 9045 17 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 9045 17 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9045 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9042",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 150 mg 30 ml 5 mg ml ndc 0409 9045 17 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 9045 17 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9045 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -11821,7 +11860,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -11877,7 +11916,7 @@
         "0409-9045",
         "0409-9042"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "PERINEURAL"
       ],
@@ -11897,7 +11936,7 @@
         "1867594",
         "1867596"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 250 mg 50 ml 5 mg ml ndc 0409 9046 01 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 9046 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9046 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9045 0409 9042",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection bupivacaine hydrochloride with epinephrine injection 250 mg 50 ml 5 mg ml ndc 0409 9046 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 9046 01 bupivacaine hydrochloride and epinephrine 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 9046 0409 1159 0409 1160 0409 1162 0409 1163 0409 1165 0409 9043 0409 9045 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -11907,7 +11946,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -11987,7 +12026,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -12022,7 +12061,7 @@
         "63323-463",
         "63323-468"
       ],
-      "related_info": "Next release December 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -12041,7 +12080,7 @@
         "1867618",
         "1867620"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection sensorcaine injection 2 5 mg 1 ml 005 mg 1 ml ndc 63323 461 57 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 461 57 sensorcaine 1012377 1012384 1012413 1012417 1724786 1724787 1724809 1724810 1867594 1867596 1867618 1867620 anesthesia 63323 461 63323 472 63323 463 63323 468",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection sensorcaine injection 2 5 mg 1 ml 005 mg 1 ml ndc 63323 461 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 461 57 sensorcaine 1012377 1012384 1012413 1012417 1724786 1724787 1724809 1724810 1867594 1867596 1867618 1867620 anesthesia 63323 461 63323 472 63323 463 63323 468",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -12051,7 +12090,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -12139,7 +12178,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -12227,7 +12266,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -12315,8 +12354,8 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -12378,7 +12417,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -12415,7 +12454,7 @@
         "63323-463",
         "63323-461"
       ],
-      "related_info": "Next release December 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027 . Check wholesalers for inventory.",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -12436,7 +12475,7 @@
         "1724809",
         "1724810"
       ],
-      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection sensorcaine injection 2 5 mg 1 ml 005 mg 1 ml ndc 63323 468 17 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 468 17 sensorcaine mpf 1867594 1867596 1867618 1867620 1012377 1012384 1012413 1012417 1724786 1724787 1724809 1724810 anesthesia 63323 468 63323 472 63323 463 63323 461",
+      "search_text": "bupivacaine hydrochloride epinephrine bitartrate injection current injection sensorcaine injection 2 5 mg 1 ml 005 mg 1 ml ndc 63323 468 17 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 468 17 sensorcaine mpf 1867594 1867596 1867618 1867620 1012377 1012384 1012413 1012417 1724786 1724787 1724809 1724810 anesthesia 63323 468 63323 472 63323 463 63323 461",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -12446,7 +12485,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -12514,7 +12553,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -13497,7 +13536,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -15480,7 +15519,7 @@
       "product_ndcs": [
         "63323-165"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -15489,7 +15528,7 @@
         "1116927",
         "1812194"
       ],
-      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 63323 165 01 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 165 01 dexamethasone sodium phosphate 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 165",
+      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 63323 165 01 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 165 01 dexamethasone sodium phosphate 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 165",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -15507,7 +15546,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -15540,7 +15579,7 @@
       "product_ndcs": [
         "63323-165"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release February 2027. Check wholesalers for inventory.",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -15549,7 +15588,7 @@
         "1116927",
         "1812194"
       ],
-      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 63323 165 05 fresenius kabi usa llc check wholesalers for inventory 63323 165 05 dexamethasone sodium phosphate 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 165",
+      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 63323 165 05 fresenius kabi usa llc next release february 2027 check wholesalers for inventory 63323 165 05 dexamethasone sodium phosphate 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 165",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -15567,8 +15606,8 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -15600,7 +15639,7 @@
       "product_ndcs": [
         "63323-165"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -15609,7 +15648,7 @@
         "1116927",
         "1812194"
       ],
-      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 63323 165 30 fresenius kabi usa llc check wholesalers for inventory 63323 165 30 dexamethasone sodium phosphate 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 165",
+      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 63323 165 30 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 165 30 dexamethasone sodium phosphate 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 165",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -15627,7 +15666,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -15656,7 +15695,7 @@
         "63323-506",
         "63323-516"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -15665,7 +15704,7 @@
         "309696",
         "1812079"
       ],
-      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate preservative free injection 10 mg 1 ml ndc 63323 506 01 fresenius kabi usa llc check wholesalers for inventory 63323 506 01 dexamethasone sodium phosphate 309696 1812079 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 506 63323 516",
+      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate preservative free injection 10 mg 1 ml ndc 63323 506 01 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 506 01 dexamethasone sodium phosphate 309696 1812079 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 63323 506 63323 516",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -15683,8 +15722,8 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -15737,7 +15776,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -16092,10 +16131,10 @@
       "package_ndcs": [],
       "presentation": "Dexamethasone Sodium Phosphate, Injection, 4 mg/1 mL (NDC 76045-0210-10)",
       "product_ndcs": [],
-      "related_info": "Checkwholesalers for inventory",
+      "related_info": "Check wholesalers for inventory",
       "routes": [],
       "rxcuis": [],
-      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 76045 0210 10 fresenius kabi usa llc checkwholesalers for inventory 76045 0210 10 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology",
+      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 76045 0210 10 fresenius kabi usa llc check wholesalers for inventory 76045 0210 10 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [],
@@ -16111,8 +16150,8 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [],
@@ -16145,7 +16184,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -16196,7 +16235,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -16247,7 +16286,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -18133,7 +18172,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -18158,7 +18197,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -18183,7 +18222,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -18208,7 +18247,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -19483,7 +19522,7 @@
         "Other",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -21332,8 +21371,8 @@
         "Other",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -21389,7 +21428,7 @@
         "Other",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -21446,7 +21485,7 @@
         "Other",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -21503,7 +21542,7 @@
         "Other",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -21560,8 +21599,8 @@
         "Other",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -22249,14 +22288,14 @@
       "product_ndcs": [
         "0409-2344"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "1812168"
       ],
-      "search_text": "dobutamine hydrochloride injection current injection dobutamine hydrochloride injection 250 mg 20ml 12 5 mg 1 ml ndc 0409 2344 88 hospira inc a pfizer company next delivery and estimated recovery december 2027 shortage per manufacturer manufacturing delay 0409 2344 88 dobutamine 1812168 cardiovascular pediatric renal 0409 2344",
+      "search_text": "dobutamine hydrochloride injection current injection dobutamine hydrochloride injection 250 mg 20ml 12 5 mg 1 ml ndc 0409 2344 88 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 2344 88 dobutamine 1812168 cardiovascular pediatric renal 0409 2344",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -22267,7 +22306,7 @@
         "Pediatric",
         "Renal"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -22772,7 +22811,7 @@
         "0409-0042",
         "0409-1858"
       ],
-      "related_info": "Next Delivery: January 2028; Estimated Recovery: March 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -22781,7 +22820,7 @@
         "1743877",
         "1743879"
       ],
-      "search_text": "dopamine hydrochloride injection current injection dopamine hydrochloride in dextrose 5 in plastic container injection 800 mg 500 ml 1 6 mg 1 ml ndc 0409 7809 24 hospira inc a pfizer company next delivery january 2028 estimated recovery march 2028 shortage per manufacturer manufacturing delay 0409 7809 24 dopamine hydrochloride in dextrose 1292887 1743877 1743879 cardiovascular 0409 7809 0409 7810 0409 0042 0409 1858",
+      "search_text": "dopamine hydrochloride injection current injection dopamine hydrochloride in dextrose 5 in plastic container injection 800 mg 500 ml 1 6 mg 1 ml ndc 0409 7809 24 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 7809 24 dopamine hydrochloride in dextrose 1292887 1743877 1743879 cardiovascular 0409 7809 0409 7810 0409 0042 0409 1858",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -22790,7 +22829,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -22947,7 +22986,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23103,7 +23142,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23181,7 +23220,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23259,7 +23298,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23339,7 +23378,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23393,7 +23432,7 @@
         "0409-0007",
         "0409-0147"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -23406,7 +23445,7 @@
         "1867996",
         "1867998"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection lidocaine hydrochloride and epinephrine injection 400 mg 20 ml 2 1 100 000 ndc 0409 3182 01 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 3182 01 lidocaine hydrochloride and epinephrine 1010688 1010745 1010751 1010759 1867996 1867998 anesthesia pediatric 0409 3182 0409 1209 0409 3177 0409 3178 0409 3181 0409 3183 0409 0007 0409 0147",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection lidocaine hydrochloride and epinephrine injection 400 mg 20 ml 2 1 100 000 ndc 0409 3182 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 3182 01 lidocaine hydrochloride and epinephrine 1010688 1010745 1010751 1010759 1867996 1867998 anesthesia pediatric 0409 3182 0409 1209 0409 3177 0409 3178 0409 3181 0409 3183 0409 0007 0409 0147",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -23417,7 +23456,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23471,7 +23510,7 @@
         "0409-0007",
         "0409-0147"
       ],
-      "related_info": "Limited Supply Available. Next Delivery: July 2027; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery: July 2027; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -23484,7 +23523,7 @@
         "1867996",
         "1867998"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection lidocaine hydrochloride and epinephrine injection 600 mg 30 ml 2 1 100 000 ndc 0409 3182 02 hospira inc a pfizer company limited supply available next delivery july 2027 estimated recovery september 2027 shortage per manufacturer manufacturing delay 0409 3182 02 lidocaine hydrochloride and epinephrine 1010688 1010745 1010751 1010759 1867996 1867998 anesthesia pediatric 0409 3182 0409 1209 0409 3177 0409 3178 0409 3181 0409 3183 0409 0007 0409 0147",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection lidocaine hydrochloride and epinephrine injection 600 mg 30 ml 2 1 100 000 ndc 0409 3182 02 hospira inc a pfizer company next delivery july 2027 estimated recovery september 2027 shortage per manufacturer manufacturing delay 0409 3182 02 lidocaine hydrochloride and epinephrine 1010688 1010745 1010751 1010759 1867996 1867998 anesthesia pediatric 0409 3182 0409 1209 0409 3177 0409 3178 0409 3181 0409 3183 0409 0007 0409 0147",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -23495,7 +23534,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23573,7 +23612,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23627,7 +23666,7 @@
         "0409-0007",
         "0409-0147"
       ],
-      "related_info": "Limited Supply Available. Next Delivery: February 2027; Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Limited Supply Available. Next Delivery: March 2027; Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -23642,7 +23681,7 @@
         "1867996",
         "1867998"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection lidocaine hydrochloride and epinephrine injection 400 mg 20 ml 2 1 200 000 ndc 0409 3183 01 hospira inc a pfizer company limited supply available next delivery february 2027 estimated recovery december 2027 shortage per manufacturer manufacturing delay 0409 3183 01 lidocaine hydrochloride and epinephrine 1010688 1010745 1010751 1010759 1867996 1867998 anesthesia pediatric 0409 3183 0409 1209 0409 3177 0409 3178 0409 3181 0409 3182 0409 0007 0409 0147",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection lidocaine hydrochloride and epinephrine injection 400 mg 20 ml 2 1 200 000 ndc 0409 3183 01 hospira inc a pfizer company limited supply available next delivery march 2027 estimated recovery december 2027 shortage per manufacturer manufacturing delay 0409 3183 01 lidocaine hydrochloride and epinephrine 1010688 1010745 1010751 1010759 1867996 1867998 anesthesia pediatric 0409 3183 0409 1209 0409 3177 0409 3178 0409 3181 0409 3182 0409 0007 0409 0147",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -23653,7 +23692,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -23739,7 +23778,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -23784,7 +23823,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 5 mg 1 ml ndc 63323 481 57 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 481 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 481 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 483 63323 482 63323 487",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 5 mg 1 ml ndc 63323 481 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 481 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 481 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -23795,8 +23834,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -23895,7 +23934,7 @@
         "63323-483",
         "63323-487"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -23940,7 +23979,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 01 mg 1 ml 10 mg 1 ml ndc 63323 482 17 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 482 17 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 482 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 487",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 01 mg 1 ml 10 mg 1 ml ndc 63323 482 17 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 482 17 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 482 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -23951,8 +23990,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -24107,7 +24146,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -24207,7 +24246,7 @@
         "63323-483",
         "63323-487"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -24252,7 +24291,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 01 mg 1 ml 10 mg 1 ml ndc 63323 482 57 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 482 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 482 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 487",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 01 mg 1 ml 10 mg 1 ml ndc 63323 482 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 482 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 482 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -24263,7 +24302,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -24405,7 +24444,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -24491,7 +24530,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Next release December 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -24536,7 +24575,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 01 mg 1 ml 20 mg 1 ml ndc 63323 483 57 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 483 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 483 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 482 63323 487",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 01 mg 1 ml 20 mg 1 ml ndc 63323 483 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 483 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 483 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -24547,7 +24586,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -24691,7 +24730,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -24835,7 +24874,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -24921,7 +24960,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -24968,7 +25007,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 15 mg 1 ml ndc 63323 488 17 fresenius kabi usa llc check wholesalers for inventory 63323 488 17 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 488 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 15 mg 1 ml ndc 63323 488 17 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 488 17 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 488 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -24979,8 +25018,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -25123,7 +25162,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -25209,7 +25248,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -25256,7 +25295,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 20 mg 1 ml ndc 63323 489 17 fresenius kabi usa llc check wholesalers for inventory 63323 489 17 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 489 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 488 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 20 mg 1 ml ndc 63323 489 17 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 489 17 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 489 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 488 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -25267,8 +25306,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -25353,7 +25392,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -25400,7 +25439,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 20 mg 1 ml ndc 63323 489 27 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 489 27 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 489 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 488 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "epinephrine bitartrate lidocaine hydrochloride injection current injection xylocaine injection 005 mg 1 ml 20 mg 1 ml ndc 63323 489 27 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 489 27 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 489 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 488 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -25411,8 +25450,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -27019,7 +27058,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -27070,7 +27109,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -27121,7 +27160,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -27172,7 +27211,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -27223,7 +27262,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -27267,7 +27306,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -28490,7 +28529,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -28541,8 +28580,8 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -30199,7 +30238,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -30256,7 +30295,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -30313,8 +30352,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -30484,7 +30523,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -30589,7 +30628,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -30644,8 +30683,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -31033,14 +31072,14 @@
       "product_ndcs": [
         "63323-142"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Estimated recovery: TBD",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "1791593"
       ],
-      "search_text": "ifosfamide injection current injection ifosfamide injection 1 g 1 ndc 63323 142 10 fresenius kabi usa llc check wholesalers for inventory 63323 142 10 ifosfamide 1791593 oncology pediatric 63323 142",
+      "search_text": "ifosfamide injection current injection ifosfamide injection 1 g 1 ndc 63323 142 10 fresenius kabi usa llc estimated recovery tbd 63323 142 10 ifosfamide 1791593 oncology pediatric 63323 142",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -31050,8 +31089,8 @@
         "Oncology",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -31257,7 +31296,7 @@
         "0409-3793",
         "0409-3796"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -31267,7 +31306,7 @@
         "1665459",
         "1665461"
       ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 0409 3795 01 hospira inc a pfizer company next delivery and estimated recovery june 2027 shortage per manufacturer manufacturing delay 0409 3795 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 0409 3795 0409 3793 0409 3796",
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 0409 3795 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 3795 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 0409 3795 0409 3793 0409 3796",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -31276,7 +31315,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -31307,7 +31346,7 @@
         "0409-3793",
         "0409-3795"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAMUSCULAR"
       ],
@@ -31316,7 +31355,7 @@
         "1665459",
         "1665461"
       ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 60 mg 2 ml 30 mg ml ndc 0409 3796 01 hospira inc a pfizer company next delivery and estimated recovery june 2027 shortage per manufacturer manufacturing delay 0409 3796 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 0409 3796 0409 3793 0409 3795",
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 60 mg 2 ml 30 mg ml ndc 0409 3796 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 3796 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 0409 3796 0409 3793 0409 3795",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -31325,8 +31364,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-30",
-      "update_type": "Reverified"
+      "update_date": "2026-12-07",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -31924,7 +31963,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -31983,7 +32022,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -32042,7 +32081,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -32182,7 +32221,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -32228,7 +32267,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -32275,7 +32314,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -32717,7 +32756,7 @@
         "0409-1323",
         "0409-9137"
       ],
-      "related_info": "",
+      "related_info": "Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -32725,7 +32764,7 @@
         "1012066",
         "1012068"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free in plastic container injection 100 mg 5ml 2 20 mg 1 ml syringes ndc 0409 1323 05 hospira inc a pfizer company 0409 1323 05 lidocaine hydrochloride 1012066 1012068 anesthesia pediatric 0409 1323 0409 9137",
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free in plastic container injection 100 mg 5ml 2 20 mg 1 ml syringes ndc 0409 1323 05 hospira inc a pfizer company next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 1323 05 lidocaine hydrochloride 1012066 1012068 anesthesia pediatric 0409 1323 0409 9137",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -32735,8 +32774,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
-      "update_type": "Reverified"
+      "update_date": "2026-12-07",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -32849,13 +32888,13 @@
         "0409-0200",
         "0409-0002"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
       ],
       "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 250 mg 50 ml 0 5 5 mg ml ndc 0409 4275 01 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 4275 01 lidocaine hydrochloride anesthesia pediatric 0409 4275 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 0200 0409 0002",
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 250 mg 50 ml 0 5 5 mg ml ndc 0409 4275 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4275 01 lidocaine hydrochloride anesthesia pediatric 0409 4275 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -32865,7 +32904,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -33467,7 +33506,7 @@
         "0409-0200",
         "0409-0002"
       ],
-      "related_info": "Limited Supply Available. Next Delivery: August 2027; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -33475,7 +33514,7 @@
         "PERINEURAL"
       ],
       "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 40 mg 2 ml 2 20 mg ml ndc 0409 4282 01 hospira inc a pfizer company limited supply available next delivery august 2027 estimated recovery september 2027 shortage per manufacturer manufacturing delay 0409 4282 01 lidocaine hydrochloride anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 40 mg 2 ml 2 20 mg ml ndc 0409 4282 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4282 01 lidocaine hydrochloride anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33485,7 +33524,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -33557,7 +33596,7 @@
         "0409-0200",
         "0409-0002"
       ],
-      "related_info": "",
+      "related_info": "Next Delivery: January 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -33565,7 +33604,7 @@
         "PERINEURAL"
       ],
       "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 200 mg 10 ml 2 20 mg ml ndc 0409 4282 02 hospira inc a pfizer company 0409 4282 02 lidocaine hydrochloride anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 200 mg 10 ml 2 20 mg ml ndc 0409 4282 02 hospira inc a pfizer company next delivery january 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 4282 02 lidocaine hydrochloride anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33575,8 +33614,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
-      "update_type": "Reverified"
+      "update_date": "2026-12-07",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -33601,7 +33640,7 @@
       "product_ndcs": [
         "0409-4283"
       ],
-      "related_info": "",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "RETROBULBAR",
         "TOPICAL"
@@ -33609,7 +33648,7 @@
       "rxcuis": [
         "1010844"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 200 mg 5 ml 4 40 mg ml ndc 0409 4283 01 hospira inc a pfizer company 0409 4283 01 lidocaine hydrochloride 1010844 anesthesia pediatric 0409 4283",
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 200 mg 5 ml 4 40 mg ml ndc 0409 4283 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4283 01 lidocaine hydrochloride 1010844 anesthesia pediatric 0409 4283",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33619,8 +33658,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
-      "update_type": "Reverified"
+      "update_date": "2026-12-07",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -33781,7 +33820,7 @@
         "0409-0200",
         "0409-0002"
       ],
-      "related_info": "Next Delivery: August 2027; Estimated Recovery: September 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -33789,7 +33828,7 @@
         "PERINEURAL"
       ],
       "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 20 mg 2 ml 1 10 mg ml ndc 0409 4713 32 hospira inc a pfizer company next delivery august 2027 estimated recovery september 2027 shortage per manufacturer manufacturing delay 0409 4713 32 lidocaine hydrochloride anesthesia pediatric 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 20 mg 2 ml 1 10 mg ml ndc 0409 4713 32 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4713 32 lidocaine hydrochloride anesthesia pediatric 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33799,7 +33838,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -34561,7 +34600,7 @@
         "63323-201",
         "63323-202"
       ],
-      "related_info": "Next release not available at this time.  Check wholesalers for inventory.",
+      "related_info": "Next release December 2026. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -34570,7 +34609,7 @@
         "1010033",
         "1737757"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 10 mg 1 ml ndc 63323 201 02 fresenius kabi usa llc next release not available at this time check wholesalers for inventory 63323 201 02 lidocaine 1010033 1737757 anesthesia pediatric 63323 201 63323 202",
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 10 mg 1 ml ndc 63323 201 02 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 201 02 lidocaine 1010033 1737757 anesthesia pediatric 63323 201 63323 202",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -34580,7 +34619,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -34626,8 +34665,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -34672,7 +34711,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -34711,8 +34750,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -34852,7 +34891,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -34952,7 +34991,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -34997,7 +35036,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 10 mg 1 ml ndc 63323 485 27 fresenius kabi usa llc check wholesalers for inventory 63323 485 27 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 485 63323 492 63323 491 63323 495 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 10 mg 1 ml ndc 63323 485 27 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 485 27 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 485 63323 492 63323 491 63323 495 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -35007,8 +35046,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -35107,7 +35146,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Next release November 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -35152,7 +35191,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 10 mg 1 ml ndc 63323 485 57 fresenius kabi usa llc next release november 2026 check wholesalers for inventory 63323 485 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 485 63323 492 63323 491 63323 495 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 10 mg 1 ml ndc 63323 485 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 485 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 485 63323 492 63323 491 63323 495 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -35162,8 +35201,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -35317,8 +35356,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -35417,7 +35456,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Next release December 2026. Check wholesalers for inventory.",
+      "related_info": "Next release February 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -35462,7 +35501,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 20 mg 1 ml ndc 63323 486 27 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 486 27 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 486 63323 492 63323 491 63323 495 63323 485 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 20 mg 1 ml ndc 63323 486 27 fresenius kabi usa llc next release february 2027 check wholesalers for inventory 63323 486 27 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 486 63323 492 63323 491 63323 495 63323 485 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -35472,8 +35511,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -35572,7 +35611,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Next release December 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION",
         "PERINEURAL"
@@ -35617,7 +35656,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 20 mg 1 ml ndc 63323 486 57 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 486 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 486 63323 492 63323 491 63323 495 63323 485 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 20 mg 1 ml ndc 63323 486 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 486 57 xylocaine 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 486 63323 492 63323 491 63323 495 63323 485 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -35627,8 +35666,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -35713,7 +35752,7 @@
         "63323-482",
         "63323-487"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INFILTRATION"
       ],
@@ -35757,7 +35796,7 @@
         "1868028",
         "1868029"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 5 mg 1 ml ndc 63323 491 57 fresenius kabi usa llc check wholesalers for inventory 63323 491 57 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 491 63323 492 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
+      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 5 mg 1 ml ndc 63323 491 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 491 57 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 anesthesia pediatric 63323 491 63323 492 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -35767,8 +35806,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -35940,7 +35979,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -36113,7 +36152,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -36286,7 +36325,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -36396,7 +36435,7 @@
         "63323-493",
         "63323-496"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "EPIDURAL",
         "INFILTRATION",
@@ -36449,7 +36488,7 @@
         "1737763",
         "1737764"
       ],
-      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 10 mg 1 ml ndc 63323 492 57 fresenius kabi usa llc check wholesalers for inventory 63323 492 57 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 1737636 1737637 1737640 1737641 1737763 1737764 anesthesia pediatric 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487 63323 493 63323 496",
+      "search_text": "lidocaine hydrochloride injection current injection xylocaine injection 10 mg 1 ml ndc 63323 492 57 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 492 57 xylocaine mpf 1010033 1010035 1010671 1010673 1010688 1010692 1010745 1010749 1010751 1010755 1010759 1010763 1010900 1010902 1737343 1737345 1737562 1737563 1737566 1737567 1737568 1737569 1737570 1737571 1737757 1737758 1737761 1737762 1867938 1867940 1867943 1867944 1867992 1867993 1867996 1867997 1868028 1868029 1737636 1737637 1737640 1737641 1737763 1737764 anesthesia pediatric 63323 492 63323 491 63323 495 63323 485 63323 486 63323 484 63323 489 63323 488 63323 481 63323 483 63323 482 63323 487 63323 493 63323 496",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -36459,8 +36498,8 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -36522,7 +36561,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -36585,7 +36624,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -36742,7 +36781,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -36899,7 +36938,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -36962,7 +37001,7 @@
         "Anesthesia",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -44827,8 +44866,8 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -45631,7 +45670,7 @@
         "Oncology",
         "Rheumatology"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -45862,7 +45901,7 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -45883,7 +45922,7 @@
       "product_ndcs": [
         "63323-123"
       ],
-      "related_info": "8 mos dating available by request (7-31-2027 expiry). Check wholesaler for inventory.",
+      "related_info": "7 mos dating available by request (7-31-2027 expiry). Check wholesaler for inventory.",
       "routes": [
         "INTRA-ARTERIAL",
         "INTRAMUSCULAR",
@@ -45892,7 +45931,7 @@
       "rxcuis": [
         "1946772"
       ],
-      "search_text": "methotrexate sodium injection current injection methotrexate sodium injection 25 mg 1 ml ndc 63323 123 10 fresenius kabi usa llc 8 mos dating available by request 7 31 2027 expiry check wholesaler for inventory 63323 123 10 methotrexate 1946772 rheumatology oncology 63323 123",
+      "search_text": "methotrexate sodium injection current injection methotrexate sodium injection 25 mg 1 ml ndc 63323 123 10 fresenius kabi usa llc 7 mos dating available by request 7 31 2027 expiry check wholesaler for inventory 63323 123 10 methotrexate 1946772 rheumatology oncology 63323 123",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -45902,7 +45941,7 @@
         "Rheumatology",
         "Oncology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -50307,7 +50346,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -50363,7 +50402,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -50419,7 +50458,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -50475,7 +50514,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -50531,7 +50570,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -50587,8 +50626,8 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -50638,7 +50677,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -51385,7 +51424,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -51495,7 +51534,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -51550,7 +51589,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -51754,8 +51793,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -52628,8 +52667,8 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -53894,7 +53933,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -53940,7 +53979,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -53986,7 +54025,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -54624,7 +54663,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -55440,14 +55479,14 @@
       "product_ndcs": [
         "63323-426"
       ],
-      "related_info": "Next release December 2026. Check wholesalers for inventory.",
+      "related_info": "Check wholesalers for inventory",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "1234995"
       ],
-      "search_text": "rocuronium bromide injection current injection rocuronium bromide injection 10 mg 1 ml ndc 63323 426 05 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 426 05 rocuronium 1234995 anesthesia 63323 426",
+      "search_text": "rocuronium bromide injection current injection rocuronium bromide injection 10 mg 1 ml ndc 63323 426 05 fresenius kabi usa llc check wholesalers for inventory 63323 426 05 rocuronium 1234995 anesthesia 63323 426",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -55456,8 +55495,8 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -55498,7 +55537,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -55536,7 +55575,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -55567,7 +55606,7 @@
         "65219-695",
         "65219-697"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release December 2026. Check wholesalers for inventory.",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -55575,7 +55614,7 @@
         "2720024",
         "2720026"
       ],
-      "search_text": "rocuronium bromide injection current injection rocuronium bromide injection 10 mg 1 ml ndc 65219 442 05 fresenius kabi usa llc check wholesalers for inventory 65219 442 05 rocuronium 2720024 2720026 anesthesia 65219 442 65219 444 65219 695 65219 697",
+      "search_text": "rocuronium bromide injection current injection rocuronium bromide injection 10 mg 1 ml ndc 65219 442 05 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 65219 442 05 rocuronium 2720024 2720026 anesthesia 65219 442 65219 444 65219 695 65219 697",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -55584,8 +55623,8 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -55632,7 +55671,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -56882,7 +56921,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57000,8 +57039,8 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -57118,7 +57157,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57236,7 +57275,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57354,7 +57393,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57472,7 +57511,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57590,7 +57629,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57708,7 +57747,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57829,7 +57868,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -57950,7 +57989,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58071,7 +58110,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58192,7 +58231,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58313,7 +58352,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58434,7 +58473,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58536,7 +58575,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58638,7 +58677,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58747,7 +58786,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58856,7 +58895,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -58965,7 +59004,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -59074,7 +59113,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -59117,7 +59156,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -59160,7 +59199,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -60866,7 +60905,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -60910,7 +60949,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -61357,7 +61396,7 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Reverified"
     },
     {
@@ -61445,8 +61484,8 @@
       "therapeutic_categories": [
         "Other"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Revised"
+      "update_date": "2026-12-08",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -63118,238 +63157,6 @@
         "Neurology"
       ],
       "update_date": "2026-05-21",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "AMPICILLIN"
-      ],
-      "company_name": "Sandoz Inc.",
-      "discontinued_date": "2025-12-08",
-      "dosage_form": "Injection",
-      "generic_name": "Ampicillin Sodium Injection",
-      "id": "01cc7af231880e64",
-      "initial_posting_date": "2025-12-08",
-      "package_ndc": "0781-9404-95",
-      "package_ndcs": [
-        "0781-9401-78",
-        "0781-9401-95",
-        "0781-9402-78",
-        "0781-9402-95",
-        "0781-9407-78",
-        "0781-9407-95",
-        "0781-9404-85",
-        "0781-9404-95",
-        "0781-9408-80",
-        "0781-9408-95"
-      ],
-      "presentation": "Ampicillin Sodium, Injection, 1 g (NDC 0781-9404-95)",
-      "product_ndcs": [
-        "0781-9404",
-        "0781-9401",
-        "0781-9402",
-        "0781-9407",
-        "0781-9408"
-      ],
-      "related_info": "Discontinuation of private label only",
-      "routes": [
-        "INTRAMUSCULAR",
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "308207",
-        "1721473",
-        "1721474",
-        "1721475",
-        "1721476"
-      ],
-      "search_text": "ampicillin sodium injection to be discontinued injection ampicillin sodium injection 1 g ndc 0781 9404 95 sandoz inc discontinuation of private label only 0781 9404 95 ampicillin 308207 1721473 1721474 1721475 1721476 anti infective 0781 9404 0781 9401 0781 9402 0781 9407 0781 9408",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "AMPICILLIN SODIUM"
-      ],
-      "therapeutic_categories": [
-        "Anti-Infective"
-      ],
-      "update_date": "2025-12-08",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "AMPICILLIN"
-      ],
-      "company_name": "Sandoz Inc.",
-      "discontinued_date": "2025-12-08",
-      "dosage_form": "Injection",
-      "generic_name": "Ampicillin Sodium Injection",
-      "id": "ce4ca46f46af4ea6",
-      "initial_posting_date": "2025-12-08",
-      "package_ndc": "0781-9408-95",
-      "package_ndcs": [
-        "0781-9401-78",
-        "0781-9401-95",
-        "0781-9402-78",
-        "0781-9402-95",
-        "0781-9407-78",
-        "0781-9407-95",
-        "0781-9404-85",
-        "0781-9404-95",
-        "0781-9408-80",
-        "0781-9408-95"
-      ],
-      "presentation": "Ampicillin Sodium, Injection, 2 g (NDC 0781-9408-95)",
-      "product_ndcs": [
-        "0781-9408",
-        "0781-9401",
-        "0781-9402",
-        "0781-9407",
-        "0781-9404"
-      ],
-      "related_info": "Discontinuation of private label only",
-      "routes": [
-        "INTRAMUSCULAR",
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "308207",
-        "1721473",
-        "1721474",
-        "1721475",
-        "1721476"
-      ],
-      "search_text": "ampicillin sodium injection to be discontinued injection ampicillin sodium injection 2 g ndc 0781 9408 95 sandoz inc discontinuation of private label only 0781 9408 95 ampicillin 308207 1721473 1721474 1721475 1721476 anti infective 0781 9408 0781 9401 0781 9402 0781 9407 0781 9404",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "AMPICILLIN SODIUM"
-      ],
-      "therapeutic_categories": [
-        "Anti-Infective"
-      ],
-      "update_date": "2025-12-08",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "AMPICILLIN"
-      ],
-      "company_name": "Sandoz Inc.",
-      "discontinued_date": "2025-12-08",
-      "dosage_form": "Injection",
-      "generic_name": "Ampicillin Sodium Injection",
-      "id": "14112b52415926bb",
-      "initial_posting_date": "2025-12-08",
-      "package_ndc": "0781-9409-95",
-      "package_ndcs": [
-        "0781-9409-46",
-        "0781-9409-95"
-      ],
-      "presentation": "Ampicillin Sodium, Injection, 10 g (NDC 0781-9409-95)",
-      "product_ndcs": [
-        "0781-9409"
-      ],
-      "related_info": "Discontinuation of private label only",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "789980"
-      ],
-      "search_text": "ampicillin sodium injection to be discontinued injection ampicillin sodium injection 10 g ndc 0781 9409 95 sandoz inc discontinuation of private label only 0781 9409 95 ampicillin 789980 anti infective 0781 9409",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "AMPICILLIN SODIUM"
-      ],
-      "therapeutic_categories": [
-        "Anti-Infective"
-      ],
-      "update_date": "2025-12-08",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "AMPICILLIN"
-      ],
-      "company_name": "Sandoz Inc.",
-      "discontinued_date": "2025-12-08",
-      "dosage_form": "Injection",
-      "generic_name": "Ampicillin Sodium Injection",
-      "id": "ea45555d7a4e635b",
-      "initial_posting_date": "2025-12-08",
-      "package_ndc": "0781-9412-92",
-      "package_ndcs": [
-        "0781-9412-15",
-        "0781-9412-92",
-        "0781-9413-15",
-        "0781-9413-92"
-      ],
-      "presentation": "Ampicillin Sodium, Injection, 1 g (NDC 0781-9412-92)",
-      "product_ndcs": [
-        "0781-9412",
-        "0781-9413"
-      ],
-      "related_info": "Discontinuation of private label only",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "1721475",
-        "1721476"
-      ],
-      "search_text": "ampicillin sodium injection to be discontinued injection ampicillin sodium injection 1 g ndc 0781 9412 92 sandoz inc discontinuation of private label only 0781 9412 92 ampicillin 1721475 1721476 anti infective 0781 9412 0781 9413",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "AMPICILLIN SODIUM"
-      ],
-      "therapeutic_categories": [
-        "Anti-Infective"
-      ],
-      "update_date": "2025-12-08",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "AMPICILLIN"
-      ],
-      "company_name": "Sandoz Inc.",
-      "discontinued_date": "2025-12-08",
-      "dosage_form": "Injection",
-      "generic_name": "Ampicillin Sodium Injection",
-      "id": "48a492cc53feec68",
-      "initial_posting_date": "2025-12-08",
-      "package_ndc": "0781-9413-92",
-      "package_ndcs": [
-        "0781-9412-15",
-        "0781-9412-92",
-        "0781-9413-15",
-        "0781-9413-92"
-      ],
-      "presentation": "Ampicillin Sodium, Injection, 2 g (NDC 0781-9413-92)",
-      "product_ndcs": [
-        "0781-9413",
-        "0781-9412"
-      ],
-      "related_info": "Discontinuation of private label only",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "1721475",
-        "1721476"
-      ],
-      "search_text": "ampicillin sodium injection to be discontinued injection ampicillin sodium injection 2 g ndc 0781 9413 92 sandoz inc discontinuation of private label only 0781 9413 92 ampicillin 1721475 1721476 anti infective 0781 9413 0781 9412",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "AMPICILLIN SODIUM"
-      ],
-      "therapeutic_categories": [
-        "Anti-Infective"
-      ],
-      "update_date": "2025-12-08",
       "update_type": "New"
     },
     {
@@ -74017,9 +73824,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "FLUOCINONIDE"
-      ],
+      "brand_names": [],
       "company_name": "Teva Pharmaceuticals USA, Inc.",
       "discontinued_date": "2026-10-02",
       "dosage_form": "Ointment",
@@ -74027,38 +73832,16 @@
       "id": "46895b32c1f38a65",
       "initial_posting_date": "2026-10-02",
       "package_ndc": "0093-0264-15",
-      "package_ndcs": [
-        "0093-0263-15",
-        "0093-0263-30",
-        "0093-0263-92",
-        "0093-0262-15",
-        "0093-0262-30",
-        "0093-0262-92",
-        "0093-0264-15",
-        "0093-0264-30",
-        "0093-0264-92"
-      ],
+      "package_ndcs": [],
       "presentation": "Fluocinonide, Ointment, .5 mg/1 g (NDC 0093-0264-15)",
-      "product_ndcs": [
-        "0093-0264",
-        "0093-0263",
-        "0093-0262"
-      ],
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "TOPICAL"
-      ],
-      "rxcuis": [
-        "103456",
-        "103457",
-        "1801283"
-      ],
-      "search_text": "fluocinonide ointment to be discontinued ointment fluocinonide ointment 5 mg 1 g ndc 0093 0264 15 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 0264 15 fluocinonide 103456 103457 1801283 dermatology 0093 0264 0093 0263 0093 0262",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "fluocinonide ointment to be discontinued ointment fluocinonide ointment 5 mg 1 g ndc 0093 0264 15 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 0264 15 dermatology",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "FLUOCINONIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Dermatology"
       ],
@@ -74066,9 +73849,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "FLUOCINONIDE"
-      ],
+      "brand_names": [],
       "company_name": "Teva Pharmaceuticals USA, Inc.",
       "discontinued_date": "2026-10-02",
       "dosage_form": "Ointment",
@@ -74076,38 +73857,16 @@
       "id": "ff03514c2c951510",
       "initial_posting_date": "2026-10-02",
       "package_ndc": "0093-0264-30",
-      "package_ndcs": [
-        "0093-0263-15",
-        "0093-0263-30",
-        "0093-0263-92",
-        "0093-0262-15",
-        "0093-0262-30",
-        "0093-0262-92",
-        "0093-0264-15",
-        "0093-0264-30",
-        "0093-0264-92"
-      ],
+      "package_ndcs": [],
       "presentation": "Fluocinonide, Ointment, .5 mg/1 g (NDC 0093-0264-30)",
-      "product_ndcs": [
-        "0093-0264",
-        "0093-0263",
-        "0093-0262"
-      ],
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "TOPICAL"
-      ],
-      "rxcuis": [
-        "103456",
-        "103457",
-        "1801283"
-      ],
-      "search_text": "fluocinonide ointment to be discontinued ointment fluocinonide ointment 5 mg 1 g ndc 0093 0264 30 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 0264 30 fluocinonide 103456 103457 1801283 dermatology 0093 0264 0093 0263 0093 0262",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "fluocinonide ointment to be discontinued ointment fluocinonide ointment 5 mg 1 g ndc 0093 0264 30 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 0264 30 dermatology",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "FLUOCINONIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Dermatology"
       ],
@@ -74115,9 +73874,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "FLUOCINONIDE"
-      ],
+      "brand_names": [],
       "company_name": "Teva Pharmaceuticals USA, Inc.",
       "discontinued_date": "2026-10-02",
       "dosage_form": "Ointment",
@@ -74125,38 +73882,16 @@
       "id": "961c2a092b08a828",
       "initial_posting_date": "2026-10-02",
       "package_ndc": "0093-0264-92",
-      "package_ndcs": [
-        "0093-0263-15",
-        "0093-0263-30",
-        "0093-0263-92",
-        "0093-0262-15",
-        "0093-0262-30",
-        "0093-0262-92",
-        "0093-0264-15",
-        "0093-0264-30",
-        "0093-0264-92"
-      ],
+      "package_ndcs": [],
       "presentation": "Fluocinonide, Ointment, .5 mg/1 g (NDC 0093-0264-92)",
-      "product_ndcs": [
-        "0093-0264",
-        "0093-0263",
-        "0093-0262"
-      ],
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "TOPICAL"
-      ],
-      "rxcuis": [
-        "103456",
-        "103457",
-        "1801283"
-      ],
-      "search_text": "fluocinonide ointment to be discontinued ointment fluocinonide ointment 5 mg 1 g ndc 0093 0264 92 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 0264 92 fluocinonide 103456 103457 1801283 dermatology 0093 0264 0093 0263 0093 0262",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "fluocinonide ointment to be discontinued ointment fluocinonide ointment 5 mg 1 g ndc 0093 0264 92 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 0264 92 dermatology",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "FLUOCINONIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Dermatology"
       ],
@@ -74974,51 +74709,6 @@
         "GADOTERATE MEGLUMINE"
       ],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-05-21",
-      "dosage_form": "Injection",
-      "generic_name": "Gadoterate Meglumine Injection",
-      "id": "d9f7c2f5b4111faf",
-      "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-084-15",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
-      "product_ndcs": [
-        "65219-084",
-        "65219-080",
-        "65219-082",
-        "65219-086"
-      ],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "therapeutic_categories": [
-        "Medical Imaging"
-      ],
-      "update_date": "2026-05-21",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
@@ -75067,9 +74757,9 @@
       "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "983c82fe00083f4e",
+      "id": "d9f7c2f5b4111faf",
       "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-086-20",
+      "package_ndc": "65219-084-15",
       "package_ndcs": [
         "65219-080-01",
         "65219-080-05",
@@ -75080,19 +74770,19 @@
         "65219-086-01",
         "65219-086-20"
       ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
       "product_ndcs": [
-        "65219-086",
+        "65219-084",
         "65219-080",
         "65219-082",
-        "65219-084"
+        "65219-086"
       ],
       "related_info": "Discontinuation of the manufacture of the drug",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -75147,6 +74837,51 @@
         "Medical Imaging"
       ],
       "update_date": "2026-06-30",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "discontinued_date": "2026-05-21",
+      "dosage_form": "Injection",
+      "generic_name": "Gadoterate Meglumine Injection",
+      "id": "983c82fe00083f4e",
+      "initial_posting_date": "2026-05-21",
+      "package_ndc": "65219-086-20",
+      "package_ndcs": [
+        "65219-080-01",
+        "65219-080-05",
+        "65219-082-01",
+        "65219-082-10",
+        "65219-084-01",
+        "65219-084-15",
+        "65219-086-01",
+        "65219-086-20"
+      ],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "product_ndcs": [
+        "65219-086",
+        "65219-080",
+        "65219-082",
+        "65219-084"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [],
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "therapeutic_categories": [
+        "Medical Imaging"
+      ],
+      "update_date": "2026-05-21",
       "update_type": "New"
     },
     {
@@ -77736,7 +77471,9 @@
       "update_type": "New"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "PROVERA"
+      ],
       "company_name": "Pfizer Inc.",
       "discontinued_date": "2026-08-31",
       "dosage_form": "Tablet",
@@ -77744,16 +77481,28 @@
       "id": "3508186a93efb6ad",
       "initial_posting_date": "2026-08-31",
       "package_ndc": "0009-0051-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0009-0065-01",
+        "0009-0287-01",
+        "0009-0051-01"
+      ],
       "presentation": "PROVERA, Tablet, 10 mg (NDC 0009-0051-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0009-0051",
+        "0009-0065",
+        "0009-0287"
+      ],
       "related_info": "Discontinuation of the manufacture of the drug; Withdrawal from sale expected September 2026.",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 10 mg ndc 0009 0051 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected september 2026 0009 0051 01 urology",
+      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 10 mg ndc 0009 0051 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected september 2026 0009 0051 01 provera urology 0009 0051 0009 0065 0009 0287",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [],
+      "substances": [
+        "MEDROXYPROGESTERONE ACETATE"
+      ],
       "therapeutic_categories": [
         "Urology"
       ],
@@ -77761,7 +77510,9 @@
       "update_type": "New"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "PROVERA"
+      ],
       "company_name": "Pfizer Inc.",
       "discontinued_date": "2026-08-31",
       "dosage_form": "Tablet",
@@ -77769,16 +77520,28 @@
       "id": "9a7fcf403f2f2ecf",
       "initial_posting_date": "2026-08-31",
       "package_ndc": "0009-0065-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0009-0065-01",
+        "0009-0287-01",
+        "0009-0051-01"
+      ],
       "presentation": "PROVERA, Tablet, 2.5 mg (NDC 0009-0065-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0009-0065",
+        "0009-0287",
+        "0009-0051"
+      ],
       "related_info": "Discontinuation of the manufacture of the drug; Withdrawal from sale expected early October 2026.",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 2 5 mg ndc 0009 0065 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected early october 2026 0009 0065 01 urology",
+      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 2 5 mg ndc 0009 0065 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected early october 2026 0009 0065 01 provera urology 0009 0065 0009 0287 0009 0051",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [],
+      "substances": [
+        "MEDROXYPROGESTERONE ACETATE"
+      ],
       "therapeutic_categories": [
         "Urology"
       ],
@@ -77786,7 +77549,9 @@
       "update_type": "New"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "PROVERA"
+      ],
       "company_name": "Pfizer Inc.",
       "discontinued_date": "2026-11-19",
       "dosage_form": "Tablet",
@@ -77794,16 +77559,28 @@
       "id": "6f9b562a5a6f45a4",
       "initial_posting_date": "2026-11-19",
       "package_ndc": "0009-0287-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0009-0065-01",
+        "0009-0287-01",
+        "0009-0051-01"
+      ],
       "presentation": "Provera, Tablet, 5 mg (NDC 0009-0287-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0009-0287",
+        "0009-0065",
+        "0009-0051"
+      ],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 5 mg ndc 0009 0287 01 pfizer inc discontinuation of the manufacture of the drug 0009 0287 01 urology",
+      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 5 mg ndc 0009 0287 01 pfizer inc discontinuation of the manufacture of the drug 0009 0287 01 provera urology 0009 0287 0009 0065 0009 0051",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [],
+      "substances": [
+        "MEDROXYPROGESTERONE ACETATE"
+      ],
       "therapeutic_categories": [
         "Urology"
       ],
@@ -85045,17 +84822,17 @@
     "api_url": "https://api.fda.gov/drug/shortages.json",
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "docs_url": "https://open.fda.gov/apis/drug/drugshortages/",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "license_url": "https://open.fda.gov/license/",
     "name": "openFDA Drug Shortages",
     "terms_url": "https://open.fda.gov/terms/"
   },
   "summary": {
     "status_counts": {
-      "Current": 1116,
+      "Current": 1117,
       "Resolved": 59,
-      "To Be Discontinued": 425
+      "To Be Discontinued": 420
     },
-    "total_records": 1600
+    "total_records": 1596
   }
 }
