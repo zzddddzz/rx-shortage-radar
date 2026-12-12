@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:25:23+00:00",
+  "generated_at": "2026-12-12T09:22:42+00:00",
   "records": [
     {
       "brand_names": [
@@ -1521,8 +1521,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 0527 0760 37 lannett company inc 0527 0760 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 0527 0760 0527 0761 0527 0762 0527 0763 0527 0764 0527 0765 0527 0766",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 0527 0760 37 lannett company inc 0527 0760 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 0527 0760 0527 0761 0527 0762 0527 0763 0527 0764 0527 0765 0527 0766",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -1571,8 +1579,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 0527 0761 37 lannett company inc 0527 0761 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 0527 0761 0527 0760 0527 0762 0527 0763 0527 0764 0527 0765 0527 0766",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 0527 0761 37 lannett company inc 0527 0761 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 0527 0761 0527 0760 0527 0762 0527 0763 0527 0764 0527 0765 0527 0766",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -1621,8 +1637,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 125 mg 3 125 mg 3 125 mg 3 125 mg ndc 0527 0763 37 lannett company inc estimated recovery december 2026 0527 0763 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 0527 0763 0527 0760 0527 0761 0527 0762 0527 0764 0527 0765 0527 0766",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 125 mg 3 125 mg 3 125 mg 3 125 mg ndc 0527 0763 37 lannett company inc estimated recovery december 2026 0527 0763 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 0527 0763 0527 0760 0527 0761 0527 0762 0527 0764 0527 0765 0527 0766",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -1671,8 +1695,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 0527 0764 37 lannett company inc 0527 0764 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 0527 0764 0527 0760 0527 0761 0527 0762 0527 0763 0527 0765 0527 0766",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 0527 0764 37 lannett company inc 0527 0764 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 0527 0764 0527 0760 0527 0761 0527 0762 0527 0763 0527 0765 0527 0766",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -1721,8 +1753,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 0527 0766 37 lannett company inc estimated recovery tbd 0527 0766 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 0527 0766 0527 0760 0527 0761 0527 0762 0527 0763 0527 0764 0527 0765",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 0527 0766 37 lannett company inc estimated recovery tbd 0527 0766 37 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 0527 0766 0527 0760 0527 0761 0527 0762 0527 0763 0527 0764 0527 0765",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -2649,9 +2689,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
-      ],
+      "brand_names": [],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -2659,75 +2697,16 @@
       "id": "e718e10bd27d3184",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "13107-068-01",
-      "package_ndcs": [
-        "13107-068-50",
-        "13107-068-01",
-        "13107-068-25",
-        "13107-068-05",
-        "13107-068-99",
-        "13107-069-50",
-        "13107-069-01",
-        "13107-069-25",
-        "13107-069-05",
-        "13107-069-99",
-        "13107-070-50",
-        "13107-070-01",
-        "13107-070-25",
-        "13107-070-05",
-        "13107-070-99",
-        "13107-071-50",
-        "13107-071-01",
-        "13107-071-25",
-        "13107-071-05",
-        "13107-071-99",
-        "13107-072-50",
-        "13107-072-01",
-        "13107-072-25",
-        "13107-072-05",
-        "13107-072-99",
-        "13107-073-50",
-        "13107-073-01",
-        "13107-073-25",
-        "13107-073-05",
-        "13107-073-99",
-        "13107-074-50",
-        "13107-074-01",
-        "13107-074-25",
-        "13107-074-05",
-        "13107-074-99"
-      ],
+      "package_ndcs": [],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 1.25 mg; 1.25 mg; 1.25 mg; 1.25 mg (NDC 13107-068-01)",
-      "product_ndcs": [
-        "13107-068",
-        "13107-069",
-        "13107-070",
-        "13107-071",
-        "13107-072",
-        "13107-073",
-        "13107-074"
-      ],
+      "product_ndcs": [],
       "related_info": "Estimated availability: April 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "541363",
-        "541878",
-        "541892",
-        "577957",
-        "577961",
-        "687043",
-        "1009145"
-      ],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 13107 068 01 aurobindo pharma usa estimated availability april 2027 13107 068 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 13107 068 13107 069 13107 070 13107 071 13107 072 13107 073 13107 074",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 13107 068 01 aurobindo pharma usa estimated availability april 2027 13107 068 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "DEXTROAMPHETAMINE SACCHARATE",
-        "AMPHETAMINE ASPARTATE MONOHYDRATE",
-        "DEXTROAMPHETAMINE SULFATE",
-        "AMPHETAMINE SULFATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -2735,9 +2714,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
-      ],
+      "brand_names": [],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -2745,75 +2722,16 @@
       "id": "9cb4b87a7b78f3b2",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "13107-069-01",
-      "package_ndcs": [
-        "13107-068-50",
-        "13107-068-01",
-        "13107-068-25",
-        "13107-068-05",
-        "13107-068-99",
-        "13107-069-50",
-        "13107-069-01",
-        "13107-069-25",
-        "13107-069-05",
-        "13107-069-99",
-        "13107-070-50",
-        "13107-070-01",
-        "13107-070-25",
-        "13107-070-05",
-        "13107-070-99",
-        "13107-071-50",
-        "13107-071-01",
-        "13107-071-25",
-        "13107-071-05",
-        "13107-071-99",
-        "13107-072-50",
-        "13107-072-01",
-        "13107-072-25",
-        "13107-072-05",
-        "13107-072-99",
-        "13107-073-50",
-        "13107-073-01",
-        "13107-073-25",
-        "13107-073-05",
-        "13107-073-99",
-        "13107-074-50",
-        "13107-074-01",
-        "13107-074-25",
-        "13107-074-05",
-        "13107-074-99"
-      ],
+      "package_ndcs": [],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 1.875 mg; 1.875 mg; 1.875 mg; 1.875 mg (NDC 13107-069-01)",
-      "product_ndcs": [
-        "13107-069",
-        "13107-068",
-        "13107-070",
-        "13107-071",
-        "13107-072",
-        "13107-073",
-        "13107-074"
-      ],
+      "product_ndcs": [],
       "related_info": "Estimated availability: April 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "541363",
-        "541878",
-        "541892",
-        "577957",
-        "577961",
-        "687043",
-        "1009145"
-      ],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 13107 069 01 aurobindo pharma usa estimated availability april 2027 13107 069 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 13107 069 13107 068 13107 070 13107 071 13107 072 13107 073 13107 074",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 13107 069 01 aurobindo pharma usa estimated availability april 2027 13107 069 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "DEXTROAMPHETAMINE SACCHARATE",
-        "AMPHETAMINE ASPARTATE MONOHYDRATE",
-        "DEXTROAMPHETAMINE SULFATE",
-        "AMPHETAMINE SULFATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -2821,9 +2739,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
-      ],
+      "brand_names": [],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -2831,75 +2747,16 @@
       "id": "3a83c92f721908d0",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "13107-070-01",
-      "package_ndcs": [
-        "13107-068-50",
-        "13107-068-01",
-        "13107-068-25",
-        "13107-068-05",
-        "13107-068-99",
-        "13107-069-50",
-        "13107-069-01",
-        "13107-069-25",
-        "13107-069-05",
-        "13107-069-99",
-        "13107-070-50",
-        "13107-070-01",
-        "13107-070-25",
-        "13107-070-05",
-        "13107-070-99",
-        "13107-071-50",
-        "13107-071-01",
-        "13107-071-25",
-        "13107-071-05",
-        "13107-071-99",
-        "13107-072-50",
-        "13107-072-01",
-        "13107-072-25",
-        "13107-072-05",
-        "13107-072-99",
-        "13107-073-50",
-        "13107-073-01",
-        "13107-073-25",
-        "13107-073-05",
-        "13107-073-99",
-        "13107-074-50",
-        "13107-074-01",
-        "13107-074-25",
-        "13107-074-05",
-        "13107-074-99"
-      ],
+      "package_ndcs": [],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 2.5 mg; 2.5 mg; 2.5 mg; 2.5 mg (NDC 13107-070-01)",
-      "product_ndcs": [
-        "13107-070",
-        "13107-068",
-        "13107-069",
-        "13107-071",
-        "13107-072",
-        "13107-073",
-        "13107-074"
-      ],
+      "product_ndcs": [],
       "related_info": "Estimated availability: April 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "541363",
-        "541878",
-        "541892",
-        "577957",
-        "577961",
-        "687043",
-        "1009145"
-      ],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 13107 070 01 aurobindo pharma usa estimated availability april 2027 13107 070 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 13107 070 13107 068 13107 069 13107 071 13107 072 13107 073 13107 074",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 13107 070 01 aurobindo pharma usa estimated availability april 2027 13107 070 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "DEXTROAMPHETAMINE SACCHARATE",
-        "AMPHETAMINE ASPARTATE MONOHYDRATE",
-        "DEXTROAMPHETAMINE SULFATE",
-        "AMPHETAMINE SULFATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -2907,9 +2764,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
-      ],
+      "brand_names": [],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -2917,75 +2772,16 @@
       "id": "32e07f4ff5083d56",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "13107-072-01",
-      "package_ndcs": [
-        "13107-068-50",
-        "13107-068-01",
-        "13107-068-25",
-        "13107-068-05",
-        "13107-068-99",
-        "13107-069-50",
-        "13107-069-01",
-        "13107-069-25",
-        "13107-069-05",
-        "13107-069-99",
-        "13107-070-50",
-        "13107-070-01",
-        "13107-070-25",
-        "13107-070-05",
-        "13107-070-99",
-        "13107-071-50",
-        "13107-071-01",
-        "13107-071-25",
-        "13107-071-05",
-        "13107-071-99",
-        "13107-072-50",
-        "13107-072-01",
-        "13107-072-25",
-        "13107-072-05",
-        "13107-072-99",
-        "13107-073-50",
-        "13107-073-01",
-        "13107-073-25",
-        "13107-073-05",
-        "13107-073-99",
-        "13107-074-50",
-        "13107-074-01",
-        "13107-074-25",
-        "13107-074-05",
-        "13107-074-99"
-      ],
+      "package_ndcs": [],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 3.75 mg; 3.75 mg; 3.75 mg; 3.75 mg (NDC 13107-072-01)",
-      "product_ndcs": [
-        "13107-072",
-        "13107-068",
-        "13107-069",
-        "13107-070",
-        "13107-071",
-        "13107-073",
-        "13107-074"
-      ],
+      "product_ndcs": [],
       "related_info": "Estimated availability: April 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "541363",
-        "541878",
-        "541892",
-        "577957",
-        "577961",
-        "687043",
-        "1009145"
-      ],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 13107 072 01 aurobindo pharma usa estimated availability april 2027 13107 072 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 13107 072 13107 068 13107 069 13107 070 13107 071 13107 073 13107 074",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 13107 072 01 aurobindo pharma usa estimated availability april 2027 13107 072 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "DEXTROAMPHETAMINE SACCHARATE",
-        "AMPHETAMINE ASPARTATE MONOHYDRATE",
-        "DEXTROAMPHETAMINE SULFATE",
-        "AMPHETAMINE SULFATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -2993,9 +2789,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
-      ],
+      "brand_names": [],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -3003,75 +2797,16 @@
       "id": "02f315808e3bf575",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "13107-073-01",
-      "package_ndcs": [
-        "13107-068-50",
-        "13107-068-01",
-        "13107-068-25",
-        "13107-068-05",
-        "13107-068-99",
-        "13107-069-50",
-        "13107-069-01",
-        "13107-069-25",
-        "13107-069-05",
-        "13107-069-99",
-        "13107-070-50",
-        "13107-070-01",
-        "13107-070-25",
-        "13107-070-05",
-        "13107-070-99",
-        "13107-071-50",
-        "13107-071-01",
-        "13107-071-25",
-        "13107-071-05",
-        "13107-071-99",
-        "13107-072-50",
-        "13107-072-01",
-        "13107-072-25",
-        "13107-072-05",
-        "13107-072-99",
-        "13107-073-50",
-        "13107-073-01",
-        "13107-073-25",
-        "13107-073-05",
-        "13107-073-99",
-        "13107-074-50",
-        "13107-074-01",
-        "13107-074-25",
-        "13107-074-05",
-        "13107-074-99"
-      ],
+      "package_ndcs": [],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 5 mg; 5 mg; 5 mg; 5 mg (NDC 13107-073-01)",
-      "product_ndcs": [
-        "13107-073",
-        "13107-068",
-        "13107-069",
-        "13107-070",
-        "13107-071",
-        "13107-072",
-        "13107-074"
-      ],
+      "product_ndcs": [],
       "related_info": "Estimated availability: April 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "541363",
-        "541878",
-        "541892",
-        "577957",
-        "577961",
-        "687043",
-        "1009145"
-      ],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 13107 073 01 aurobindo pharma usa estimated availability april 2027 13107 073 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 13107 073 13107 068 13107 069 13107 070 13107 071 13107 072 13107 074",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 13107 073 01 aurobindo pharma usa estimated availability april 2027 13107 073 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "DEXTROAMPHETAMINE SACCHARATE",
-        "AMPHETAMINE ASPARTATE MONOHYDRATE",
-        "DEXTROAMPHETAMINE SULFATE",
-        "AMPHETAMINE SULFATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -3079,9 +2814,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "DEXTROAMPHETAMINE SACCHARATE, AMPHETAMINE ASPARTATE, DEXTROAMPHETAMINE SULFATE AND AMPHETAMINE SULFATE"
-      ],
+      "brand_names": [],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -3089,75 +2822,16 @@
       "id": "4f721a0b8188d8e7",
       "initial_posting_date": "2022-10-12",
       "package_ndc": "13107-074-01",
-      "package_ndcs": [
-        "13107-068-50",
-        "13107-068-01",
-        "13107-068-25",
-        "13107-068-05",
-        "13107-068-99",
-        "13107-069-50",
-        "13107-069-01",
-        "13107-069-25",
-        "13107-069-05",
-        "13107-069-99",
-        "13107-070-50",
-        "13107-070-01",
-        "13107-070-25",
-        "13107-070-05",
-        "13107-070-99",
-        "13107-071-50",
-        "13107-071-01",
-        "13107-071-25",
-        "13107-071-05",
-        "13107-071-99",
-        "13107-072-50",
-        "13107-072-01",
-        "13107-072-25",
-        "13107-072-05",
-        "13107-072-99",
-        "13107-073-50",
-        "13107-073-01",
-        "13107-073-25",
-        "13107-073-05",
-        "13107-073-99",
-        "13107-074-50",
-        "13107-074-01",
-        "13107-074-25",
-        "13107-074-05",
-        "13107-074-99"
-      ],
+      "package_ndcs": [],
       "presentation": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate, Tablet, 7.5 mg; 7.5 mg; 7.5 mg; 7.5 mg (NDC 13107-074-01)",
-      "product_ndcs": [
-        "13107-074",
-        "13107-068",
-        "13107-069",
-        "13107-070",
-        "13107-071",
-        "13107-072",
-        "13107-073"
-      ],
+      "product_ndcs": [],
       "related_info": "Estimated availability: April 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "541363",
-        "541878",
-        "541892",
-        "577957",
-        "577961",
-        "687043",
-        "1009145"
-      ],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 13107 074 01 aurobindo pharma usa estimated availability april 2027 13107 074 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 13107 074 13107 068 13107 069 13107 070 13107 071 13107 072 13107 073",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 13107 074 01 aurobindo pharma usa estimated availability april 2027 13107 074 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "DEXTROAMPHETAMINE SACCHARATE",
-        "AMPHETAMINE ASPARTATE MONOHYDRATE",
-        "DEXTROAMPHETAMINE SULFATE",
-        "AMPHETAMINE SULFATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -4287,8 +3961,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 64850 500 01 elite laboratories inc 64850 500 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 64850 500 64850 501 64850 502 64850 503 64850 504 64850 505 64850 506",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 64850 500 01 elite laboratories inc 64850 500 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 64850 500 64850 501 64850 502 64850 503 64850 504 64850 505 64850 506",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -4351,8 +4033,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 64850 501 01 elite laboratories inc 64850 501 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 64850 501 64850 500 64850 502 64850 503 64850 504 64850 505 64850 506",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 875 mg 1 875 mg 1 875 mg 1 875 mg ndc 64850 501 01 elite laboratories inc 64850 501 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 64850 501 64850 500 64850 502 64850 503 64850 504 64850 505 64850 506",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -4415,8 +4105,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 64850 502 01 elite laboratories inc 64850 502 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 64850 502 64850 500 64850 501 64850 503 64850 504 64850 505 64850 506",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 64850 502 01 elite laboratories inc 64850 502 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 64850 502 64850 500 64850 501 64850 503 64850 504 64850 505 64850 506",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -4479,8 +4177,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 125 mg 3 125 mg 3 125 mg 3 125 mg ndc 64850 503 01 elite laboratories inc 64850 503 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 64850 503 64850 500 64850 501 64850 502 64850 504 64850 505 64850 506",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 125 mg 3 125 mg 3 125 mg 3 125 mg ndc 64850 503 01 elite laboratories inc 64850 503 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 64850 503 64850 500 64850 501 64850 502 64850 504 64850 505 64850 506",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -4543,8 +4249,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 64850 504 01 elite laboratories inc 64850 504 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 64850 504 64850 500 64850 501 64850 502 64850 503 64850 505 64850 506",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 64850 504 01 elite laboratories inc 64850 504 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 64850 504 64850 500 64850 501 64850 502 64850 503 64850 505 64850 506",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -4607,8 +4321,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 64850 505 01 elite laboratories inc 64850 505 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 64850 505 64850 500 64850 501 64850 502 64850 503 64850 504 64850 506",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 64850 505 01 elite laboratories inc 64850 505 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 64850 505 64850 500 64850 501 64850 502 64850 503 64850 504 64850 506",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -4671,8 +4393,16 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 64850 506 01 elite laboratories inc 64850 506 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 64850 506 64850 500 64850 501 64850 502 64850 503 64850 504 64850 505",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "687043",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 64850 506 01 elite laboratories inc 64850 506 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 687043 1009145 psychiatry 64850 506 64850 500 64850 501 64850 502 64850 503 64850 504 64850 505",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5174,8 +4904,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 72516 011 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 011 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 72516 011 72516 016 72516 015 72516 014 72516 013 72516 012",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 7 5 mg 7 5 mg 7 5 mg 7 5 mg ndc 72516 011 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 011 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 1009145 psychiatry 72516 011 72516 016 72516 015 72516 014 72516 013 72516 012",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5222,8 +4959,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 72516 012 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 012 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 72516 012 72516 016 72516 015 72516 014 72516 013 72516 011",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 5 mg 5 mg 5 mg 5 mg ndc 72516 012 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 012 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 1009145 psychiatry 72516 012 72516 016 72516 015 72516 014 72516 013 72516 011",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5270,8 +5014,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 72516 013 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 013 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 72516 013 72516 016 72516 015 72516 014 72516 012 72516 011",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 3 75 mg 3 75 mg 3 75 mg 3 75 mg ndc 72516 013 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 013 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 1009145 psychiatry 72516 013 72516 016 72516 015 72516 014 72516 012 72516 011",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5318,8 +5069,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 72516 014 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 014 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 72516 014 72516 016 72516 015 72516 013 72516 012 72516 011",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 2 5 mg 2 5 mg 2 5 mg 2 5 mg ndc 72516 014 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 014 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 1009145 psychiatry 72516 014 72516 016 72516 015 72516 013 72516 012 72516 011",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5366,8 +5124,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 72516 016 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 016 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate psychiatry 72516 016 72516 015 72516 014 72516 013 72516 012 72516 011",
+      "rxcuis": [
+        "541363",
+        "541878",
+        "541892",
+        "577957",
+        "577961",
+        "1009145"
+      ],
+      "search_text": "amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet current tablet amphetamine aspartate monohydrate amphetamine sulfate dextroamphetamine saccharate dextroamphetamine sulfate tablet 1 25 mg 1 25 mg 1 25 mg 1 25 mg ndc 72516 016 01 oryza pharmaceuticals inc estimated recovery april 2027 72516 016 01 dextroamphetamine saccharate amphetamine aspartate dextroamphetamine sulfate and amphetamine sulfate 541363 541878 541892 577957 577961 1009145 psychiatry 72516 016 72516 015 72516 014 72516 013 72516 012 72516 011",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5430,7 +5195,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -5461,7 +5226,7 @@
         "0409-4910",
         "0409-4911"
       ],
-      "related_info": "Next Delivery: May 2027; Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -5470,7 +5235,7 @@
         "1190551",
         "1190552"
       ],
-      "search_text": "atropine sulfate injection current injection atropine sulfate injection 0 25 mg 5 ml 0 05 mg ml syringes ndc 0409 9630 05 hospira inc a pfizer company next delivery may 2027 estimated recovery june 2027 shortage per manufacturer manufacturing delay 0409 9630 05 atropine sulfate 1190546 1190551 1190552 anesthesia neurology pediatric 0409 9630 0409 1630 0409 4910 0409 4911",
+      "search_text": "atropine sulfate injection current injection atropine sulfate injection 0 25 mg 5 ml 0 05 mg ml syringes ndc 0409 9630 05 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 9630 05 atropine sulfate 1190546 1190551 1190552 anesthesia neurology pediatric 0409 9630 0409 1630 0409 4910 0409 4911",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5481,7 +5246,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -5891,7 +5656,7 @@
       "product_ndcs": [
         "63323-580"
       ],
-      "related_info": "Next release December 2026. Check wholesalers for inventory.",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "ENDOTRACHEAL",
         "INTRAMEDULLARY",
@@ -5902,7 +5667,7 @@
       "rxcuis": [
         "1190776"
       ],
-      "search_text": "atropine sulfate injection current injection atropine sulfate injection 4 mg 1 ml ndc 63323 580 20 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 580 20 atropine sulfate 1190776 anesthesia neurology pediatric 63323 580",
+      "search_text": "atropine sulfate injection current injection atropine sulfate injection 4 mg 1 ml ndc 63323 580 20 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 580 20 atropine sulfate 1190776 anesthesia neurology pediatric 63323 580",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -5913,7 +5678,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -8586,9 +8351,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -8596,49 +8359,16 @@
       "id": "ae51085a089b2918",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-167-10",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 55150-167-10)",
-      "product_ndcs": [
-        "55150-167",
-        "55150-168",
-        "55150-169",
-        "55150-170",
-        "55150-171",
-        "55150-172",
-        "55150-249",
-        "55150-250"
-      ],
+      "product_ndcs": [],
       "related_info": "Check wholesalers for inventory",
-      "routes": [
-        "EPIDURAL",
-        "INFILTRATION",
-        "INTRACAUDAL"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 2 5 mg 1 ml ndc 55150 167 10 eugia us llc check wholesalers for inventory 55150 167 10 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 167 55150 168 55150 169 55150 170 55150 171 55150 172 55150 249 55150 250",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 2 5 mg 1 ml ndc 55150 167 10 eugia us llc check wholesalers for inventory 55150 167 10 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -8646,9 +8376,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -8656,49 +8384,16 @@
       "id": "c640c34178bdf2d3",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-168-30",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 55150-168-30)",
-      "product_ndcs": [
-        "55150-168",
-        "55150-167",
-        "55150-169",
-        "55150-170",
-        "55150-171",
-        "55150-172",
-        "55150-249",
-        "55150-250"
-      ],
+      "product_ndcs": [],
       "related_info": "On backorder. Recovery: mid-January 2027. Check wholesalers for inventory",
-      "routes": [
-        "EPIDURAL",
-        "INFILTRATION",
-        "INTRACAUDAL"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 2 5 mg 1 ml ndc 55150 168 30 eugia us llc on backorder recovery mid january 2027 check wholesalers for inventory 55150 168 30 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 168 55150 167 55150 169 55150 170 55150 171 55150 172 55150 249 55150 250",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 2 5 mg 1 ml ndc 55150 168 30 eugia us llc on backorder recovery mid january 2027 check wholesalers for inventory 55150 168 30 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -8706,9 +8401,7 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -8716,48 +8409,16 @@
       "id": "c32043553a5cd36a",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-169-10",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 55150-169-10)",
-      "product_ndcs": [
-        "55150-169",
-        "55150-167",
-        "55150-168",
-        "55150-170",
-        "55150-171",
-        "55150-172",
-        "55150-249",
-        "55150-250"
-      ],
+      "product_ndcs": [],
       "related_info": "Check wholesalers for inventory",
-      "routes": [
-        "EPIDURAL",
-        "INTRACAUDAL"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 5 mg 1 ml ndc 55150 169 10 eugia us llc check wholesalers for inventory 55150 169 10 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 169 55150 167 55150 168 55150 170 55150 171 55150 172 55150 249 55150 250",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 5 mg 1 ml ndc 55150 169 10 eugia us llc check wholesalers for inventory 55150 169 10 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -8765,9 +8426,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -8775,48 +8434,16 @@
       "id": "ed325c7d9e18ccab",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-170-30",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 55150-170-30)",
-      "product_ndcs": [
-        "55150-170",
-        "55150-167",
-        "55150-168",
-        "55150-169",
-        "55150-171",
-        "55150-172",
-        "55150-249",
-        "55150-250"
-      ],
+      "product_ndcs": [],
       "related_info": "Check wholesalers for inventory",
-      "routes": [
-        "EPIDURAL",
-        "INTRACAUDAL"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 5 mg 1 ml ndc 55150 170 30 eugia us llc check wholesalers for inventory 55150 170 30 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 170 55150 167 55150 168 55150 169 55150 171 55150 172 55150 249 55150 250",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 5 mg 1 ml ndc 55150 170 30 eugia us llc check wholesalers for inventory 55150 170 30 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -8824,9 +8451,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -8834,48 +8459,16 @@
       "id": "423674872f08172f",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-171-10",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 55150-171-10)",
-      "product_ndcs": [
-        "55150-171",
-        "55150-167",
-        "55150-168",
-        "55150-169",
-        "55150-170",
-        "55150-172",
-        "55150-249",
-        "55150-250"
-      ],
+      "product_ndcs": [],
       "related_info": "Check wholesalers for inventory",
-      "routes": [
-        "EPIDURAL",
-        "RETROBULBAR"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 7 5 mg 1 ml ndc 55150 171 10 eugia us llc check wholesalers for inventory 55150 171 10 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 171 55150 167 55150 168 55150 169 55150 170 55150 172 55150 249 55150 250",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 7 5 mg 1 ml ndc 55150 171 10 eugia us llc check wholesalers for inventory 55150 171 10 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -8883,9 +8476,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -8893,48 +8484,16 @@
       "id": "4801443655cd6a07",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-172-30",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 7.5 mg/1 mL (NDC 55150-172-30)",
-      "product_ndcs": [
-        "55150-172",
-        "55150-167",
-        "55150-168",
-        "55150-169",
-        "55150-170",
-        "55150-171",
-        "55150-249",
-        "55150-250"
-      ],
+      "product_ndcs": [],
       "related_info": "Check wholesalers for inventory",
-      "routes": [
-        "EPIDURAL",
-        "RETROBULBAR"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 7 5 mg 1 ml ndc 55150 172 30 eugia us llc check wholesalers for inventory 55150 172 30 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 172 55150 167 55150 168 55150 169 55150 170 55150 171 55150 249 55150 250",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 7 5 mg 1 ml ndc 55150 172 30 eugia us llc check wholesalers for inventory 55150 172 30 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -8942,9 +8501,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -8952,48 +8509,16 @@
       "id": "ea0455c1114dbf22",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-249-50",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 2.5 mg/1 mL (NDC 55150-249-50)",
-      "product_ndcs": [
-        "55150-249",
-        "55150-167",
-        "55150-168",
-        "55150-169",
-        "55150-170",
-        "55150-171",
-        "55150-172",
-        "55150-250"
-      ],
+      "product_ndcs": [],
       "related_info": "Check wholesalers for inventory",
-      "routes": [
-        "INFILTRATION",
-        "PERINEURAL"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 2 5 mg 1 ml ndc 55150 249 50 eugia us llc check wholesalers for inventory 55150 249 50 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 249 55150 167 55150 168 55150 169 55150 170 55150 171 55150 172 55150 250",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 2 5 mg 1 ml ndc 55150 249 50 eugia us llc check wholesalers for inventory 55150 249 50 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -9001,9 +8526,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "brand_names": [],
       "company_name": "Eugia US LLC",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -9011,47 +8534,16 @@
       "id": "96f9097a0edc389d",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "55150-250-50",
-      "package_ndcs": [
-        "55150-167-10",
-        "55150-168-30",
-        "55150-169-10",
-        "55150-170-30",
-        "55150-171-10",
-        "55150-172-30",
-        "55150-249-50",
-        "55150-250-50"
-      ],
+      "package_ndcs": [],
       "presentation": "Bupivacaine Hydrochloride, Injection, 5 mg/1 mL (NDC 55150-250-50)",
-      "product_ndcs": [
-        "55150-250",
-        "55150-167",
-        "55150-168",
-        "55150-169",
-        "55150-170",
-        "55150-171",
-        "55150-172",
-        "55150-249"
-      ],
+      "product_ndcs": [],
       "related_info": "Check wholesalers for inventory",
-      "routes": [
-        "PERINEURAL"
-      ],
-      "rxcuis": [
-        "1012396",
-        "1012404",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 5 mg 1 ml ndc 55150 250 50 eugia us llc check wholesalers for inventory 55150 250 50 bupivacaine hydrochloride 1012396 1012404 1724786 1724787 1724880 1724884 1725078 1725082 anesthesia 55150 250 55150 167 55150 168 55150 169 55150 170 55150 171 55150 172 55150 249",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 5 mg 1 ml ndc 55150 250 50 eugia us llc check wholesalers for inventory 55150 250 50 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -12600,7 +12092,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Revised"
     },
     {
@@ -12647,7 +12139,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Revised"
     },
     {
@@ -12741,7 +12233,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Revised"
     },
     {
@@ -12948,7 +12440,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -12991,7 +12483,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -13034,7 +12526,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -13077,7 +12569,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -13194,14 +12686,14 @@
         "61703-262",
         "61703-600"
       ],
-      "related_info": "Next Delivery: January 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery: February 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "597195"
       ],
-      "search_text": "carboplatin injection current injection carboplatin injection 150 mg 15 ml 10 mg ml ndc 61703 150 05 hospira inc a pfizer company next delivery january 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 61703 150 05 carboplatin 597195 oncology 61703 150 61703 360 61703 262 61703 600",
+      "search_text": "carboplatin injection current injection carboplatin injection 150 mg 15 ml 10 mg ml ndc 61703 150 05 hospira inc a pfizer company next delivery february 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 61703 150 05 carboplatin 597195 oncology 61703 150 61703 360 61703 262 61703 600",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -13210,7 +12702,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -13237,14 +12729,14 @@
         "61703-150",
         "61703-600"
       ],
-      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: March 2027",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "597195"
       ],
-      "search_text": "carboplatin injection current injection carboplatin injection 450 mg 45 ml 10 mg ml ndc 61703 262 05 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 shortage per manufacturer manufacturing delay 61703 262 05 carboplatin 597195 oncology 61703 262 61703 360 61703 150 61703 600",
+      "search_text": "carboplatin injection current injection carboplatin injection 450 mg 45 ml 10 mg ml ndc 61703 262 05 hospira inc a pfizer company next delivery and estimated recovery march 2027 61703 262 05 carboplatin 597195 oncology 61703 262 61703 360 61703 150 61703 600",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -13253,7 +12745,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -13277,14 +12769,14 @@
       "product_ndcs": [
         "61703-339"
       ],
-      "related_info": "Limited Supply Available. Next Delivery: February 2027; Estimated Recovery: March 2027",
+      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "597195"
       ],
-      "search_text": "carboplatin injection current injection carboplatin injection 50 mg 5 ml 10 mg ml ndc 61703 339 18 hospira inc a pfizer company limited supply available next delivery february 2027 estimated recovery march 2027 61703 339 18 carboplatin 597195 oncology 61703 339",
+      "search_text": "carboplatin injection current injection carboplatin injection 50 mg 5 ml 10 mg ml ndc 61703 339 18 hospira inc a pfizer company limited supply available next delivery and estimated recovery march 2027 shortage per manufacturer manufacturing delay 61703 339 18 carboplatin 597195 oncology 61703 339",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -13293,7 +12785,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -13317,14 +12809,14 @@
       "product_ndcs": [
         "61703-339"
       ],
-      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Limited Supply Available. Next Delivery: January 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "597195"
       ],
-      "search_text": "carboplatin injection current injection carboplatin injection 150 mg 15 ml 10 mg ml ndc 61703 339 22 hospira inc a pfizer company limited supply available next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 61703 339 22 carboplatin 597195 oncology 61703 339",
+      "search_text": "carboplatin injection current injection carboplatin injection 150 mg 15 ml 10 mg ml ndc 61703 339 22 hospira inc a pfizer company limited supply available next delivery january 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 61703 339 22 carboplatin 597195 oncology 61703 339",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -13333,7 +12825,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -13357,14 +12849,14 @@
       "product_ndcs": [
         "61703-339"
       ],
-      "related_info": "Limited Supply Available. Next Delivery: November 2026; Estimated Recovery: December 2026",
+      "related_info": "Limited Supply Available. Next Delivery: January 2027; Estimated Recovery: March 2027",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "597195"
       ],
-      "search_text": "carboplatin injection current injection carboplatin injection 450 mg 45 ml 10 mg ml ndc 61703 339 50 hospira inc a pfizer company limited supply available next delivery november 2026 estimated recovery december 2026 61703 339 50 carboplatin 597195 oncology 61703 339",
+      "search_text": "carboplatin injection current injection carboplatin injection 450 mg 45 ml 10 mg ml ndc 61703 339 50 hospira inc a pfizer company limited supply available next delivery january 2027 estimated recovery march 2027 61703 339 50 carboplatin 597195 oncology 61703 339",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -13373,7 +12865,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -13413,7 +12905,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -13456,7 +12948,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -13499,7 +12991,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -14141,7 +13633,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -14220,7 +13712,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -14299,7 +13791,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-20",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -14529,7 +14021,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-03",
       "update_type": "Revised"
     },
     {
@@ -16697,7 +16189,7 @@
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Hospira, Inc., a Pfizer Company",
+      "company_name": "Pfizer Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16733,7 +16225,7 @@
         "0409-7853",
         "0409-7875"
       ],
-      "related_info": "Next Delivery: February 2027; Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -16749,7 +16241,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 2 ml 100 mcg ml ndc 0409 1638 02 hospira inc a pfizer company next delivery february 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 1638 02 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1638 0409 1660 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 200 mcg 2 ml 100 mcg ml ndc 0409 1638 02 pfizer inc 0409 1638 02 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1638 0409 1660 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16758,14 +16250,14 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
       "brand_names": [
         "PRECEDEX"
       ],
-      "company_name": "Hospira, Inc., a Pfizer Company",
+      "company_name": "Pfizer Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Dexmedetomidine Hydrochloride Injection",
@@ -16801,7 +16293,7 @@
         "0409-7853",
         "0409-7875"
       ],
-      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026",
+      "related_info": "Next Delivery and Estimated Recovery: December 2026",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -16817,7 +16309,7 @@
         "2396891",
         "2396892"
       ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 80 mcg 20 ml 4 mcg ml ndc 0409 1660 20 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 0409 1660 20 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
+      "search_text": "dexmedetomidine hydrochloride injection current injection precedex injection 80 mcg 20 ml 4 mcg ml ndc 0409 1660 20 pfizer inc next delivery and estimated recovery december 2026 0409 1660 20 precedex 284397 309710 1718900 1718902 1718906 1718907 1718909 1718910 2396891 2396892 anesthesia 0409 1660 0409 1638 0409 1434 0409 1596 0409 7838 0409 7853 0409 7875",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -16826,7 +16318,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -17691,7 +17183,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -17733,7 +17225,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -18285,13 +17777,11 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "DEXMEDETOMIDINE"
-      ],
+      "brand_names": [],
       "company_name": "Mylan Institutional, a Viatris Company",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -18299,27 +17789,16 @@
       "id": "69a9625a9c15cd38",
       "initial_posting_date": "2020-04-10",
       "package_ndc": "67457-251-02",
-      "package_ndcs": [
-        "67457-251-00",
-        "67457-251-02"
-      ],
+      "package_ndcs": [],
       "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 67457-251-02)",
-      "product_ndcs": [
-        "67457-251"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "309710"
-      ],
-      "search_text": "dexmedetomidine hydrochloride injection current injection dexmedetomidine hydrochloride injection 100 ug 1 ml ndc 67457 251 02 mylan institutional a viatris company 67457 251 02 dexmedetomidine 309710 anesthesia 67457 251",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "dexmedetomidine hydrochloride injection current injection dexmedetomidine hydrochloride injection 100 ug 1 ml ndc 67457 251 02 mylan institutional a viatris company 67457 251 02 anesthesia",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "DEXMEDETOMIDINE HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -21624,7 +21103,7 @@
         "0409-6648",
         "0409-7517"
       ],
-      "related_info": "",
+      "related_info": "Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -21632,7 +21111,7 @@
         "727517",
         "1795514"
       ],
-      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 6648 02 hospira inc a pfizer company 0409 6648 02 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 6648 0409 7517",
+      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 6648 02 hospira inc a pfizer company next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 6648 02 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 6648 0409 7517",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -21643,7 +21122,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -21668,7 +21147,7 @@
         "0409-7517",
         "0409-6648"
       ],
-      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -21676,7 +21155,7 @@
         "727517",
         "1795514"
       ],
-      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 7517 16 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 7517 16 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 7517 0409 6648",
+      "search_text": "dextrose monohydrate 50 injection current injection dextrose monohydrate 50 injection 25 g 50 ml ndc 0409 7517 16 hospira inc a pfizer company next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 7517 16 dextrose 727517 1795514 endocrinology metabolism gastroenterology pediatric 0409 7517 0409 6648",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -21687,7 +21166,7 @@
         "Gastroenterology",
         "Pediatric"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -22614,7 +22093,7 @@
         "0338-1005",
         "0338-1009"
       ],
-      "related_info": "Estimated recovery: December 2026",
+      "related_info": "",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -22625,7 +22104,7 @@
         "1743877",
         "1743879"
       ],
-      "search_text": "dopamine hydrochloride injection current injection dopamine hydrochloride in dextrose 5 in plastic container injection 160 mg 100 ml ndc 0338 1007 03 baxter healthcare estimated recovery december 2026 0338 1007 03 dopamine hydrochloride and dextrose 1292887 1743869 1743871 1743877 1743879 cardiovascular 0338 1007 0338 1005 0338 1009",
+      "search_text": "dopamine hydrochloride injection current injection dopamine hydrochloride in dextrose 5 in plastic container injection 160 mg 100 ml ndc 0338 1007 03 baxter healthcare 0338 1007 03 dopamine hydrochloride and dextrose 1292887 1743869 1743871 1743877 1743879 cardiovascular 0338 1007 0338 1005 0338 1009",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -22634,7 +22113,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-03",
       "update_type": "Revised"
     },
     {
@@ -22761,7 +22240,7 @@
         "0409-5820",
         "0409-9104"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: March 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery: April 2027; Estimated Recovery: June 2027; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -22769,7 +22248,7 @@
         "1743938",
         "1743941"
       ],
-      "search_text": "dopamine hydrochloride injection current injection dopamine hydrochloride injection 200 mg 5ml 40 mg 1 ml ndc 0409 5820 01 hospira inc a pfizer company next delivery and estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 5820 01 dopamine hydrochloride 1743938 1743941 cardiovascular 0409 5820 0409 9104",
+      "search_text": "dopamine hydrochloride injection current injection dopamine hydrochloride injection 200 mg 5ml 40 mg 1 ml ndc 0409 5820 01 hospira inc a pfizer company next delivery april 2027 estimated recovery june 2027 shortage per manufacturer manufacturing delay 0409 5820 01 dopamine hydrochloride 1743938 1743941 cardiovascular 0409 5820 0409 9104",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -22778,7 +22257,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -22871,7 +22350,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -25642,7 +25121,7 @@
       "product_ndcs": [
         "0409-6695"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -25652,7 +25131,7 @@
         "1654009",
         "1654011"
       ],
-      "search_text": "etomidate injection current injection amidate injection 2 mg 1 ml ndc 0409 6695 01 hospira inc a pfizer company next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 6695 01 amidate 1654006 1654008 1654009 1654011 anesthesia 0409 6695",
+      "search_text": "etomidate injection current injection amidate injection 2 mg 1 ml ndc 0409 6695 01 hospira inc a pfizer company 0409 6695 01 amidate 1654006 1654008 1654009 1654011 anesthesia 0409 6695",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -25661,7 +25140,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -25996,7 +25475,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -26038,7 +25517,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -27042,13 +26521,13 @@
         "INTRAVENOUS"
       ],
       "rxcuis": [
+        "2168270",
         "1735003",
         "1735007",
         "1735008",
-        "1735013",
-        "2168270"
+        "1735013"
       ],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 01 fresenius kabi usa llc check wholesalers for inventory 63323 806 01 fentanyl citrate 1735003 1735007 1735008 1735013 2168270 analgesia addiction pediatric 63323 806",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 01 fresenius kabi usa llc check wholesalers for inventory 63323 806 01 fentanyl citrate 2168270 1735003 1735007 1735008 1735013 analgesia addiction pediatric 63323 806",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27093,13 +26572,13 @@
         "INTRAVENOUS"
       ],
       "rxcuis": [
+        "2168270",
         "1735003",
         "1735007",
         "1735008",
-        "1735013",
-        "2168270"
+        "1735013"
       ],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 02 fresenius kabi usa llc check wholesalers for inventory 63323 806 02 fentanyl citrate 1735003 1735007 1735008 1735013 2168270 analgesia addiction pediatric 63323 806",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 02 fresenius kabi usa llc check wholesalers for inventory 63323 806 02 fentanyl citrate 2168270 1735003 1735007 1735008 1735013 analgesia addiction pediatric 63323 806",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27144,13 +26623,13 @@
         "INTRAVENOUS"
       ],
       "rxcuis": [
+        "2168270",
         "1735003",
         "1735007",
         "1735008",
-        "1735013",
-        "2168270"
+        "1735013"
       ],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 05 fresenius kabi usa llc check wholesalers for inventory 63323 806 05 fentanyl citrate 1735003 1735007 1735008 1735013 2168270 analgesia addiction pediatric 63323 806",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 05 fresenius kabi usa llc check wholesalers for inventory 63323 806 05 fentanyl citrate 2168270 1735003 1735007 1735008 1735013 analgesia addiction pediatric 63323 806",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27195,13 +26674,13 @@
         "INTRAVENOUS"
       ],
       "rxcuis": [
+        "2168270",
         "1735003",
         "1735007",
         "1735008",
-        "1735013",
-        "2168270"
+        "1735013"
       ],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 20 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 806 20 fentanyl citrate 1735003 1735007 1735008 1735013 2168270 analgesia addiction pediatric 63323 806",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 20 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 806 20 fentanyl citrate 2168270 1735003 1735007 1735008 1735013 analgesia addiction pediatric 63323 806",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27246,13 +26725,13 @@
         "INTRAVENOUS"
       ],
       "rxcuis": [
+        "2168270",
         "1735003",
         "1735007",
         "1735008",
-        "1735013",
-        "2168270"
+        "1735013"
       ],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 50 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 806 50 fentanyl citrate 1735003 1735007 1735008 1735013 2168270 analgesia addiction pediatric 63323 806",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate preservative free injection 05 mg 1 ml ndc 63323 806 50 fresenius kabi usa llc next release december 2026 check wholesalers for inventory 63323 806 50 fentanyl citrate 2168270 1735003 1735007 1735008 1735013 analgesia addiction pediatric 63323 806",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27613,7 +27092,7 @@
       "product_ndcs": [
         "0409-6102"
       ],
-      "related_info": "Limited Supply Available. Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Limited Supply Available. Next Delivery and Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -27623,7 +27102,7 @@
         "1719290",
         "1719291"
       ],
-      "search_text": "furosemide injection current injection furosemide injection 40 mg 4 ml 10 mg 1 ml ndc 0409 6102 04 hospira inc a pfizer company limited supply available next delivery november 2026 estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 6102 04 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
+      "search_text": "furosemide injection current injection furosemide injection 40 mg 4 ml 10 mg 1 ml ndc 0409 6102 04 hospira inc a pfizer company limited supply available next delivery and estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 6102 04 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27632,7 +27111,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -27664,7 +27143,7 @@
       "product_ndcs": [
         "0409-6102"
       ],
-      "related_info": "Next Delivery: November 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -27674,7 +27153,7 @@
         "1719290",
         "1719291"
       ],
-      "search_text": "furosemide injection current injection furosemide injection 100 mg 10ml 10 mg 1 ml ndc 0409 6102 10 hospira inc a pfizer company next delivery november 2026 estimated recovery december 2026 shortage per manufacturer manufacturing delay 0409 6102 10 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
+      "search_text": "furosemide injection current injection furosemide injection 100 mg 10ml 10 mg 1 ml ndc 0409 6102 10 hospira inc a pfizer company 0409 6102 10 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27683,7 +27162,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -27715,7 +27194,7 @@
       "product_ndcs": [
         "0409-6102"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -27725,7 +27204,7 @@
         "1719290",
         "1719291"
       ],
-      "search_text": "furosemide injection current injection furosemide injection 20 mg 2 ml 10 mg 1 ml ndc 0409 6102 25 hospira inc a pfizer company next delivery and estimated recovery december 2027 shortage per manufacturer manufacturing delay 0409 6102 25 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
+      "search_text": "furosemide injection current injection furosemide injection 20 mg 2 ml 10 mg 1 ml ndc 0409 6102 25 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 6102 25 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27734,7 +27213,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -27766,7 +27245,7 @@
       "product_ndcs": [
         "0409-6102"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2027; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -27776,7 +27255,7 @@
         "1719290",
         "1719291"
       ],
-      "search_text": "furosemide injection current injection furosemide injection 40 mg 4 ml 10 mg 1 ml ndc 0409 6102 26 hospira inc a pfizer company next delivery and estimated recovery december 2027 shortage per manufacturer manufacturing delay 0409 6102 26 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
+      "search_text": "furosemide injection current injection furosemide injection 40 mg 4 ml 10 mg 1 ml ndc 0409 6102 26 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 6102 26 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27785,7 +27264,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -27817,7 +27296,7 @@
       "product_ndcs": [
         "0409-6102"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2028; Shortage per Manufacturer: Manufacturing Delay",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -27827,7 +27306,7 @@
         "1719290",
         "1719291"
       ],
-      "search_text": "furosemide injection current injection furosemide injection 100 mg 10ml 10 mg 1 ml ndc 0409 6102 27 hospira inc a pfizer company next delivery and estimated recovery december 2028 shortage per manufacturer manufacturing delay 0409 6102 27 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
+      "search_text": "furosemide injection current injection furosemide injection 100 mg 10ml 10 mg 1 ml ndc 0409 6102 27 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 6102 27 furosemide 1719286 1719290 1719291 cardiovascular 0409 6102",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -27836,7 +27315,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -28140,7 +27619,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -28165,7 +27644,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -28190,7 +27669,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -28270,7 +27749,7 @@
         "36000-282",
         "36000-284"
       ],
-      "related_info": "",
+      "related_info": "Estimated recovery: January 2027",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -28279,7 +27758,7 @@
         "1719290",
         "1719291"
       ],
-      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 283 25 baxter healthcare 36000 283 25 furosemide 1719286 1719290 1719291 cardiovascular 36000 283 36000 063 36000 064 36000 065 36000 282 36000 284",
+      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 36000 283 25 baxter healthcare estimated recovery january 2027 36000 283 25 furosemide 1719286 1719290 1719291 cardiovascular 36000 283 36000 063 36000 064 36000 065 36000 282 36000 284",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -28288,8 +27767,8 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-03",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -28612,7 +28091,7 @@
       "product_ndcs": [
         "63323-280"
       ],
-      "related_info": "7 mos expiry (6/30/2027) available on request. Check wholesaler for inventory.",
+      "related_info": "6 mos expiry (6/30/2027) available on request. Check wholesaler for inventory.",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -28622,7 +28101,7 @@
         "1719290",
         "1719291"
       ],
-      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 63323 280 10 fresenius kabi usa llc 7 mos expiry 6 30 2027 available on request check wholesaler for inventory 63323 280 10 furosemide 1719286 1719290 1719291 cardiovascular 63323 280",
+      "search_text": "furosemide injection current injection furosemide injection 10 mg 1 ml ndc 63323 280 10 fresenius kabi usa llc 6 mos expiry 6 30 2027 available on request check wholesaler for inventory 63323 280 10 furosemide 1719286 1719290 1719291 cardiovascular 63323 280",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -28631,8 +28110,8 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
+      "update_date": "2026-12-08",
+      "update_type": "Revised"
     },
     {
       "brand_names": [
@@ -31246,7 +30725,7 @@
         "0409-3795",
         "0409-3796"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2027",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAMUSCULAR",
         "INTRAVENOUS"
@@ -31256,7 +30735,7 @@
         "1665459",
         "1665461"
       ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 15 mg 1 ml ndc 0409 3793 01 hospira inc a pfizer company next delivery and estimated recovery december 2027 0409 3793 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 0409 3793 0409 3795 0409 3796",
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 15 mg 1 ml ndc 0409 3793 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 3793 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 0409 3793 0409 3795 0409 3796",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -31265,7 +30744,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-23",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -31590,7 +31069,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -31633,7 +31112,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -31683,6 +31162,49 @@
       "brand_names": [
         "KETOROLAC TROMETHAMINE"
       ],
+      "company_name": "Gland Pharma Limited",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "id": "7a4bf58e2f43f991",
+      "initial_posting_date": "2018-03-23",
+      "package_ndc": "25021-701-02",
+      "package_ndcs": [
+        "25021-700-01",
+        "25021-701-01",
+        "25021-701-02"
+      ],
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-02)",
+      "product_ndcs": [
+        "25021-701",
+        "25021-700"
+      ],
+      "related_info": "",
+      "routes": [
+        "INTRAMUSCULAR",
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [
+        "860092",
+        "1665459",
+        "1665461"
+      ],
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 02 gland pharma limited 25021 701 02 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "KETOROLAC TROMETHAMINE"
+      ],
+      "therapeutic_categories": [
+        "Analgesia/Addiction"
+      ],
+      "update_date": "2026-12-10",
+      "update_type": "Reverified"
+    },
+    {
+      "brand_names": [
+        "KETOROLAC TROMETHAMINE"
+      ],
       "company_name": "Sagent Pharmaceuticals",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -31721,49 +31243,6 @@
       ],
       "update_date": "2026-11-06",
       "update_type": "Revised"
-    },
-    {
-      "brand_names": [
-        "KETOROLAC TROMETHAMINE"
-      ],
-      "company_name": "Gland Pharma Limited",
-      "discontinued_date": null,
-      "dosage_form": "Injection",
-      "generic_name": "Ketorolac Tromethamine Injection",
-      "id": "7a4bf58e2f43f991",
-      "initial_posting_date": "2018-03-23",
-      "package_ndc": "25021-701-02",
-      "package_ndcs": [
-        "25021-700-01",
-        "25021-701-01",
-        "25021-701-02"
-      ],
-      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-02)",
-      "product_ndcs": [
-        "25021-701",
-        "25021-700"
-      ],
-      "related_info": "",
-      "routes": [
-        "INTRAMUSCULAR",
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "860092",
-        "1665459",
-        "1665461"
-      ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 02 gland pharma limited 25021 701 02 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "KETOROLAC TROMETHAMINE"
-      ],
-      "therapeutic_categories": [
-        "Analgesia/Addiction"
-      ],
-      "update_date": "2026-10-21",
-      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -32128,7 +31607,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -32174,7 +31653,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -32893,8 +32372,19 @@
         "INFILTRATION",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 250 mg 50 ml 0 5 5 mg ml ndc 0409 4275 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4275 01 lidocaine hydrochloride anesthesia pediatric 0409 4275 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 250 mg 50 ml 0 5 5 mg ml ndc 0409 4275 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4275 01 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4275 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -32981,8 +32471,19 @@
         "INFILTRATION",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 200 mg 20 ml 1 10 mg ml ndc 0409 4276 01 hospira inc a pfizer company 0409 4276 01 lidocaine hydrochloride anesthesia pediatric 0409 4276 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 200 mg 20 ml 1 10 mg ml ndc 0409 4276 01 hospira inc a pfizer company 0409 4276 01 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4276 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33069,8 +32570,19 @@
         "INFILTRATION",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 500 mg 50 ml 1 10 mg ml ndc 0409 4276 02 hospira inc a pfizer company 0409 4276 02 lidocaine hydrochloride anesthesia pediatric 0409 4276 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 500 mg 50 ml 1 10 mg ml ndc 0409 4276 02 hospira inc a pfizer company 0409 4276 02 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4276 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33157,8 +32669,19 @@
         "INFILTRATION",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 400 mg 20 ml 2 20 mg ml ndc 0409 4277 01 hospira inc a pfizer company 0409 4277 01 lidocaine hydrochloride anesthesia pediatric 0409 4277 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 400 mg 20 ml 2 20 mg ml ndc 0409 4277 01 hospira inc a pfizer company 0409 4277 01 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4277 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33245,8 +32768,19 @@
         "INFILTRATION",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 1 000 mg 50 ml 2 20 mg ml ndc 0409 4277 02 hospira inc a pfizer company 0409 4277 02 lidocaine hydrochloride anesthesia pediatric 0409 4277 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride in plastic container injection 1 000 mg 50 ml 2 20 mg ml ndc 0409 4277 02 hospira inc a pfizer company 0409 4277 02 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4277 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33333,8 +32867,19 @@
         "INFILTRATION",
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 250 mg 50 ml 0 5 5 mg ml ndc 0409 4278 01 hospira inc a pfizer company 0409 4278 01 lidocaine hydrochloride anesthesia pediatric 0409 4278 0409 4713 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 250 mg 50 ml 0 5 5 mg ml ndc 0409 4278 01 hospira inc a pfizer company 0409 4278 01 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4278 0409 4713 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33423,8 +32968,19 @@
         "INTRACAUDAL",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 300 mg 30 ml 1 10 mg ml ndc 0409 4279 02 hospira inc a pfizer company 0409 4279 02 lidocaine hydrochloride anesthesia pediatric 0409 4279 0409 4713 0409 4278 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 300 mg 30 ml 1 10 mg ml ndc 0409 4279 02 hospira inc a pfizer company 0409 4279 02 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4279 0409 4713 0409 4278 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33513,8 +33069,19 @@
         "INTRACAUDAL",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 40 mg 2 ml 2 20 mg ml ndc 0409 4282 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4282 01 lidocaine hydrochloride anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 40 mg 2 ml 2 20 mg ml ndc 0409 4282 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4282 01 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33603,8 +33170,19 @@
         "INTRACAUDAL",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 200 mg 10 ml 2 20 mg ml ndc 0409 4282 02 hospira inc a pfizer company next delivery january 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 4282 02 lidocaine hydrochloride anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride injection 200 mg 10 ml 2 20 mg ml ndc 0409 4282 02 hospira inc a pfizer company next delivery january 2027 estimated recovery march 2027 shortage per manufacturer manufacturing delay 0409 4282 02 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4282 0409 4713 0409 4278 0409 4279 0409 4776 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33737,8 +33315,19 @@
         "INTRACAUDAL",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 50 mg 5 ml 1 10 mg ml ndc 0409 4713 02 hospira inc a pfizer company 0409 4713 02 lidocaine hydrochloride anesthesia pediatric 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 50 mg 5 ml 1 10 mg ml ndc 0409 4713 02 hospira inc a pfizer company 0409 4713 02 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33827,8 +33416,19 @@
         "INTRACAUDAL",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 20 mg 2 ml 1 10 mg ml ndc 0409 4713 32 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4713 32 lidocaine hydrochloride anesthesia pediatric 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 20 mg 2 ml 1 10 mg ml ndc 0409 4713 32 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 4713 32 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4713 0409 4278 0409 4279 0409 4776 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -33917,8 +33517,19 @@
         "INTRACAUDAL",
         "PERINEURAL"
       ],
-      "rxcuis": [],
-      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 300 mg 20 ml 1 5 15 mg ml ndc 0409 4776 01 hospira inc a pfizer company 0409 4776 01 lidocaine hydrochloride anesthesia pediatric 0409 4776 0409 4713 0409 4278 0409 4279 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
+      "rxcuis": [
+        "1010033",
+        "1010671",
+        "1010900",
+        "1737343",
+        "1737562",
+        "1737566",
+        "1737568",
+        "1737636",
+        "1737757",
+        "1737763"
+      ],
+      "search_text": "lidocaine hydrochloride injection current injection lidocaine hydrochloride preservative free injection 300 mg 20 ml 1 5 15 mg ml ndc 0409 4776 01 hospira inc a pfizer company 0409 4776 01 lidocaine hydrochloride 1010033 1010671 1010900 1737343 1737562 1737566 1737568 1737636 1737757 1737763 anesthesia pediatric 0409 4776 0409 4713 0409 4278 0409 4279 0409 4282 0409 4277 0409 4276 0409 4275 0409 0200 0409 0002",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -38591,9 +38202,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "brand_names": [],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38601,44 +38210,16 @@
       "id": "3f92be5187e01a82",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5111-01",
-      "package_ndcs": [
-        "0406-5111-01",
-        "0406-5112-01",
-        "0406-5113-01",
-        "0406-5114-01",
-        "0406-5115-01",
-        "0406-5116-01",
-        "0406-5117-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 10 mg (NDC 0406-5111-01)",
-      "product_ndcs": [
-        "0406-5111",
-        "0406-5112",
-        "0406-5113",
-        "0406-5114",
-        "0406-5115",
-        "0406-5116",
-        "0406-5117"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 10 mg ndc 0406 5111 01 specgx llc 0406 5111 01 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 psychiatry 0406 5111 0406 5112 0406 5113 0406 5114 0406 5115 0406 5116 0406 5117",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 10 mg ndc 0406 5111 01 specgx llc 0406 5111 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38646,9 +38227,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "brand_names": [],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38656,44 +38235,16 @@
       "id": "9c212dba4d2a34e5",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5112-01",
-      "package_ndcs": [
-        "0406-5111-01",
-        "0406-5112-01",
-        "0406-5113-01",
-        "0406-5114-01",
-        "0406-5115-01",
-        "0406-5116-01",
-        "0406-5117-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 20 mg (NDC 0406-5112-01)",
-      "product_ndcs": [
-        "0406-5112",
-        "0406-5111",
-        "0406-5113",
-        "0406-5114",
-        "0406-5115",
-        "0406-5116",
-        "0406-5117"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 20 mg ndc 0406 5112 01 specgx llc 0406 5112 01 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 psychiatry 0406 5112 0406 5111 0406 5113 0406 5114 0406 5115 0406 5116 0406 5117",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 20 mg ndc 0406 5112 01 specgx llc 0406 5112 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38701,9 +38252,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "brand_names": [],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38711,44 +38260,16 @@
       "id": "e924199c5d9b2b48",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5113-01",
-      "package_ndcs": [
-        "0406-5111-01",
-        "0406-5112-01",
-        "0406-5113-01",
-        "0406-5114-01",
-        "0406-5115-01",
-        "0406-5116-01",
-        "0406-5117-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 30 mg (NDC 0406-5113-01)",
-      "product_ndcs": [
-        "0406-5113",
-        "0406-5111",
-        "0406-5112",
-        "0406-5114",
-        "0406-5115",
-        "0406-5116",
-        "0406-5117"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 30 mg ndc 0406 5113 01 specgx llc 0406 5113 01 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 psychiatry 0406 5113 0406 5111 0406 5112 0406 5114 0406 5115 0406 5116 0406 5117",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 30 mg ndc 0406 5113 01 specgx llc 0406 5113 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38756,9 +38277,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "brand_names": [],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38766,44 +38285,16 @@
       "id": "4722fc09aaeadc0d",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5114-01",
-      "package_ndcs": [
-        "0406-5111-01",
-        "0406-5112-01",
-        "0406-5113-01",
-        "0406-5114-01",
-        "0406-5115-01",
-        "0406-5116-01",
-        "0406-5117-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 40 mg (NDC 0406-5114-01)",
-      "product_ndcs": [
-        "0406-5114",
-        "0406-5111",
-        "0406-5112",
-        "0406-5113",
-        "0406-5115",
-        "0406-5116",
-        "0406-5117"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 40 mg ndc 0406 5114 01 specgx llc 0406 5114 01 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 psychiatry 0406 5114 0406 5111 0406 5112 0406 5113 0406 5115 0406 5116 0406 5117",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 40 mg ndc 0406 5114 01 specgx llc 0406 5114 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38811,9 +38302,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "brand_names": [],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38821,44 +38310,16 @@
       "id": "96d382a7b1946bbc",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5115-01",
-      "package_ndcs": [
-        "0406-5111-01",
-        "0406-5112-01",
-        "0406-5113-01",
-        "0406-5114-01",
-        "0406-5115-01",
-        "0406-5116-01",
-        "0406-5117-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 50 mg (NDC 0406-5115-01)",
-      "product_ndcs": [
-        "0406-5115",
-        "0406-5111",
-        "0406-5112",
-        "0406-5113",
-        "0406-5114",
-        "0406-5116",
-        "0406-5117"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 50 mg ndc 0406 5115 01 specgx llc 0406 5115 01 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 psychiatry 0406 5115 0406 5111 0406 5112 0406 5113 0406 5114 0406 5116 0406 5117",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 50 mg ndc 0406 5115 01 specgx llc 0406 5115 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38866,9 +38327,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "brand_names": [],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38876,44 +38335,16 @@
       "id": "ba3f06a81477d500",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5116-01",
-      "package_ndcs": [
-        "0406-5111-01",
-        "0406-5112-01",
-        "0406-5113-01",
-        "0406-5114-01",
-        "0406-5115-01",
-        "0406-5116-01",
-        "0406-5117-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 60 mg (NDC 0406-5116-01)",
-      "product_ndcs": [
-        "0406-5116",
-        "0406-5111",
-        "0406-5112",
-        "0406-5113",
-        "0406-5114",
-        "0406-5115",
-        "0406-5117"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 60 mg ndc 0406 5116 01 specgx llc 0406 5116 01 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 psychiatry 0406 5116 0406 5111 0406 5112 0406 5113 0406 5114 0406 5115 0406 5117",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 60 mg ndc 0406 5116 01 specgx llc 0406 5116 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38921,9 +38352,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "brand_names": [],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38931,44 +38360,16 @@
       "id": "45957dcea0cee7c8",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5117-01",
-      "package_ndcs": [
-        "0406-5111-01",
-        "0406-5112-01",
-        "0406-5113-01",
-        "0406-5114-01",
-        "0406-5115-01",
-        "0406-5116-01",
-        "0406-5117-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 70 mg (NDC 0406-5117-01)",
-      "product_ndcs": [
-        "0406-5117",
-        "0406-5111",
-        "0406-5112",
-        "0406-5113",
-        "0406-5114",
-        "0406-5115",
-        "0406-5116"
-      ],
+      "product_ndcs": [],
       "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 70 mg ndc 0406 5117 01 specgx llc 0406 5117 01 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 psychiatry 0406 5117 0406 5111 0406 5112 0406 5113 0406 5114 0406 5115 0406 5116",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 70 mg ndc 0406 5117 01 specgx llc 0406 5117 01 psychiatry",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -49103,7 +48504,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -50165,7 +49566,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -50204,7 +49605,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-10-21",
+      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -51632,8 +51033,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-10",
-      "update_type": "Revised"
+      "update_date": "2026-12-11",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -51675,8 +51076,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-11-10",
-      "update_type": "Revised"
+      "update_date": "2026-12-11",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -52119,7 +51520,7 @@
       "product_ndcs": [
         "0409-0801"
       ],
-      "related_info": "Next Delivery and Estimated Recovery: December 2029",
+      "related_info": "Next Delivery and Estimated Recovery: December 2029; Shortage per Manufacturer: Manufacturing Delay",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -52127,7 +51528,7 @@
         "105607",
         "240573"
       ],
-      "search_text": "pentostatin injection current injection nipent injection 10 mg single dose vial ndc 0409 0801 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 0409 0801 01 nipent 105607 240573 oncology 0409 0801",
+      "search_text": "pentostatin injection current injection nipent injection 10 mg single dose vial ndc 0409 0801 01 hospira inc a pfizer company next delivery and estimated recovery december 2029 shortage per manufacturer manufacturing delay 0409 0801 01 nipent 105607 240573 oncology 0409 0801",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -52136,7 +51537,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-07",
       "update_type": "Revised"
     },
     {
@@ -54684,14 +54085,14 @@
       "product_ndcs": [
         "67457-445"
       ],
-      "related_info": "Estimated recovery: Q4 2026",
+      "related_info": "Estimated recovery: January 2027",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "312821"
       ],
-      "search_text": "rifampin injection current injection rifampin injection 600 mg ndc 67457 445 60 mylan institutional a viatris company estimated recovery q4 2026 67457 445 60 rifampin 312821 anti infective 67457 445",
+      "search_text": "rifampin injection current injection rifampin injection 600 mg ndc 67457 445 60 mylan institutional a viatris company estimated recovery january 2027 67457 445 60 rifampin 312821 anti infective 67457 445",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -54700,160 +54101,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-18",
-      "update_type": "Reverified"
-    },
-    {
-      "brand_names": [
-        "TIGLUTIK"
-      ],
-      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
-      "discontinued_date": null,
-      "dosage_form": "Oral Suspension",
-      "generic_name": "Riluzole Oral Suspension",
-      "id": "6abbc080f07a71bc",
-      "initial_posting_date": "2024-01-26",
-      "package_ndc": "70726-0303-1",
-      "package_ndcs": [
-        "70726-0303-2",
-        "70726-0303-1"
-      ],
-      "presentation": "Tiglutik, Oral Suspension, 50 mg/10 mL (NDC 70726-0303-1)",
-      "product_ndcs": [
-        "70726-0303"
-      ],
-      "related_info": "",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "2058147",
-        "2059266"
-      ],
-      "search_text": "riluzole oral suspension current oral suspension tiglutik oral suspension 50 mg 10 ml ndc 70726 0303 1 edw pharma inc formerly italfarmaco pharma inc 70726 0303 1 tiglutik 2058147 2059266 neurology 70726 0303",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "RILUZOLE"
-      ],
-      "therapeutic_categories": [
-        "Neurology"
-      ],
-      "update_date": "2026-11-02",
-      "update_type": "Revised"
-    },
-    {
-      "brand_names": [
-        "TEGLUTIK"
-      ],
-      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
-      "discontinued_date": null,
-      "dosage_form": "Oral Suspension",
-      "generic_name": "Riluzole Oral Suspension",
-      "id": "e1f900e905354fd7",
-      "initial_posting_date": "2024-01-26",
-      "package_ndc": "70726-0304-1",
-      "package_ndcs": [
-        "70726-0304-1"
-      ],
-      "presentation": "Teglutik, Oral Suspension, 5 mg/1 mL (NDC 70726-0304-1)",
-      "product_ndcs": [
-        "70726-0304"
-      ],
-      "related_info": "Estimated recovery: TBD",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "2058147",
-        "2675565"
-      ],
-      "search_text": "riluzole oral suspension current oral suspension teglutik oral suspension 5 mg 1 ml ndc 70726 0304 1 edw pharma inc formerly italfarmaco pharma inc estimated recovery tbd 70726 0304 1 teglutik 2058147 2675565 neurology 70726 0304",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "RILUZOLE"
-      ],
-      "therapeutic_categories": [
-        "Neurology"
-      ],
-      "update_date": "2026-11-02",
-      "update_type": "Revised"
-    },
-    {
-      "brand_names": [
-        "TEGLUTIK"
-      ],
-      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
-      "discontinued_date": null,
-      "dosage_form": "Oral Suspension",
-      "generic_name": "Riluzole Oral Suspension",
-      "id": "56a8f133704161d4",
-      "initial_posting_date": "2024-01-26",
-      "package_ndc": "70726-0305-1",
-      "package_ndcs": [
-        "70726-0305-1"
-      ],
-      "presentation": "Teglutik, Oral Suspension, 5 mg/1 mL (NDC 70726-0305-1)",
-      "product_ndcs": [
-        "70726-0305"
-      ],
-      "related_info": "Estimated recovery: TBD",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "2058147",
-        "2675565"
-      ],
-      "search_text": "riluzole oral suspension current oral suspension teglutik oral suspension 5 mg 1 ml ndc 70726 0305 1 edw pharma inc formerly italfarmaco pharma inc estimated recovery tbd 70726 0305 1 teglutik 2058147 2675565 neurology 70726 0305",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "RILUZOLE"
-      ],
-      "therapeutic_categories": [
-        "Neurology"
-      ],
-      "update_date": "2026-11-02",
-      "update_type": "Revised"
-    },
-    {
-      "brand_names": [
-        "TEGLUTIK"
-      ],
-      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
-      "discontinued_date": null,
-      "dosage_form": "Oral Suspension",
-      "generic_name": "Riluzole Oral Suspension",
-      "id": "c1b457cd48bc1af9",
-      "initial_posting_date": "2024-01-26",
-      "package_ndc": "70726-0306-1",
-      "package_ndcs": [
-        "70726-0306-1"
-      ],
-      "presentation": "Teglutik, Oral Suspension, 5 mg/1 mL (NDC 70726-0306-1)",
-      "product_ndcs": [
-        "70726-0306"
-      ],
-      "related_info": "Estimated recovery: TBD",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "2058147",
-        "2675565"
-      ],
-      "search_text": "riluzole oral suspension current oral suspension teglutik oral suspension 5 mg 1 ml ndc 70726 0306 1 edw pharma inc formerly italfarmaco pharma inc estimated recovery tbd 70726 0306 1 teglutik 2058147 2675565 neurology 70726 0306",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "RILUZOLE"
-      ],
-      "therapeutic_categories": [
-        "Neurology"
-      ],
-      "update_date": "2026-11-02",
+      "update_date": "2026-12-04",
       "update_type": "Revised"
     },
     {
@@ -55712,7 +54960,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-10",
+      "update_date": "2026-12-11",
       "update_type": "Reverified"
     },
     {
@@ -55753,8 +55001,8 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-11-10",
-      "update_type": "Revised"
+      "update_date": "2026-12-11",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -60264,14 +59512,14 @@
       "product_ndcs": [
         "63323-032"
       ],
-      "related_info": "Check wholesalers for inventory",
+      "related_info": "Next release January 2027. Check wholesalers for inventory.",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [
         "312965"
       ],
-      "search_text": "sodium acetate injection current injection sodium acetate injection 4 meq 100 ml ndc 63323 032 00 fresenius kabi usa llc check wholesalers for inventory 63323 032 00 sodium acetate 312965 endocrinology metabolism gastroenterology pediatric total parenteral nutrition 63323 032",
+      "search_text": "sodium acetate injection current injection sodium acetate injection 4 meq 100 ml ndc 63323 032 00 fresenius kabi usa llc next release january 2027 check wholesalers for inventory 63323 032 00 sodium acetate 312965 endocrinology metabolism gastroenterology pediatric total parenteral nutrition 63323 032",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -60283,7 +59531,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-11-18",
+      "update_date": "2026-12-08",
       "update_type": "Revised"
     },
     {
@@ -61926,7 +61174,7 @@
       "therapeutic_categories": [
         "Oncology"
       ],
-      "update_date": "2026-11-16",
+      "update_date": "2026-12-01",
       "update_type": "Revised"
     },
     {
@@ -63741,8 +62989,17 @@
       "routes": [
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "bendamustine hydrochloride injection solution to be discontinued injection treanda injection solution 25 mg 5 ml 1 vial single dose in 1 carton ndc 63459 390 08 cephalon llc a wholly owned subsidiary of teva pharmaceutical industries ltd a business decision has been made to discontinue manufacture of the drug 63459 390 08 treanda oncology 63459 390 63459 395 63459 396 63459 391",
+      "rxcuis": [
+        "1805001",
+        "1805004",
+        "1805007",
+        "1805009",
+        "1805011",
+        "1805012",
+        "1805015",
+        "1805016"
+      ],
+      "search_text": "bendamustine hydrochloride injection solution to be discontinued injection treanda injection solution 25 mg 5 ml 1 vial single dose in 1 carton ndc 63459 390 08 cephalon llc a wholly owned subsidiary of teva pharmaceutical industries ltd a business decision has been made to discontinue manufacture of the drug 63459 390 08 treanda 1805001 1805004 1805007 1805009 1805011 1805012 1805015 1805016 oncology 63459 390 63459 395 63459 396 63459 391",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -64456,6 +63713,45 @@
         "Anesthesia"
       ],
       "update_date": "2026-05-05",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "BUSULFAN"
+      ],
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "discontinued_date": "2026-12-09",
+      "dosage_form": "Injection",
+      "generic_name": "Busulfan Injection",
+      "id": "7f16586b3860220a",
+      "initial_posting_date": "2026-12-09",
+      "package_ndc": "0409-1112-01",
+      "package_ndcs": [
+        "0409-1112-10",
+        "0409-1112-01"
+      ],
+      "presentation": "Busulfan, Injection, 60 mg/10 mL (6 mg/mL); Carton of 8 single-dose vials (NDC 0409-1112-01)",
+      "product_ndcs": [
+        "0409-1112"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [
+        "253113"
+      ],
+      "search_text": "busulfan injection to be discontinued injection busulfan injection 60 mg 10 ml 6 mg ml carton of 8 single dose vials ndc 0409 1112 01 hospira inc a pfizer company discontinuation of the manufacture of the drug 0409 1112 01 busulfan 253113 hematology oncology 0409 1112",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "BUSULFAN"
+      ],
+      "therapeutic_categories": [
+        "Hematology",
+        "Oncology"
+      ],
+      "update_date": "2026-12-09",
       "update_type": "New"
     },
     {
@@ -66873,6 +66169,236 @@
     },
     {
       "brand_names": [
+        "CEFDINIR"
+      ],
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "discontinued_date": "2026-12-09",
+      "dosage_form": "Capsule",
+      "generic_name": "Cefdinir Capsule",
+      "id": "95d2055882181d33",
+      "initial_posting_date": "2026-12-09",
+      "package_ndc": "0093-3160-06",
+      "package_ndcs": [
+        "0093-3160-06"
+      ],
+      "presentation": "Cefdinir, Capsule, 300 mg (NDC 0093-3160-06)",
+      "product_ndcs": [
+        "0093-3160"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "200346"
+      ],
+      "search_text": "cefdinir capsule to be discontinued capsule cefdinir capsule 300 mg ndc 0093 3160 06 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 3160 06 cefdinir 200346 anti infective 0093 3160",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CEFDINIR"
+      ],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-12-09",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [],
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "discontinued_date": "2026-12-09",
+      "dosage_form": "Capsule",
+      "generic_name": "Cefdinir Capsule",
+      "id": "29b149e660ab830b",
+      "initial_posting_date": "2026-12-09",
+      "package_ndc": "42291-043-60",
+      "package_ndcs": [],
+      "presentation": "Cefdinir, Capsule, 300 mg (NDC 42291-043-60)",
+      "product_ndcs": [],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "cefdinir capsule to be discontinued capsule cefdinir capsule 300 mg ndc 42291 043 60 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 42291 043 60 anti infective",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-12-09",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "CEFDINIR"
+      ],
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "discontinued_date": "2026-12-09",
+      "dosage_form": "Oral Suspension",
+      "generic_name": "Cefdinir Oral Suspension",
+      "id": "5ce52010cec68499",
+      "initial_posting_date": "2026-12-09",
+      "package_ndc": "0093-4136-64",
+      "package_ndcs": [
+        "0093-4136-64",
+        "0093-4136-73",
+        "0093-4137-64",
+        "0093-4137-73"
+      ],
+      "presentation": "Cefdinir, Oral Suspension, 125 mg/5 mL (NDC 0093-4136-64)",
+      "product_ndcs": [
+        "0093-4136",
+        "0093-4137"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "309054",
+        "476576"
+      ],
+      "search_text": "cefdinir oral suspension to be discontinued oral suspension cefdinir oral suspension 125 mg 5 ml ndc 0093 4136 64 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 4136 64 cefdinir 309054 476576 anti infective 0093 4136 0093 4137",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CEFDINIR MONOHYDRATE"
+      ],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-12-09",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "CEFDINIR"
+      ],
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "discontinued_date": "2026-12-09",
+      "dosage_form": "Oral Suspension",
+      "generic_name": "Cefdinir Oral Suspension",
+      "id": "1d8398ffa0618578",
+      "initial_posting_date": "2026-12-09",
+      "package_ndc": "0093-4136-73",
+      "package_ndcs": [
+        "0093-4136-64",
+        "0093-4136-73",
+        "0093-4137-64",
+        "0093-4137-73"
+      ],
+      "presentation": "Cefdinir, Oral Suspension, 125 mg/5 mL (NDC 0093-4136-73)",
+      "product_ndcs": [
+        "0093-4136",
+        "0093-4137"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "309054",
+        "476576"
+      ],
+      "search_text": "cefdinir oral suspension to be discontinued oral suspension cefdinir oral suspension 125 mg 5 ml ndc 0093 4136 73 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 4136 73 cefdinir 309054 476576 anti infective 0093 4136 0093 4137",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CEFDINIR MONOHYDRATE"
+      ],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-12-09",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "CEFDINIR"
+      ],
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "discontinued_date": "2026-12-09",
+      "dosage_form": "Oral Suspension",
+      "generic_name": "Cefdinir Oral Suspension",
+      "id": "3b15cdb690d865b1",
+      "initial_posting_date": "2026-12-09",
+      "package_ndc": "0093-4137-64",
+      "package_ndcs": [
+        "0093-4136-64",
+        "0093-4136-73",
+        "0093-4137-64",
+        "0093-4137-73"
+      ],
+      "presentation": "Cefdinir, Oral Suspension, 250 mg/5 mL (NDC 0093-4137-64)",
+      "product_ndcs": [
+        "0093-4137",
+        "0093-4136"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "309054",
+        "476576"
+      ],
+      "search_text": "cefdinir oral suspension to be discontinued oral suspension cefdinir oral suspension 250 mg 5 ml ndc 0093 4137 64 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 4137 64 cefdinir 309054 476576 anti infective 0093 4137 0093 4136",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CEFDINIR MONOHYDRATE"
+      ],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-12-09",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "CEFDINIR"
+      ],
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "discontinued_date": "2026-12-09",
+      "dosage_form": "Oral Suspension",
+      "generic_name": "Cefdinir Oral Suspension",
+      "id": "80c528f267f54647",
+      "initial_posting_date": "2026-12-09",
+      "package_ndc": "0093-4137-73",
+      "package_ndcs": [
+        "0093-4136-64",
+        "0093-4136-73",
+        "0093-4137-64",
+        "0093-4137-73"
+      ],
+      "presentation": "Cefdinir, Oral Suspension, 250 mg/5 mL (NDC 0093-4137-73)",
+      "product_ndcs": [
+        "0093-4137",
+        "0093-4136"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "309054",
+        "476576"
+      ],
+      "search_text": "cefdinir oral suspension to be discontinued oral suspension cefdinir oral suspension 250 mg 5 ml ndc 0093 4137 73 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 4137 73 cefdinir 309054 476576 anti infective 0093 4137 0093 4136",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CEFDINIR MONOHYDRATE"
+      ],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-12-09",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
         "CEFEPIME"
       ],
       "company_name": "Baxter Healthcare",
@@ -67472,43 +66998,6 @@
         "CLINDAMYCIN PALMITATE HYDROCHLORIDE (PEDIATRIC)"
       ],
       "company_name": "Amneal Pharmaceuticals",
-      "discontinued_date": "2026-02-27",
-      "dosage_form": "Injection",
-      "generic_name": "Clindamycin Palmitate Hydrochloride Injection",
-      "id": "8e94b7b7c41401e2",
-      "initial_posting_date": "2026-02-27",
-      "package_ndc": "53746-468-19",
-      "package_ndcs": [
-        "53746-468-19"
-      ],
-      "presentation": "Clindamycin Palmitate Hydrochloride, Injection, 75 mg/5 mL (NDC 53746-468-19)",
-      "product_ndcs": [
-        "53746-468"
-      ],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "562266"
-      ],
-      "search_text": "clindamycin palmitate hydrochloride injection to be discontinued injection clindamycin palmitate hydrochloride injection 75 mg 5 ml ndc 53746 468 19 amneal pharmaceuticals discontinuation of the manufacture of the drug 53746 468 19 clindamycin palmitate hydrochloride pediatric 562266 anti infective 53746 468",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "CLINDAMYCIN PALMITATE HYDROCHLORIDE"
-      ],
-      "therapeutic_categories": [
-        "Anti-Infective"
-      ],
-      "update_date": "2026-02-27",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "CLINDAMYCIN PALMITATE HYDROCHLORIDE (PEDIATRIC)"
-      ],
-      "company_name": "Amneal Pharmaceuticals",
       "discontinued_date": "2026-03-26",
       "dosage_form": "Injection",
       "generic_name": "Clindamycin Palmitate Hydrochloride Injection",
@@ -67539,6 +67028,43 @@
         "Anti-Infective"
       ],
       "update_date": "2026-03-26",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "CLINDAMYCIN PALMITATE HYDROCHLORIDE (PEDIATRIC)"
+      ],
+      "company_name": "Amneal Pharmaceuticals",
+      "discontinued_date": "2026-02-27",
+      "dosage_form": "Injection",
+      "generic_name": "Clindamycin Palmitate Hydrochloride Injection",
+      "id": "8e94b7b7c41401e2",
+      "initial_posting_date": "2026-02-27",
+      "package_ndc": "53746-468-19",
+      "package_ndcs": [
+        "53746-468-19"
+      ],
+      "presentation": "Clindamycin Palmitate Hydrochloride, Injection, 75 mg/5 mL (NDC 53746-468-19)",
+      "product_ndcs": [
+        "53746-468"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "562266"
+      ],
+      "search_text": "clindamycin palmitate hydrochloride injection to be discontinued injection clindamycin palmitate hydrochloride injection 75 mg 5 ml ndc 53746 468 19 amneal pharmaceuticals discontinuation of the manufacture of the drug 53746 468 19 clindamycin palmitate hydrochloride pediatric 562266 anti infective 53746 468",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "CLINDAMYCIN PALMITATE HYDROCHLORIDE"
+      ],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-02-27",
       "update_type": "New"
     },
     {
@@ -69143,8 +68669,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet klonopin tablet 5 mg ndc 61269 605 10 cheplapharm arzneimittel gmbh 61269 605 10 klonopin neurology pediatric psychiatry 61269 605 61269 610 61269 620",
+      "rxcuis": [
+        "197527",
+        "197528",
+        "197529",
+        "206157",
+        "206159",
+        "206160"
+      ],
+      "search_text": "clonazepam tablet resolved tablet klonopin tablet 5 mg ndc 61269 605 10 cheplapharm arzneimittel gmbh 61269 605 10 klonopin 197527 197528 197529 206157 206159 206160 neurology pediatric psychiatry 61269 605 61269 610 61269 620",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
       "substances": [
@@ -69184,8 +68717,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet klonopin tablet 1 mg ndc 61269 610 10 cheplapharm arzneimittel gmbh 61269 610 10 klonopin neurology pediatric psychiatry 61269 610 61269 605 61269 620",
+      "rxcuis": [
+        "197527",
+        "197528",
+        "197529",
+        "206157",
+        "206159",
+        "206160"
+      ],
+      "search_text": "clonazepam tablet resolved tablet klonopin tablet 1 mg ndc 61269 610 10 cheplapharm arzneimittel gmbh 61269 610 10 klonopin 197527 197528 197529 206157 206159 206160 neurology pediatric psychiatry 61269 610 61269 605 61269 620",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
       "substances": [
@@ -69225,8 +68765,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet klonopin tablet 2 mg ndc 61269 620 10 cheplapharm arzneimittel gmbh 61269 620 10 klonopin neurology pediatric psychiatry 61269 620 61269 605 61269 610",
+      "rxcuis": [
+        "197527",
+        "197528",
+        "197529",
+        "206157",
+        "206159",
+        "206160"
+      ],
+      "search_text": "clonazepam tablet resolved tablet klonopin tablet 2 mg ndc 61269 620 10 cheplapharm arzneimittel gmbh 61269 620 10 klonopin 197527 197528 197529 206157 206159 206160 neurology pediatric psychiatry 61269 620 61269 605 61269 610",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
       "substances": [
@@ -71105,81 +70652,6 @@
         "Neurology"
       ],
       "update_date": "2026-06-15",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Sanofi-Aventis U.S. LLC",
-      "discontinued_date": "2025-12-10",
-      "dosage_form": "Injection",
-      "generic_name": "Doxercalciferol Injection",
-      "id": "a0a4e9a914994323",
-      "initial_posting_date": "2025-12-10",
-      "package_ndc": "58468-0123-1",
-      "package_ndcs": [],
-      "presentation": "Hectorol, Injection, 4 mcg/2 mL injection 50 single-dose vials (NDC 58468-0123-1)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "doxercalciferol injection to be discontinued injection hectorol injection 4 mcg 2 ml injection 50 single dose vials ndc 58468 0123 1 sanofi aventis u s llc discontinuation of the manufacture of the drug 58468 0123 1 endocrinology metabolism",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Endocrinology/Metabolism"
-      ],
-      "update_date": "2025-12-10",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Sanofi-Aventis U.S. LLC",
-      "discontinued_date": "2025-12-10",
-      "dosage_form": "Injection",
-      "generic_name": "Doxercalciferol Injection",
-      "id": "46c86f9bac4d3e3f",
-      "initial_posting_date": "2025-12-10",
-      "package_ndc": "58468-0126-1",
-      "package_ndcs": [],
-      "presentation": "Hectorol, Injection, 2 mcg/mL injection 50 single-dose vials (NDC 58468-0126-1)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "doxercalciferol injection to be discontinued injection hectorol injection 2 mcg ml injection 50 single dose vials ndc 58468 0126 1 sanofi aventis u s llc discontinuation of the manufacture of the drug 58468 0126 1 endocrinology metabolism",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Endocrinology/Metabolism"
-      ],
-      "update_date": "2025-12-10",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Sanofi-Aventis U.S. LLC",
-      "discontinued_date": "2025-12-10",
-      "dosage_form": "Injection",
-      "generic_name": "Doxercalciferol Injection",
-      "id": "b461df008e6a27c4",
-      "initial_posting_date": "2025-12-10",
-      "package_ndc": "58468-0127-1",
-      "package_ndcs": [],
-      "presentation": "Hectorol, Injection, 4 mcg/2 mL injection 50 multiple-dose vials (NDC 58468-0127-1)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "doxercalciferol injection to be discontinued injection hectorol injection 4 mcg 2 ml injection 50 multiple dose vials ndc 58468 0127 1 sanofi aventis u s llc discontinuation of the manufacture of the drug 58468 0127 1 endocrinology metabolism",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Endocrinology/Metabolism"
-      ],
-      "update_date": "2025-12-10",
       "update_type": "New"
     },
     {
@@ -74619,51 +74091,6 @@
         "GADOTERATE MEGLUMINE"
       ],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-05-21",
-      "dosage_form": "Injection",
-      "generic_name": "Gadoterate Meglumine Injection",
-      "id": "32b433e925aa33b2",
-      "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-082-10",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
-      "product_ndcs": [
-        "65219-082",
-        "65219-080",
-        "65219-084",
-        "65219-086"
-      ],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "therapeutic_categories": [
-        "Medical Imaging"
-      ],
-      "update_date": "2026-05-21",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
@@ -74709,12 +74136,12 @@
         "GADOTERATE MEGLUMINE"
       ],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-06-30",
+      "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "03231b60c365d47e",
-      "initial_posting_date": "2026-06-30",
-      "package_ndc": "65219-084-15",
+      "id": "32b433e925aa33b2",
+      "initial_posting_date": "2026-05-21",
+      "package_ndc": "65219-082-10",
       "package_ndcs": [
         "65219-080-01",
         "65219-080-05",
@@ -74725,19 +74152,19 @@
         "65219-086-01",
         "65219-086-20"
       ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
       "product_ndcs": [
-        "65219-084",
-        "65219-080",
         "65219-082",
+        "65219-080",
+        "65219-084",
         "65219-086"
       ],
-      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
+      "related_info": "Discontinuation of the manufacture of the drug",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -74746,7 +74173,7 @@
       "therapeutic_categories": [
         "Medical Imaging"
       ],
-      "update_date": "2026-06-30",
+      "update_date": "2026-05-21",
       "update_type": "New"
     },
     {
@@ -74802,9 +74229,9 @@
       "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "3136280ceb152b3c",
+      "id": "03231b60c365d47e",
       "initial_posting_date": "2026-06-30",
-      "package_ndc": "65219-086-20",
+      "package_ndc": "65219-084-15",
       "package_ndcs": [
         "65219-080-01",
         "65219-080-05",
@@ -74815,19 +74242,19 @@
         "65219-086-01",
         "65219-086-20"
       ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
       "product_ndcs": [
-        "65219-086",
+        "65219-084",
         "65219-080",
         "65219-082",
-        "65219-084"
+        "65219-086"
       ],
       "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
       "routes": [
         "INTRAVENOUS"
       ],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -74882,6 +74309,51 @@
         "Medical Imaging"
       ],
       "update_date": "2026-05-21",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "discontinued_date": "2026-06-30",
+      "dosage_form": "Injection",
+      "generic_name": "Gadoterate Meglumine Injection",
+      "id": "3136280ceb152b3c",
+      "initial_posting_date": "2026-06-30",
+      "package_ndc": "65219-086-20",
+      "package_ndcs": [
+        "65219-080-01",
+        "65219-080-05",
+        "65219-082-01",
+        "65219-082-10",
+        "65219-084-01",
+        "65219-084-15",
+        "65219-086-01",
+        "65219-086-20"
+      ],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "product_ndcs": [
+        "65219-086",
+        "65219-080",
+        "65219-082",
+        "65219-084"
+      ],
+      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
+      "routes": [
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [],
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "therapeutic_categories": [
+        "Medical Imaging"
+      ],
+      "update_date": "2026-06-30",
       "update_type": "New"
     },
     {
@@ -77051,9 +76523,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "LINCOMYCIN"
-      ],
+      "brand_names": [],
       "company_name": "XGen Pharmaceuticals DJB, Inc.",
       "discontinued_date": "2026-03-26",
       "dosage_form": "Injection",
@@ -77061,31 +76531,16 @@
       "id": "ef66e0c933076d7e",
       "initial_posting_date": "2026-03-26",
       "package_ndc": "39822-0350-2",
-      "package_ndcs": [
-        "39822-0350-1",
-        "39822-0350-2",
-        "39822-0353-6"
-      ],
+      "package_ndcs": [],
       "presentation": "Lincomycin Hydrochloride, Injection, 600 mg/2 mL vial x 10 count (NDC 39822-0350-2)",
-      "product_ndcs": [
-        "39822-0350",
-        "39822-0353"
-      ],
+      "product_ndcs": [],
       "related_info": "A business decision was made to discontinue manufacture of the drug.",
-      "routes": [
-        "INTRAMUSCULAR",
-        "INTRAVENOUS",
-        "SUBCONJUNCTIVAL"
-      ],
-      "rxcuis": [
-        "239212"
-      ],
-      "search_text": "lincomycin hydrochloride injection to be discontinued injection lincomycin hydrochloride injection 600 mg 2 ml vial x 10 count ndc 39822 0350 2 xgen pharmaceuticals djb inc a business decision was made to discontinue manufacture of the drug 39822 0350 2 lincomycin 239212 anti infective 39822 0350 39822 0353",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "lincomycin hydrochloride injection to be discontinued injection lincomycin hydrochloride injection 600 mg 2 ml vial x 10 count ndc 39822 0350 2 xgen pharmaceuticals djb inc a business decision was made to discontinue manufacture of the drug 39822 0350 2 anti infective",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "LINCOMYCIN HYDROCHLORIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anti-Infective"
       ],
@@ -77496,8 +76951,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 10 mg ndc 0009 0051 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected september 2026 0009 0051 01 provera urology 0009 0051 0009 0065 0009 0287",
+      "rxcuis": [
+        "1000114",
+        "1000124",
+        "1000135",
+        "1000139",
+        "1000141",
+        "1000145"
+      ],
+      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 10 mg ndc 0009 0051 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected september 2026 0009 0051 01 provera 1000114 1000124 1000135 1000139 1000141 1000145 urology 0009 0051 0009 0065 0009 0287",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -77535,8 +76997,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 2 5 mg ndc 0009 0065 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected early october 2026 0009 0065 01 provera urology 0009 0065 0009 0287 0009 0051",
+      "rxcuis": [
+        "1000114",
+        "1000124",
+        "1000135",
+        "1000139",
+        "1000141",
+        "1000145"
+      ],
+      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 2 5 mg ndc 0009 0065 01 pfizer inc discontinuation of the manufacture of the drug withdrawal from sale expected early october 2026 0009 0065 01 provera 1000114 1000124 1000135 1000139 1000141 1000145 urology 0009 0065 0009 0287 0009 0051",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -77574,8 +77043,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 5 mg ndc 0009 0287 01 pfizer inc discontinuation of the manufacture of the drug 0009 0287 01 provera urology 0009 0287 0009 0065 0009 0051",
+      "rxcuis": [
+        "1000114",
+        "1000124",
+        "1000135",
+        "1000139",
+        "1000141",
+        "1000145"
+      ],
+      "search_text": "medroxyprogesterone acetate tablet to be discontinued tablet provera tablet 5 mg ndc 0009 0287 01 pfizer inc discontinuation of the manufacture of the drug 0009 0287 01 provera 1000114 1000124 1000135 1000139 1000141 1000145 urology 0009 0287 0009 0065 0009 0051",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -78693,6 +78169,43 @@
         "Analgesia/Addiction"
       ],
       "update_date": "2025-12-22",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "MUPIROCIN"
+      ],
+      "company_name": "Teva Pharmaceuticals USA, Inc.",
+      "discontinued_date": "2026-12-10",
+      "dosage_form": "Ointment",
+      "generic_name": "Mupirocin Ointment",
+      "id": "99ae289b88b2c876",
+      "initial_posting_date": "2026-12-10",
+      "package_ndc": "0093-1010-42",
+      "package_ndcs": [
+        "0093-1010-42"
+      ],
+      "presentation": "Mupirocin, Ointment, 20 mg/1 g (NDC 0093-1010-42)",
+      "product_ndcs": [
+        "0093-1010"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "TOPICAL"
+      ],
+      "rxcuis": [
+        "106346"
+      ],
+      "search_text": "mupirocin ointment to be discontinued ointment mupirocin ointment 20 mg 1 g ndc 0093 1010 42 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 1010 42 mupirocin 106346 anti infective 0093 1010",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "MUPIROCIN"
+      ],
+      "therapeutic_categories": [
+        "Anti-Infective"
+      ],
+      "update_date": "2026-12-10",
       "update_type": "New"
     },
     {
@@ -81019,6 +80532,45 @@
     },
     {
       "brand_names": [
+        "TIGLUTIK"
+      ],
+      "company_name": "EDW Pharma, Inc. (formerly Italfarmaco Pharma, Inc.)",
+      "discontinued_date": null,
+      "dosage_form": "Oral Suspension",
+      "generic_name": "Riluzole Oral Suspension",
+      "id": "24315105a9c36187",
+      "initial_posting_date": "2024-01-26",
+      "package_ndc": "70726-0303-1",
+      "package_ndcs": [
+        "70726-0303-2",
+        "70726-0303-1"
+      ],
+      "presentation": "Tiglutik, Oral Suspension, 50 mg/10 mL (NDC 70726-0303-1)",
+      "product_ndcs": [
+        "70726-0303"
+      ],
+      "related_info": "",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "2058147",
+        "2059266"
+      ],
+      "search_text": "riluzole oral suspension resolved oral suspension tiglutik oral suspension 50 mg 10 ml ndc 70726 0303 1 edw pharma inc formerly italfarmaco pharma inc 70726 0303 1 tiglutik 2058147 2059266 neurology 70726 0303",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Resolved",
+      "substances": [
+        "RILUZOLE"
+      ],
+      "therapeutic_categories": [
+        "Neurology"
+      ],
+      "update_date": "2026-12-11",
+      "update_type": "Revised"
+    },
+    {
+      "brand_names": [
         "NORVIR"
       ],
       "company_name": "AbbVie Inc.",
@@ -81538,56 +81090,6 @@
     {
       "brand_names": [],
       "company_name": "Pfizer Inc.",
-      "discontinued_date": "2025-12-10",
-      "dosage_form": "Tablet",
-      "generic_name": "Spironolactone Tablet",
-      "id": "19457657aeb18b8a",
-      "initial_posting_date": "2025-12-10",
-      "package_ndc": "0025-1001-31",
-      "package_ndcs": [],
-      "presentation": "Aldactone, Tablet, 25 mg (NDC 0025-1001-31)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug.",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "spironolactone tablet to be discontinued tablet aldactone tablet 25 mg ndc 0025 1001 31 pfizer inc discontinuation of the manufacture of the drug 0025 1001 31 cardiovascular",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Cardiovascular"
-      ],
-      "update_date": "2025-12-10",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Pfizer Inc.",
-      "discontinued_date": "2025-12-10",
-      "dosage_form": "Tablet",
-      "generic_name": "Spironolactone Tablet",
-      "id": "b1ba54dcdb1bec0f",
-      "initial_posting_date": "2025-12-10",
-      "package_ndc": "0025-1031-31",
-      "package_ndcs": [],
-      "presentation": "Aldactone, Tablet, 100 mg (NDC 0025-1031-31)",
-      "product_ndcs": [],
-      "related_info": "Discontinuation of the manufacture of the drug.",
-      "routes": [],
-      "rxcuis": [],
-      "search_text": "spironolactone tablet to be discontinued tablet aldactone tablet 100 mg ndc 0025 1031 31 pfizer inc discontinuation of the manufacture of the drug 0025 1031 31 cardiovascular",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [],
-      "therapeutic_categories": [
-        "Cardiovascular"
-      ],
-      "update_date": "2025-12-10",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [],
-      "company_name": "Pfizer Inc.",
       "discontinued_date": "2026-11-20",
       "dosage_form": "Tablet",
       "generic_name": "Spironolactone Tablet",
@@ -81765,9 +81267,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "ADCIRCA"
-      ],
+      "brand_names": [],
       "company_name": "Eli Lilly and Co.",
       "discontinued_date": "2026-11-05",
       "dosage_form": "Tablet",
@@ -81775,27 +81275,16 @@
       "id": "6060fd3b6658731b",
       "initial_posting_date": "2026-11-05",
       "package_ndc": "66302-467-60",
-      "package_ndcs": [
-        "66302-467-60"
-      ],
+      "package_ndcs": [],
       "presentation": "Adcirca, Tablet, 20 mg (NDC 66302-467-60)",
-      "product_ndcs": [
-        "66302-467"
-      ],
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "849866",
-        "2123194"
-      ],
-      "search_text": "tadalafil tablet to be discontinued tablet adcirca tablet 20 mg ndc 66302 467 60 eli lilly and co discontinuation of the manufacture of the drug 66302 467 60 adcirca 849866 2123194 cardiovascular 66302 467",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "tadalafil tablet to be discontinued tablet adcirca tablet 20 mg ndc 66302 467 60 eli lilly and co discontinuation of the manufacture of the drug 66302 467 60 cardiovascular",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "TADALAFIL"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Cardiovascular"
       ],
@@ -82133,9 +81622,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "VALSTAR"
-      ],
+      "brand_names": [],
       "company_name": "Endo Operations LTD",
       "discontinued_date": "2026-11-13",
       "dosage_form": "Solution",
@@ -82143,27 +81630,16 @@
       "id": "1e1a5f56a1ef95b7",
       "initial_posting_date": "2026-11-13",
       "package_ndc": "67979-001-01",
-      "package_ndcs": [
-        "67979-001-01"
-      ],
+      "package_ndcs": [],
       "presentation": "Valstar Preservative Free, Solution, 40 mg/1 mL (NDC 67979-001-01)",
-      "product_ndcs": [
-        "67979-001"
-      ],
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVESICAL"
-      ],
-      "rxcuis": [
-        "262063",
-        "313567"
-      ],
-      "search_text": "valrubicin solution to be discontinued solution valstar preservative free solution 40 mg 1 ml ndc 67979 001 01 endo operations ltd discontinuation of the manufacture of the drug 67979 001 01 valstar 262063 313567 oncology 67979 001",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "valrubicin solution to be discontinued solution valstar preservative free solution 40 mg 1 ml ndc 67979 001 01 endo operations ltd discontinuation of the manufacture of the drug 67979 001 01 oncology",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "VALRUBICIN"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Oncology"
       ],
@@ -84822,16 +84298,16 @@
     "api_url": "https://api.fda.gov/drug/shortages.json",
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "docs_url": "https://open.fda.gov/apis/drug/drugshortages/",
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-11",
     "license_url": "https://open.fda.gov/license/",
     "name": "openFDA Drug Shortages",
     "terms_url": "https://open.fda.gov/terms/"
   },
   "summary": {
     "status_counts": {
-      "Current": 1117,
-      "Resolved": 59,
-      "To Be Discontinued": 420
+      "Current": 1113,
+      "Resolved": 60,
+      "To Be Discontinued": 423
     },
     "total_records": 1596
   }
