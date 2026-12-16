@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:26:07+00:00",
+  "generated_at": "2026-12-16T09:21:15+00:00",
   "records": [
     {
       "brand_names": [
@@ -1542,7 +1542,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -1600,7 +1600,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -1658,7 +1658,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -1716,7 +1716,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -1774,7 +1774,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -1799,7 +1799,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -1824,7 +1824,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -5695,7 +5695,7 @@
         "Neurology",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -6867,92 +6867,6 @@
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Bupivacaine Hydrochloride Injection",
-      "id": "234ec8f5c0c5772f",
-      "initial_posting_date": "2018-02-20",
-      "package_ndc": "0409-1160-01",
-      "package_ndcs": [
-        "0409-1159-18",
-        "0409-1159-01",
-        "0409-1159-19",
-        "0409-1159-02",
-        "0409-1160-18",
-        "0409-1160-01",
-        "0409-1162-18",
-        "0409-1162-01",
-        "0409-1162-19",
-        "0409-1162-02",
-        "0409-1163-18",
-        "0409-1163-01",
-        "0409-1165-18",
-        "0409-1165-01",
-        "0409-1165-19",
-        "0409-1165-02",
-        "0409-9043-11",
-        "0409-9043-01",
-        "0409-9046-11",
-        "0409-9046-01",
-        "0409-9045-11",
-        "0409-9045-01",
-        "0409-9045-16",
-        "0409-9045-17",
-        "0409-9042-11",
-        "0409-9042-01",
-        "0409-9042-16",
-        "0409-9042-17"
-      ],
-      "presentation": "Marcaine, Injection, Marcaine 125 mg/50 mL (2.5 mg/mL) (NDC 0409-1160-01)",
-      "product_ndcs": [
-        "0409-1160",
-        "0409-1159",
-        "0409-1162",
-        "0409-1163",
-        "0409-1165",
-        "0409-9043",
-        "0409-9046",
-        "0409-9045",
-        "0409-9042"
-      ],
-      "related_info": "",
-      "routes": [
-        "INFILTRATION",
-        "PERINEURAL"
-      ],
-      "rxcuis": [
-        "1012377",
-        "1012384",
-        "1012396",
-        "1012404",
-        "1672917",
-        "1672919",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082",
-        "1867594",
-        "1867596"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection marcaine injection marcaine 125 mg 50 ml 2 5 mg ml ndc 0409 1160 01 hospira inc a pfizer company 0409 1160 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1160 0409 1159 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045 0409 9042",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "therapeutic_categories": [
-        "Anesthesia"
-      ],
-      "update_date": "2026-12-07",
-      "update_type": "Reverified"
-    },
-    {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "company_name": "Hospira, Inc., a Pfizer Company",
-      "discontinued_date": null,
-      "dosage_form": "Injection",
-      "generic_name": "Bupivacaine Hydrochloride Injection",
       "id": "3fc6a9a9d2d6a923",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "0409-1160-01",
@@ -7020,6 +6934,92 @@
         "1867596"
       ],
       "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 125 mg 50 ml 2 5 mg ml ndc 0409 1160 01 hospira inc a pfizer company 0409 1160 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1160 0409 1159 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045 0409 9042",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "therapeutic_categories": [
+        "Anesthesia"
+      ],
+      "update_date": "2026-12-07",
+      "update_type": "Reverified"
+    },
+    {
+      "brand_names": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "id": "234ec8f5c0c5772f",
+      "initial_posting_date": "2018-02-20",
+      "package_ndc": "0409-1160-01",
+      "package_ndcs": [
+        "0409-1159-18",
+        "0409-1159-01",
+        "0409-1159-19",
+        "0409-1159-02",
+        "0409-1160-18",
+        "0409-1160-01",
+        "0409-1162-18",
+        "0409-1162-01",
+        "0409-1162-19",
+        "0409-1162-02",
+        "0409-1163-18",
+        "0409-1163-01",
+        "0409-1165-18",
+        "0409-1165-01",
+        "0409-1165-19",
+        "0409-1165-02",
+        "0409-9043-11",
+        "0409-9043-01",
+        "0409-9046-11",
+        "0409-9046-01",
+        "0409-9045-11",
+        "0409-9045-01",
+        "0409-9045-16",
+        "0409-9045-17",
+        "0409-9042-11",
+        "0409-9042-01",
+        "0409-9042-16",
+        "0409-9042-17"
+      ],
+      "presentation": "Marcaine, Injection, Marcaine 125 mg/50 mL (2.5 mg/mL) (NDC 0409-1160-01)",
+      "product_ndcs": [
+        "0409-1160",
+        "0409-1159",
+        "0409-1162",
+        "0409-1163",
+        "0409-1165",
+        "0409-9043",
+        "0409-9046",
+        "0409-9045",
+        "0409-9042"
+      ],
+      "related_info": "",
+      "routes": [
+        "INFILTRATION",
+        "PERINEURAL"
+      ],
+      "rxcuis": [
+        "1012377",
+        "1012384",
+        "1012396",
+        "1012404",
+        "1672917",
+        "1672919",
+        "1724786",
+        "1724787",
+        "1724880",
+        "1724884",
+        "1725078",
+        "1725082",
+        "1867594",
+        "1867596"
+      ],
+      "search_text": "bupivacaine hydrochloride injection current injection marcaine injection marcaine 125 mg 50 ml 2 5 mg ml ndc 0409 1160 01 hospira inc a pfizer company 0409 1160 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1160 0409 1159 0409 1162 0409 1163 0409 1165 0409 9043 0409 9046 0409 9045 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -7298,92 +7298,6 @@
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Bupivacaine Hydrochloride Injection",
-      "id": "ac58831c6b843752",
-      "initial_posting_date": "2018-02-20",
-      "package_ndc": "0409-1165-01",
-      "package_ndcs": [
-        "0409-1159-18",
-        "0409-1159-01",
-        "0409-1159-19",
-        "0409-1159-02",
-        "0409-1160-18",
-        "0409-1160-01",
-        "0409-1162-18",
-        "0409-1162-01",
-        "0409-1162-19",
-        "0409-1162-02",
-        "0409-1163-18",
-        "0409-1163-01",
-        "0409-1165-18",
-        "0409-1165-01",
-        "0409-1165-19",
-        "0409-1165-02",
-        "0409-9043-11",
-        "0409-9043-01",
-        "0409-9046-11",
-        "0409-9046-01",
-        "0409-9045-11",
-        "0409-9045-01",
-        "0409-9045-16",
-        "0409-9045-17",
-        "0409-9042-11",
-        "0409-9042-01",
-        "0409-9042-16",
-        "0409-9042-17"
-      ],
-      "presentation": "Marcaine, Injection, Marcaine 75 mg/10 mL (7.5 mg/mL) (NDC 0409-1165-01)",
-      "product_ndcs": [
-        "0409-1165",
-        "0409-1159",
-        "0409-1160",
-        "0409-1162",
-        "0409-1163",
-        "0409-9043",
-        "0409-9046",
-        "0409-9045",
-        "0409-9042"
-      ],
-      "related_info": "",
-      "routes": [
-        "EPIDURAL",
-        "RETROBULBAR"
-      ],
-      "rxcuis": [
-        "1012377",
-        "1012384",
-        "1012396",
-        "1012404",
-        "1672917",
-        "1672919",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082",
-        "1867594",
-        "1867596"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection marcaine injection marcaine 75 mg 10 ml 7 5 mg ml ndc 0409 1165 01 hospira inc a pfizer company 0409 1165 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1165 0409 1159 0409 1160 0409 1162 0409 1163 0409 9043 0409 9046 0409 9045 0409 9042",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "therapeutic_categories": [
-        "Anesthesia"
-      ],
-      "update_date": "2026-12-07",
-      "update_type": "Reverified"
-    },
-    {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "company_name": "Hospira, Inc., a Pfizer Company",
-      "discontinued_date": null,
-      "dosage_form": "Injection",
-      "generic_name": "Bupivacaine Hydrochloride Injection",
       "id": "efbc78b31dd9b430",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "0409-1165-01",
@@ -7451,6 +7365,92 @@
         "1867596"
       ],
       "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 7 5 mg 1 ml ndc 0409 1165 01 hospira inc a pfizer company 0409 1165 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1165 0409 1159 0409 1160 0409 1162 0409 1163 0409 9043 0409 9046 0409 9045 0409 9042",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "therapeutic_categories": [
+        "Anesthesia"
+      ],
+      "update_date": "2026-12-07",
+      "update_type": "Reverified"
+    },
+    {
+      "brand_names": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "id": "ac58831c6b843752",
+      "initial_posting_date": "2018-02-20",
+      "package_ndc": "0409-1165-01",
+      "package_ndcs": [
+        "0409-1159-18",
+        "0409-1159-01",
+        "0409-1159-19",
+        "0409-1159-02",
+        "0409-1160-18",
+        "0409-1160-01",
+        "0409-1162-18",
+        "0409-1162-01",
+        "0409-1162-19",
+        "0409-1162-02",
+        "0409-1163-18",
+        "0409-1163-01",
+        "0409-1165-18",
+        "0409-1165-01",
+        "0409-1165-19",
+        "0409-1165-02",
+        "0409-9043-11",
+        "0409-9043-01",
+        "0409-9046-11",
+        "0409-9046-01",
+        "0409-9045-11",
+        "0409-9045-01",
+        "0409-9045-16",
+        "0409-9045-17",
+        "0409-9042-11",
+        "0409-9042-01",
+        "0409-9042-16",
+        "0409-9042-17"
+      ],
+      "presentation": "Marcaine, Injection, Marcaine 75 mg/10 mL (7.5 mg/mL) (NDC 0409-1165-01)",
+      "product_ndcs": [
+        "0409-1165",
+        "0409-1159",
+        "0409-1160",
+        "0409-1162",
+        "0409-1163",
+        "0409-9043",
+        "0409-9046",
+        "0409-9045",
+        "0409-9042"
+      ],
+      "related_info": "",
+      "routes": [
+        "EPIDURAL",
+        "RETROBULBAR"
+      ],
+      "rxcuis": [
+        "1012377",
+        "1012384",
+        "1012396",
+        "1012404",
+        "1672917",
+        "1672919",
+        "1724786",
+        "1724787",
+        "1724880",
+        "1724884",
+        "1725078",
+        "1725082",
+        "1867594",
+        "1867596"
+      ],
+      "search_text": "bupivacaine hydrochloride injection current injection marcaine injection marcaine 75 mg 10 ml 7 5 mg ml ndc 0409 1165 01 hospira inc a pfizer company 0409 1165 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1165 0409 1159 0409 1160 0409 1162 0409 1163 0409 9043 0409 9046 0409 9045 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -13851,7 +13851,7 @@
         "Anti-Infective",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -13899,7 +13899,7 @@
         "Anti-Infective",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -13947,7 +13947,7 @@
         "Anti-Infective",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -13985,7 +13985,7 @@
         "Anti-Infective",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -15329,7 +15329,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -15358,7 +15358,7 @@
         "0641-0367",
         "0641-6146"
       ],
-      "related_info": "Product temporarily on backorder.  Additional lots will be available in the November 2026 timeframe.",
+      "related_info": "Product will be made available as it is released.",
       "routes": [
         "INTRA-ARTICULAR",
         "INTRALESIONAL",
@@ -15371,7 +15371,7 @@
         "1116927",
         "1812194"
       ],
-      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 0641 6145 25 hikma pharmaceuticals usa inc product temporarily on backorder additional lots will be available in the november 2026 timeframe 0641 6145 25 dexamethasone sodium phosphate 309696 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 0641 6145 0641 0367 0641 6146",
+      "search_text": "dexamethasone sodium phosphate injection current injection dexamethasone sodium phosphate injection 4 mg 1 ml ndc 0641 6145 25 hikma pharmaceuticals usa inc product will be made available as it is released 0641 6145 25 dexamethasone sodium phosphate 309696 1116927 1812194 dermatology endocrinology metabolism gastroenterology hematology neurology oncology ophthalmology other pulmonary allergy rheumatology 0641 6145 0641 0367 0641 6146",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -15389,7 +15389,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Revised"
     },
     {
@@ -15449,7 +15449,7 @@
         "Pulmonary/Allergy",
         "Rheumatology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -16335,8 +16335,8 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -17494,7 +17494,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-12-01",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -17537,7 +17537,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-12-01",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -17580,7 +17580,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-12-01",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -22405,7 +22405,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -25501,7 +25501,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -25543,7 +25543,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -25585,7 +25585,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -25627,7 +25627,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26173,7 +26173,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26215,7 +26215,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26601,7 +26601,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26627,7 +26627,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26653,7 +26653,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26726,7 +26726,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26799,7 +26799,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -26871,7 +26871,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -27016,7 +27016,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -28836,8 +28836,8 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-27",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -28895,8 +28895,8 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-27",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -28954,8 +28954,8 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-27",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -30010,7 +30010,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -30790,7 +30790,7 @@
         "0143-9530",
         "0143-9531"
       ],
-      "related_info": "Additional lots will be available in the November 2026 timeframe.  Product will be made available as it is released.",
+      "related_info": "Additional lots will be available in the March 2027 timeframe.  Product will be made available as it is released.",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -30798,7 +30798,7 @@
         "1791597",
         "1791599"
       ],
-      "search_text": "ifosfamide injection current injection ifosfamide injection 50 mg 1 ml ndc 0143 9530 01 hikma pharmaceuticals usa inc additional lots will be available in the november 2026 timeframe product will be made available as it is released 0143 9530 01 ifosfamide 1791597 1791599 oncology pediatric 0143 9530 0143 9531",
+      "search_text": "ifosfamide injection current injection ifosfamide injection 50 mg 1 ml ndc 0143 9530 01 hikma pharmaceuticals usa inc additional lots will be available in the march 2027 timeframe product will be made available as it is released 0143 9530 01 ifosfamide 1791597 1791599 oncology pediatric 0143 9530 0143 9531",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -30808,7 +30808,7 @@
         "Oncology",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Revised"
     },
     {
@@ -30831,7 +30831,7 @@
         "0143-9531",
         "0143-9530"
       ],
-      "related_info": "Additional lots will be available in the November 2026 timeframe.  Product will be made available as it is released.",
+      "related_info": "Additional lots will be available in the December 2026 timeframe.  Product will be made available as it is released.",
       "routes": [
         "INTRAVENOUS"
       ],
@@ -30839,7 +30839,7 @@
         "1791597",
         "1791599"
       ],
-      "search_text": "ifosfamide injection current injection ifosfamide injection 50 mg 1 ml ndc 0143 9531 01 hikma pharmaceuticals usa inc additional lots will be available in the november 2026 timeframe product will be made available as it is released 0143 9531 01 ifosfamide 1791597 1791599 oncology pediatric 0143 9531 0143 9530",
+      "search_text": "ifosfamide injection current injection ifosfamide injection 50 mg 1 ml ndc 0143 9531 01 hikma pharmaceuticals usa inc additional lots will be available in the december 2026 timeframe product will be made available as it is released 0143 9531 01 ifosfamide 1791597 1791599 oncology pediatric 0143 9531 0143 9530",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -30849,7 +30849,7 @@
         "Oncology",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Revised"
     },
     {
@@ -31420,7 +31420,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -31467,7 +31467,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -31513,7 +31513,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -31606,49 +31606,6 @@
       "brand_names": [
         "KETOROLAC TROMETHAMINE"
       ],
-      "company_name": "Gland Pharma Limited",
-      "discontinued_date": null,
-      "dosage_form": "Injection",
-      "generic_name": "Ketorolac Tromethamine Injection",
-      "id": "b401d47954f60913",
-      "initial_posting_date": "2018-03-23",
-      "package_ndc": "25021-701-01",
-      "package_ndcs": [
-        "25021-700-01",
-        "25021-701-01",
-        "25021-701-02"
-      ],
-      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-01)",
-      "product_ndcs": [
-        "25021-701",
-        "25021-700"
-      ],
-      "related_info": "",
-      "routes": [
-        "INTRAMUSCULAR",
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "860092",
-        "1665459",
-        "1665461"
-      ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 01 gland pharma limited 25021 701 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "KETOROLAC TROMETHAMINE"
-      ],
-      "therapeutic_categories": [
-        "Analgesia/Addiction"
-      ],
-      "update_date": "2026-12-10",
-      "update_type": "Reverified"
-    },
-    {
-      "brand_names": [
-        "KETOROLAC TROMETHAMINE"
-      ],
       "company_name": "Sagent Pharmaceuticals",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -31696,15 +31653,15 @@
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Ketorolac Tromethamine Injection",
-      "id": "7a4bf58e2f43f991",
+      "id": "b401d47954f60913",
       "initial_posting_date": "2018-03-23",
-      "package_ndc": "25021-701-02",
+      "package_ndc": "25021-701-01",
       "package_ndcs": [
         "25021-700-01",
         "25021-701-01",
         "25021-701-02"
       ],
-      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-02)",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-01)",
       "product_ndcs": [
         "25021-701",
         "25021-700"
@@ -31719,7 +31676,7 @@
         "1665459",
         "1665461"
       ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 02 gland pharma limited 25021 701 02 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 01 gland pharma limited 25021 701 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -31773,6 +31730,49 @@
       ],
       "update_date": "2026-11-06",
       "update_type": "Revised"
+    },
+    {
+      "brand_names": [
+        "KETOROLAC TROMETHAMINE"
+      ],
+      "company_name": "Gland Pharma Limited",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "id": "7a4bf58e2f43f991",
+      "initial_posting_date": "2018-03-23",
+      "package_ndc": "25021-701-02",
+      "package_ndcs": [
+        "25021-700-01",
+        "25021-701-01",
+        "25021-701-02"
+      ],
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-02)",
+      "product_ndcs": [
+        "25021-701",
+        "25021-700"
+      ],
+      "related_info": "",
+      "routes": [
+        "INTRAMUSCULAR",
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [
+        "860092",
+        "1665459",
+        "1665461"
+      ],
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 02 gland pharma limited 25021 701 02 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "KETOROLAC TROMETHAMINE"
+      ],
+      "therapeutic_categories": [
+        "Analgesia/Addiction"
+      ],
+      "update_date": "2026-12-10",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -32381,7 +32381,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -32439,7 +32439,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -32483,7 +32483,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -37639,7 +37639,7 @@
       "therapeutic_categories": [
         "Endocrinology/Metabolism"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -37678,7 +37678,7 @@
       "therapeutic_categories": [
         "Endocrinology/Metabolism"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -38013,7 +38013,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -38068,7 +38068,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -38123,7 +38123,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -38178,7 +38178,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -38233,7 +38233,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -38288,7 +38288,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -38732,7 +38732,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38740,16 +38742,36 @@
       "id": "3f92be5187e01a82",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5111-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0406-5111-01",
+        "0406-5112-01",
+        "0406-5113-01",
+        "0406-5114-01",
+        "0406-5115-01",
+        "0406-5116-01",
+        "0406-5117-01"
+      ],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 10 mg (NDC 0406-5111-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0406-5111",
+        "0406-5112",
+        "0406-5113",
+        "0406-5114",
+        "0406-5115",
+        "0406-5116",
+        "0406-5117"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 10 mg ndc 0406 5111 01 specgx llc 0406 5111 01 psychiatry",
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 10 mg ndc 0406 5111 01 specgx llc 0406 5111 01 lisdexamfetamine dimesylate psychiatry 0406 5111 0406 5112 0406 5113 0406 5114 0406 5115 0406 5116 0406 5117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38757,7 +38779,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38765,16 +38789,36 @@
       "id": "9c212dba4d2a34e5",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5112-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0406-5111-01",
+        "0406-5112-01",
+        "0406-5113-01",
+        "0406-5114-01",
+        "0406-5115-01",
+        "0406-5116-01",
+        "0406-5117-01"
+      ],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 20 mg (NDC 0406-5112-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0406-5112",
+        "0406-5111",
+        "0406-5113",
+        "0406-5114",
+        "0406-5115",
+        "0406-5116",
+        "0406-5117"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 20 mg ndc 0406 5112 01 specgx llc 0406 5112 01 psychiatry",
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 20 mg ndc 0406 5112 01 specgx llc 0406 5112 01 lisdexamfetamine dimesylate psychiatry 0406 5112 0406 5111 0406 5113 0406 5114 0406 5115 0406 5116 0406 5117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38782,7 +38826,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38790,16 +38836,36 @@
       "id": "e924199c5d9b2b48",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5113-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0406-5111-01",
+        "0406-5112-01",
+        "0406-5113-01",
+        "0406-5114-01",
+        "0406-5115-01",
+        "0406-5116-01",
+        "0406-5117-01"
+      ],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 30 mg (NDC 0406-5113-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0406-5113",
+        "0406-5111",
+        "0406-5112",
+        "0406-5114",
+        "0406-5115",
+        "0406-5116",
+        "0406-5117"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 30 mg ndc 0406 5113 01 specgx llc 0406 5113 01 psychiatry",
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 30 mg ndc 0406 5113 01 specgx llc 0406 5113 01 lisdexamfetamine dimesylate psychiatry 0406 5113 0406 5111 0406 5112 0406 5114 0406 5115 0406 5116 0406 5117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38807,7 +38873,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38815,16 +38883,36 @@
       "id": "4722fc09aaeadc0d",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5114-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0406-5111-01",
+        "0406-5112-01",
+        "0406-5113-01",
+        "0406-5114-01",
+        "0406-5115-01",
+        "0406-5116-01",
+        "0406-5117-01"
+      ],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 40 mg (NDC 0406-5114-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0406-5114",
+        "0406-5111",
+        "0406-5112",
+        "0406-5113",
+        "0406-5115",
+        "0406-5116",
+        "0406-5117"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 40 mg ndc 0406 5114 01 specgx llc 0406 5114 01 psychiatry",
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 40 mg ndc 0406 5114 01 specgx llc 0406 5114 01 lisdexamfetamine dimesylate psychiatry 0406 5114 0406 5111 0406 5112 0406 5113 0406 5115 0406 5116 0406 5117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38832,7 +38920,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38840,16 +38930,36 @@
       "id": "96d382a7b1946bbc",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5115-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0406-5111-01",
+        "0406-5112-01",
+        "0406-5113-01",
+        "0406-5114-01",
+        "0406-5115-01",
+        "0406-5116-01",
+        "0406-5117-01"
+      ],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 50 mg (NDC 0406-5115-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0406-5115",
+        "0406-5111",
+        "0406-5112",
+        "0406-5113",
+        "0406-5114",
+        "0406-5116",
+        "0406-5117"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 50 mg ndc 0406 5115 01 specgx llc 0406 5115 01 psychiatry",
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 50 mg ndc 0406 5115 01 specgx llc 0406 5115 01 lisdexamfetamine dimesylate psychiatry 0406 5115 0406 5111 0406 5112 0406 5113 0406 5114 0406 5116 0406 5117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38857,7 +38967,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38865,16 +38977,36 @@
       "id": "ba3f06a81477d500",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5116-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0406-5111-01",
+        "0406-5112-01",
+        "0406-5113-01",
+        "0406-5114-01",
+        "0406-5115-01",
+        "0406-5116-01",
+        "0406-5117-01"
+      ],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 60 mg (NDC 0406-5116-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0406-5116",
+        "0406-5111",
+        "0406-5112",
+        "0406-5113",
+        "0406-5114",
+        "0406-5115",
+        "0406-5117"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 60 mg ndc 0406 5116 01 specgx llc 0406 5116 01 psychiatry",
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 60 mg ndc 0406 5116 01 specgx llc 0406 5116 01 lisdexamfetamine dimesylate psychiatry 0406 5116 0406 5111 0406 5112 0406 5113 0406 5114 0406 5115 0406 5117",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -38882,7 +39014,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "company_name": "SpecGx LLC",
       "discontinued_date": null,
       "dosage_form": "Capsule",
@@ -38890,16 +39024,36 @@
       "id": "45957dcea0cee7c8",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "0406-5117-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0406-5111-01",
+        "0406-5112-01",
+        "0406-5113-01",
+        "0406-5114-01",
+        "0406-5115-01",
+        "0406-5116-01",
+        "0406-5117-01"
+      ],
       "presentation": "Lisdexamfetamine Dimesylate, Capsule, 70 mg (NDC 0406-5117-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0406-5117",
+        "0406-5111",
+        "0406-5112",
+        "0406-5113",
+        "0406-5114",
+        "0406-5115",
+        "0406-5116"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 70 mg ndc 0406 5117 01 specgx llc 0406 5117 01 psychiatry",
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 70 mg ndc 0406 5117 01 specgx llc 0406 5117 01 lisdexamfetamine dimesylate psychiatry 0406 5117 0406 5111 0406 5112 0406 5113 0406 5114 0406 5115 0406 5116",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
       "therapeutic_categories": [
         "Psychiatry"
       ],
@@ -39343,7 +39497,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -39398,7 +39552,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -39453,7 +39607,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -39508,7 +39662,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -39563,7 +39717,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -39618,7 +39772,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -39673,8 +39827,8 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
-      "update_type": "Revised"
+      "update_date": "2026-12-15",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -44387,7 +44541,7 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -44442,8 +44596,8 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -44497,7 +44651,7 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -44552,8 +44706,8 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -44603,8 +44757,8 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -44654,8 +44808,8 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -44705,7 +44859,7 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -44756,7 +44910,7 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -45093,7 +45247,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -45141,7 +45295,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -45189,7 +45343,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -46916,7 +47070,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -46962,8 +47116,8 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
-      "update_type": "Revised"
+      "update_date": "2026-12-15",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -47008,7 +47162,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -47054,7 +47208,7 @@
       "therapeutic_categories": [
         "Psychiatry"
       ],
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -48613,7 +48767,7 @@
       "therapeutic_categories": [
         "Rheumatology"
       ],
-      "update_date": "2026-12-01",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -49697,7 +49851,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -49756,7 +49910,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -49815,7 +49969,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -49874,7 +50028,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -49933,7 +50087,7 @@
         "Anesthesia",
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -51030,7 +51184,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -51076,7 +51230,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -51162,7 +51316,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -51208,7 +51362,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -51254,8 +51408,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -51300,8 +51454,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -52029,7 +52183,7 @@
       "therapeutic_categories": [
         "Anti-Infective"
       ],
-      "update_date": "2026-11-06",
+      "update_date": "2026-12-15",
       "update_type": "Reverified"
     },
     {
@@ -52113,8 +52267,8 @@
         "Pediatric",
         "Pulmonary/Allergy"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -52158,8 +52312,8 @@
         "Pediatric",
         "Pulmonary/Allergy"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -52249,7 +52403,7 @@
         "Pediatric",
         "Pulmonary/Allergy"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -52297,8 +52451,8 @@
         "Pediatric",
         "Pulmonary/Allergy"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -52344,8 +52498,8 @@
         "Pediatric",
         "Pulmonary/Allergy"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -52392,7 +52546,7 @@
         "Pediatric",
         "Pulmonary/Allergy"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -52439,7 +52593,7 @@
         "Pediatric",
         "Pulmonary/Allergy"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -52561,7 +52715,7 @@
       "therapeutic_categories": [
         "Cardiovascular"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -53724,7 +53878,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -53770,7 +53924,7 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -53816,8 +53970,8 @@
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
-      "update_date": "2026-10-14",
-      "update_type": "Revised"
+      "update_date": "2026-12-14",
+      "update_type": "Reverified"
     },
     {
       "brand_names": [
@@ -54672,7 +54826,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -54713,7 +54867,7 @@
       "therapeutic_categories": [
         "Anesthesia"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -59977,7 +60131,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -60020,7 +60174,7 @@
         "Pediatric",
         "Total Parenteral Nutrition"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -61809,7 +61963,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -61835,7 +61989,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -61861,7 +62015,7 @@
         "Analgesia/Addiction",
         "Pediatric"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -62046,7 +62200,7 @@
       "therapeutic_categories": [
         "Neurology"
       ],
-      "update_date": "2026-10-14",
+      "update_date": "2026-12-14",
       "update_type": "Reverified"
     },
     {
@@ -69128,7 +69282,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "CLONAZEPAM"
+      ],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -69136,16 +69292,31 @@
       "id": "b81a50dc1d02f4ee",
       "initial_posting_date": "2023-03-10",
       "package_ndc": "59651-722-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "59651-722-01",
+        "59651-722-99",
+        "59651-723-01",
+        "59651-723-99",
+        "59651-724-01",
+        "59651-724-05"
+      ],
       "presentation": "Clonazepam, Tablet, .5 mg (NDC 59651-722-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "59651-722",
+        "59651-723",
+        "59651-724"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 5 mg ndc 59651 722 01 aurobindo pharma usa 59651 722 01 neurology pediatric psychiatry",
+      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 5 mg ndc 59651 722 01 aurobindo pharma usa 59651 722 01 clonazepam neurology pediatric psychiatry 59651 722 59651 723 59651 724",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
-      "substances": [],
+      "substances": [
+        "CLONAZEPAM"
+      ],
       "therapeutic_categories": [
         "Neurology",
         "Pediatric",
@@ -69155,7 +69326,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "CLONAZEPAM"
+      ],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -69163,16 +69336,31 @@
       "id": "35ad34783e424da1",
       "initial_posting_date": "2023-03-10",
       "package_ndc": "59651-722-99",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "59651-722-01",
+        "59651-722-99",
+        "59651-723-01",
+        "59651-723-99",
+        "59651-724-01",
+        "59651-724-05"
+      ],
       "presentation": "Clonazepam, Tablet, .5 mg (NDC 59651-722-99)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "59651-722",
+        "59651-723",
+        "59651-724"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 5 mg ndc 59651 722 99 aurobindo pharma usa 59651 722 99 neurology pediatric psychiatry",
+      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 5 mg ndc 59651 722 99 aurobindo pharma usa 59651 722 99 clonazepam neurology pediatric psychiatry 59651 722 59651 723 59651 724",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
-      "substances": [],
+      "substances": [
+        "CLONAZEPAM"
+      ],
       "therapeutic_categories": [
         "Neurology",
         "Pediatric",
@@ -69182,7 +69370,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "CLONAZEPAM"
+      ],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -69190,16 +69380,31 @@
       "id": "1ef685cebb786b23",
       "initial_posting_date": "2023-03-10",
       "package_ndc": "59651-723-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "59651-722-01",
+        "59651-722-99",
+        "59651-723-01",
+        "59651-723-99",
+        "59651-724-01",
+        "59651-724-05"
+      ],
       "presentation": "Clonazepam, Tablet, 1 mg (NDC 59651-723-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "59651-723",
+        "59651-722",
+        "59651-724"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 1 mg ndc 59651 723 01 aurobindo pharma usa 59651 723 01 neurology pediatric psychiatry",
+      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 1 mg ndc 59651 723 01 aurobindo pharma usa 59651 723 01 clonazepam neurology pediatric psychiatry 59651 723 59651 722 59651 724",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
-      "substances": [],
+      "substances": [
+        "CLONAZEPAM"
+      ],
       "therapeutic_categories": [
         "Neurology",
         "Pediatric",
@@ -69209,7 +69414,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "CLONAZEPAM"
+      ],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -69217,16 +69424,31 @@
       "id": "4df6f565cef449e2",
       "initial_posting_date": "2023-03-10",
       "package_ndc": "59651-723-99",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "59651-722-01",
+        "59651-722-99",
+        "59651-723-01",
+        "59651-723-99",
+        "59651-724-01",
+        "59651-724-05"
+      ],
       "presentation": "Clonazepam, Tablet, 1 mg (NDC 59651-723-99)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "59651-723",
+        "59651-722",
+        "59651-724"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 1 mg ndc 59651 723 99 aurobindo pharma usa 59651 723 99 neurology pediatric psychiatry",
+      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 1 mg ndc 59651 723 99 aurobindo pharma usa 59651 723 99 clonazepam neurology pediatric psychiatry 59651 723 59651 722 59651 724",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
-      "substances": [],
+      "substances": [
+        "CLONAZEPAM"
+      ],
       "therapeutic_categories": [
         "Neurology",
         "Pediatric",
@@ -69236,7 +69458,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "CLONAZEPAM"
+      ],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -69244,16 +69468,31 @@
       "id": "45c9fbe3c6f8b6a1",
       "initial_posting_date": "2023-03-10",
       "package_ndc": "59651-724-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "59651-722-01",
+        "59651-722-99",
+        "59651-723-01",
+        "59651-723-99",
+        "59651-724-01",
+        "59651-724-05"
+      ],
       "presentation": "Clonazepam, Tablet, 2 mg (NDC 59651-724-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "59651-724",
+        "59651-722",
+        "59651-723"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 2 mg ndc 59651 724 01 aurobindo pharma usa 59651 724 01 neurology pediatric psychiatry",
+      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 2 mg ndc 59651 724 01 aurobindo pharma usa 59651 724 01 clonazepam neurology pediatric psychiatry 59651 724 59651 722 59651 723",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
-      "substances": [],
+      "substances": [
+        "CLONAZEPAM"
+      ],
       "therapeutic_categories": [
         "Neurology",
         "Pediatric",
@@ -69263,7 +69502,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "CLONAZEPAM"
+      ],
       "company_name": "Aurobindo Pharma USA",
       "discontinued_date": null,
       "dosage_form": "Tablet",
@@ -69271,16 +69512,31 @@
       "id": "ea7164018ac2a760",
       "initial_posting_date": "2023-03-10",
       "package_ndc": "59651-724-05",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "59651-722-01",
+        "59651-722-99",
+        "59651-723-01",
+        "59651-723-99",
+        "59651-724-01",
+        "59651-724-05"
+      ],
       "presentation": "Clonazepam, Tablet, 2 mg (NDC 59651-724-05)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "59651-724",
+        "59651-722",
+        "59651-723"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 2 mg ndc 59651 724 05 aurobindo pharma usa 59651 724 05 neurology pediatric psychiatry",
+      "search_text": "clonazepam tablet resolved tablet clonazepam tablet 2 mg ndc 59651 724 05 aurobindo pharma usa 59651 724 05 clonazepam neurology pediatric psychiatry 59651 724 59651 722 59651 723",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Resolved",
-      "substances": [],
+      "substances": [
+        "CLONAZEPAM"
+      ],
       "therapeutic_categories": [
         "Neurology",
         "Pediatric",
@@ -71456,9 +71712,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "EMTRIVA"
-      ],
+      "brand_names": [],
       "company_name": "Gilead Sciences, Inc.",
       "discontinued_date": "2026-06-17",
       "dosage_form": "Capsule",
@@ -71466,31 +71720,16 @@
       "id": "5b299c5aad277d7d",
       "initial_posting_date": "2026-06-17",
       "package_ndc": "61958-0601-1",
-      "package_ndcs": [
-        "61958-0601-1",
-        "61958-0602-1"
-      ],
+      "package_ndcs": [],
       "presentation": "Emtriva, Capsule, 200 mg (NDC 61958-0601-1)",
-      "product_ndcs": [
-        "61958-0601",
-        "61958-0602"
-      ],
+      "product_ndcs": [],
       "related_info": "Product expected to be available until March 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "403875",
-        "404587",
-        "597291",
-        "616148"
-      ],
-      "search_text": "emtricitabine capsule to be discontinued capsule emtriva capsule 200 mg ndc 61958 0601 1 gilead sciences inc product expected to be available until march 2027 61958 0601 1 emtriva 403875 404587 597291 616148 anti infective 61958 0601 61958 0602",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "emtricitabine capsule to be discontinued capsule emtriva capsule 200 mg ndc 61958 0601 1 gilead sciences inc product expected to be available until march 2027 61958 0601 1 anti infective",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "EMTRICITABINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anti-Infective"
       ],
@@ -71498,9 +71737,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "EMTRIVA"
-      ],
+      "brand_names": [],
       "company_name": "Gilead Sciences, Inc.",
       "discontinued_date": "2026-06-17",
       "dosage_form": "Oral Solution",
@@ -71508,31 +71745,16 @@
       "id": "15fb1a60e7037b57",
       "initial_posting_date": "2026-06-17",
       "package_ndc": "61958-0602-1",
-      "package_ndcs": [
-        "61958-0601-1",
-        "61958-0602-1"
-      ],
+      "package_ndcs": [],
       "presentation": "Emtriva, Oral Solution, 10 mg/1 mL (NDC 61958-0602-1)",
-      "product_ndcs": [
-        "61958-0602",
-        "61958-0601"
-      ],
+      "product_ndcs": [],
       "related_info": "Product expected to be available until March 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "403875",
-        "404587",
-        "597291",
-        "616148"
-      ],
-      "search_text": "emtricitabine oral solution to be discontinued oral solution emtriva oral solution 10 mg 1 ml ndc 61958 0602 1 gilead sciences inc product expected to be available until march 2027 61958 0602 1 emtriva 403875 404587 597291 616148 anti infective 61958 0602 61958 0601",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "emtricitabine oral solution to be discontinued oral solution emtriva oral solution 10 mg 1 ml ndc 61958 0602 1 gilead sciences inc product expected to be available until march 2027 61958 0602 1 anti infective",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "EMTRICITABINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anti-Infective"
       ],
@@ -74703,54 +74925,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-06-30",
-      "dosage_form": "Injection",
-      "generic_name": "Gadoterate Meglumine Injection",
-      "id": "6badc61034de9e8e",
-      "initial_posting_date": "2026-06-30",
-      "package_ndc": "65219-080-05",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-080-05)",
-      "product_ndcs": [
-        "65219-080",
-        "65219-082",
-        "65219-084",
-        "65219-086"
-      ],
-      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 080 05 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 080 05 gadoterate meglumine medical imaging 65219 080 65219 082 65219 084 65219 086",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "therapeutic_categories": [
-        "Medical Imaging"
-      ],
-      "update_date": "2026-06-30",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "brand_names": [],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
@@ -74758,34 +74933,16 @@
       "id": "e973040d79b16682",
       "initial_posting_date": "2026-05-21",
       "package_ndc": "65219-080-05",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
+      "package_ndcs": [],
       "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-080-05)",
-      "product_ndcs": [
-        "65219-080",
-        "65219-082",
-        "65219-084",
-        "65219-086"
-      ],
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
+      "routes": [],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 080 05 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 080 05 gadoterate meglumine medical imaging 65219 080 65219 082 65219 084 65219 086",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 080 05 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 080 05 medical imaging",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Medical Imaging"
       ],
@@ -74793,54 +74950,32 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "brand_names": [],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-05-21",
+      "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "32b433e925aa33b2",
-      "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-082-10",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
-      "product_ndcs": [
-        "65219-082",
-        "65219-080",
-        "65219-084",
-        "65219-086"
-      ],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
+      "id": "6badc61034de9e8e",
+      "initial_posting_date": "2026-06-30",
+      "package_ndc": "65219-080-05",
+      "package_ndcs": [],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-080-05)",
+      "product_ndcs": [],
+      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
+      "routes": [],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 080 05 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 080 05 medical imaging",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Medical Imaging"
       ],
-      "update_date": "2026-05-21",
+      "update_date": "2026-06-30",
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "brand_names": [],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
@@ -74848,34 +74983,16 @@
       "id": "ee95d38fe9db694e",
       "initial_posting_date": "2026-06-30",
       "package_ndc": "65219-082-10",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
+      "package_ndcs": [],
       "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
-      "product_ndcs": [
-        "65219-082",
-        "65219-080",
-        "65219-084",
-        "65219-086"
-      ],
+      "product_ndcs": [],
       "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
+      "routes": [],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 082 10 medical imaging",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Medical Imaging"
       ],
@@ -74883,44 +75000,24 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "brand_names": [],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "d9f7c2f5b4111faf",
+      "id": "32b433e925aa33b2",
       "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-084-15",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
-      "product_ndcs": [
-        "65219-084",
-        "65219-080",
-        "65219-082",
-        "65219-086"
-      ],
+      "package_ndc": "65219-082-10",
+      "package_ndcs": [],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
+      "routes": [],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 082 10 medical imaging",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Medical Imaging"
       ],
@@ -74928,9 +75025,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "brand_names": [],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
@@ -74938,34 +75033,16 @@
       "id": "03231b60c365d47e",
       "initial_posting_date": "2026-06-30",
       "package_ndc": "65219-084-15",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
+      "package_ndcs": [],
       "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
-      "product_ndcs": [
-        "65219-084",
-        "65219-080",
-        "65219-082",
-        "65219-086"
-      ],
+      "product_ndcs": [],
       "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
+      "routes": [],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 084 15 gadoterate meglumine medical imaging 65219 084 65219 080 65219 082 65219 086",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 084 15 medical imaging",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Medical Imaging"
       ],
@@ -74973,44 +75050,24 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "brand_names": [],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
-      "id": "983c82fe00083f4e",
+      "id": "d9f7c2f5b4111faf",
       "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-086-20",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
-      "product_ndcs": [
-        "65219-086",
-        "65219-080",
-        "65219-082",
-        "65219-084"
-      ],
+      "package_ndc": "65219-084-15",
+      "package_ndcs": [],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-084-15)",
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
+      "routes": [],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 084 15 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 084 15 medical imaging",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Medical Imaging"
       ],
@@ -75018,9 +75075,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "brand_names": [],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
@@ -75028,38 +75083,45 @@
       "id": "3136280ceb152b3c",
       "initial_posting_date": "2026-06-30",
       "package_ndc": "65219-086-20",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
+      "package_ndcs": [],
       "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
-      "product_ndcs": [
-        "65219-086",
-        "65219-080",
-        "65219-082",
-        "65219-084"
-      ],
+      "product_ndcs": [],
       "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
+      "routes": [],
       "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 086 20 medical imaging",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Medical Imaging"
       ],
       "update_date": "2026-06-30",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [],
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "discontinued_date": "2026-05-21",
+      "dosage_form": "Injection",
+      "generic_name": "Gadoterate Meglumine Injection",
+      "id": "983c82fe00083f4e",
+      "initial_posting_date": "2026-05-21",
+      "package_ndc": "65219-086-20",
+      "package_ndcs": [],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "product_ndcs": [],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 086 20 medical imaging",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [],
+      "therapeutic_categories": [
+        "Medical Imaging"
+      ],
+      "update_date": "2026-05-21",
       "update_type": "New"
     },
     {
@@ -78893,9 +78955,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "MUPIROCIN"
-      ],
+      "brand_names": [],
       "company_name": "Teva Pharmaceuticals USA, Inc.",
       "discontinued_date": "2026-12-10",
       "dosage_form": "Ointment",
@@ -78903,26 +78963,16 @@
       "id": "99ae289b88b2c876",
       "initial_posting_date": "2026-12-10",
       "package_ndc": "0093-1010-42",
-      "package_ndcs": [
-        "0093-1010-42"
-      ],
+      "package_ndcs": [],
       "presentation": "Mupirocin, Ointment, 20 mg/1 g (NDC 0093-1010-42)",
-      "product_ndcs": [
-        "0093-1010"
-      ],
+      "product_ndcs": [],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "TOPICAL"
-      ],
-      "rxcuis": [
-        "106346"
-      ],
-      "search_text": "mupirocin ointment to be discontinued ointment mupirocin ointment 20 mg 1 g ndc 0093 1010 42 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 1010 42 mupirocin 106346 anti infective 0093 1010",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "mupirocin ointment to be discontinued ointment mupirocin ointment 20 mg 1 g ndc 0093 1010 42 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 1010 42 anti infective",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "MUPIROCIN"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Anti-Infective"
       ],
@@ -78930,7 +78980,9 @@
       "update_type": "New"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "MYCOPHENOLATE MOFETIL"
+      ],
       "company_name": "Mylan Institutional, a Viatris Company",
       "discontinued_date": "2026-11-24",
       "dosage_form": "",
@@ -78938,16 +78990,25 @@
       "id": "ddef10d3d4de8fb0",
       "initial_posting_date": "2026-11-24",
       "package_ndc": "67457-386-81",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "67457-386-00",
+        "67457-386-81"
+      ],
       "presentation": "Mycophenolate Mofetil, Injectable, 500 mg/20 mL (NDC 67457-386-81)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "67457-386"
+      ],
       "related_info": "A business decision has been made to discontinue this product.",
-      "routes": [],
+      "routes": [
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "mycophenolate mofetil injectable to be discontinued mycophenolate mofetil injectable 500 mg 20 ml ndc 67457 386 81 mylan institutional a viatris company a business decision has been made to discontinue this product 67457 386 81 transplant",
+      "search_text": "mycophenolate mofetil injectable to be discontinued mycophenolate mofetil injectable 500 mg 20 ml ndc 67457 386 81 mylan institutional a viatris company a business decision has been made to discontinue this product 67457 386 81 mycophenolate mofetil transplant 67457 386",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [],
+      "substances": [
+        "MYCOPHENOLATE MOFETIL"
+      ],
       "therapeutic_categories": [
         "Transplant"
       ],
@@ -81837,7 +81898,9 @@
       "update_type": "New"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "ADCIRCA"
+      ],
       "company_name": "Eli Lilly and Co.",
       "discontinued_date": "2026-11-05",
       "dosage_form": "Tablet",
@@ -81845,16 +81908,24 @@
       "id": "6060fd3b6658731b",
       "initial_posting_date": "2026-11-05",
       "package_ndc": "66302-467-60",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "66302-467-60"
+      ],
       "presentation": "Adcirca, Tablet, 20 mg (NDC 66302-467-60)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "66302-467"
+      ],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
+      "routes": [
+        "ORAL"
+      ],
       "rxcuis": [],
-      "search_text": "tadalafil tablet to be discontinued tablet adcirca tablet 20 mg ndc 66302 467 60 eli lilly and co discontinuation of the manufacture of the drug 66302 467 60 cardiovascular",
+      "search_text": "tadalafil tablet to be discontinued tablet adcirca tablet 20 mg ndc 66302 467 60 eli lilly and co discontinuation of the manufacture of the drug 66302 467 60 adcirca cardiovascular 66302 467",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [],
+      "substances": [
+        "TADALAFIL"
+      ],
       "therapeutic_categories": [
         "Cardiovascular"
       ],
