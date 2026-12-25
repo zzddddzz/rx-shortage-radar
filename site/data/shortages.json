@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:20:24+00:00",
+  "generated_at": "2026-12-25T09:21:03+00:00",
   "records": [
     {
       "brand_names": [
@@ -7346,92 +7346,6 @@
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Bupivacaine Hydrochloride Injection",
-      "id": "ac58831c6b843752",
-      "initial_posting_date": "2018-02-20",
-      "package_ndc": "0409-1165-01",
-      "package_ndcs": [
-        "0409-1159-18",
-        "0409-1159-01",
-        "0409-1159-19",
-        "0409-1159-02",
-        "0409-1160-18",
-        "0409-1160-01",
-        "0409-1162-18",
-        "0409-1162-01",
-        "0409-1162-19",
-        "0409-1162-02",
-        "0409-1163-18",
-        "0409-1163-01",
-        "0409-1165-18",
-        "0409-1165-01",
-        "0409-1165-19",
-        "0409-1165-02",
-        "0409-9043-11",
-        "0409-9043-01",
-        "0409-9046-11",
-        "0409-9046-01",
-        "0409-9045-11",
-        "0409-9045-01",
-        "0409-9045-16",
-        "0409-9045-17",
-        "0409-9042-11",
-        "0409-9042-01",
-        "0409-9042-16",
-        "0409-9042-17"
-      ],
-      "presentation": "Marcaine, Injection, Marcaine 75 mg/10 mL (7.5 mg/mL) (NDC 0409-1165-01)",
-      "product_ndcs": [
-        "0409-1165",
-        "0409-1159",
-        "0409-1160",
-        "0409-1162",
-        "0409-1163",
-        "0409-9043",
-        "0409-9046",
-        "0409-9045",
-        "0409-9042"
-      ],
-      "related_info": "",
-      "routes": [
-        "EPIDURAL",
-        "RETROBULBAR"
-      ],
-      "rxcuis": [
-        "1012377",
-        "1012384",
-        "1012396",
-        "1012404",
-        "1672917",
-        "1672919",
-        "1724786",
-        "1724787",
-        "1724880",
-        "1724884",
-        "1725078",
-        "1725082",
-        "1867594",
-        "1867596"
-      ],
-      "search_text": "bupivacaine hydrochloride injection current injection marcaine injection marcaine 75 mg 10 ml 7 5 mg ml ndc 0409 1165 01 hospira inc a pfizer company 0409 1165 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1165 0409 1159 0409 1160 0409 1162 0409 1163 0409 9043 0409 9046 0409 9045 0409 9042",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "therapeutic_categories": [
-        "Anesthesia"
-      ],
-      "update_date": "2026-12-07",
-      "update_type": "Reverified"
-    },
-    {
-      "brand_names": [
-        "BUPIVACAINE HYDROCHLORIDE"
-      ],
-      "company_name": "Hospira, Inc., a Pfizer Company",
-      "discontinued_date": null,
-      "dosage_form": "Injection",
-      "generic_name": "Bupivacaine Hydrochloride Injection",
       "id": "efbc78b31dd9b430",
       "initial_posting_date": "2018-02-20",
       "package_ndc": "0409-1165-01",
@@ -7499,6 +7413,92 @@
         "1867596"
       ],
       "search_text": "bupivacaine hydrochloride injection current injection bupivacaine hydrochloride injection 7 5 mg 1 ml ndc 0409 1165 01 hospira inc a pfizer company 0409 1165 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1165 0409 1159 0409 1160 0409 1162 0409 1163 0409 9043 0409 9046 0409 9045 0409 9042",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "therapeutic_categories": [
+        "Anesthesia"
+      ],
+      "update_date": "2026-12-07",
+      "update_type": "Reverified"
+    },
+    {
+      "brand_names": [
+        "BUPIVACAINE HYDROCHLORIDE"
+      ],
+      "company_name": "Hospira, Inc., a Pfizer Company",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Bupivacaine Hydrochloride Injection",
+      "id": "ac58831c6b843752",
+      "initial_posting_date": "2018-02-20",
+      "package_ndc": "0409-1165-01",
+      "package_ndcs": [
+        "0409-1159-18",
+        "0409-1159-01",
+        "0409-1159-19",
+        "0409-1159-02",
+        "0409-1160-18",
+        "0409-1160-01",
+        "0409-1162-18",
+        "0409-1162-01",
+        "0409-1162-19",
+        "0409-1162-02",
+        "0409-1163-18",
+        "0409-1163-01",
+        "0409-1165-18",
+        "0409-1165-01",
+        "0409-1165-19",
+        "0409-1165-02",
+        "0409-9043-11",
+        "0409-9043-01",
+        "0409-9046-11",
+        "0409-9046-01",
+        "0409-9045-11",
+        "0409-9045-01",
+        "0409-9045-16",
+        "0409-9045-17",
+        "0409-9042-11",
+        "0409-9042-01",
+        "0409-9042-16",
+        "0409-9042-17"
+      ],
+      "presentation": "Marcaine, Injection, Marcaine 75 mg/10 mL (7.5 mg/mL) (NDC 0409-1165-01)",
+      "product_ndcs": [
+        "0409-1165",
+        "0409-1159",
+        "0409-1160",
+        "0409-1162",
+        "0409-1163",
+        "0409-9043",
+        "0409-9046",
+        "0409-9045",
+        "0409-9042"
+      ],
+      "related_info": "",
+      "routes": [
+        "EPIDURAL",
+        "RETROBULBAR"
+      ],
+      "rxcuis": [
+        "1012377",
+        "1012384",
+        "1012396",
+        "1012404",
+        "1672917",
+        "1672919",
+        "1724786",
+        "1724787",
+        "1724880",
+        "1724884",
+        "1725078",
+        "1725082",
+        "1867594",
+        "1867596"
+      ],
+      "search_text": "bupivacaine hydrochloride injection current injection marcaine injection marcaine 75 mg 10 ml 7 5 mg ml ndc 0409 1165 01 hospira inc a pfizer company 0409 1165 01 bupivacaine hydrochloride 1012377 1012384 1012396 1012404 1672917 1672919 1724786 1724787 1724880 1724884 1725078 1725082 1867594 1867596 anesthesia 0409 1165 0409 1159 0409 1160 0409 1162 0409 1163 0409 9043 0409 9046 0409 9045 0409 9042",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -18518,7 +18518,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "DEXMEDETOMIDINE"
+      ],
       "company_name": "Meitheal Pharmaceuticals, Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -18526,16 +18528,25 @@
       "id": "7ef00b246d3a2f85",
       "initial_posting_date": "2021-04-10",
       "package_ndc": "71288-505-03",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "71288-505-02",
+        "71288-505-03"
+      ],
       "presentation": "Dexmedetomidine Hydrochloride, Injection, 100 ug/1 mL (NDC 71288-505-03)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "71288-505"
+      ],
       "related_info": "",
-      "routes": [],
+      "routes": [
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "dexmedetomidine hydrochloride injection current injection dexmedetomidine hydrochloride injection 100 ug 1 ml ndc 71288 505 03 meitheal pharmaceuticals inc 71288 505 03 anesthesia",
+      "search_text": "dexmedetomidine hydrochloride injection current injection dexmedetomidine hydrochloride injection 100 ug 1 ml ndc 71288 505 03 meitheal pharmaceuticals inc 71288 505 03 dexmedetomidine anesthesia 71288 505",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "DEXMEDETOMIDINE HYDROCHLORIDE"
+      ],
       "therapeutic_categories": [
         "Anesthesia"
       ],
@@ -26712,7 +26723,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FENTANYL CITRATE"
+      ],
       "company_name": "Hikma Pharmaceuticals USA, Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -26720,16 +26733,52 @@
       "id": "53dc0a85fa4fbd1f",
       "initial_posting_date": "2023-12-20",
       "package_ndc": "0641-6027-25",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0641-6024-01",
+        "0641-6024-10",
+        "0641-6027-01",
+        "0641-6027-25",
+        "0641-6025-01",
+        "0641-6025-10",
+        "0641-6028-01",
+        "0641-6028-10",
+        "0641-6028-25",
+        "0641-6026-01",
+        "0641-6026-05",
+        "0641-6029-01",
+        "0641-6030-01",
+        "0641-6247-01",
+        "0641-6247-25",
+        "0641-6248-01",
+        "0641-6248-10",
+        "0641-6249-01",
+        "0641-6249-10"
+      ],
       "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6027-25)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0641-6027",
+        "0641-6024",
+        "0641-6025",
+        "0641-6028",
+        "0641-6026",
+        "0641-6029",
+        "0641-6030",
+        "0641-6247",
+        "0641-6248",
+        "0641-6249"
+      ],
       "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
-      "routes": [],
+      "routes": [
+        "INTRAMUSCULAR",
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6027 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6027 25 analgesia addiction pediatric",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6027 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6027 25 fentanyl citrate analgesia addiction pediatric 0641 6027 0641 6024 0641 6025 0641 6028 0641 6026 0641 6029 0641 6030 0641 6247 0641 6248 0641 6249",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FENTANYL CITRATE"
+      ],
       "therapeutic_categories": [
         "Analgesia/Addiction",
         "Pediatric"
@@ -26738,7 +26787,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FENTANYL CITRATE"
+      ],
       "company_name": "Hikma Pharmaceuticals USA, Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -26746,16 +26797,52 @@
       "id": "925d00141de67787",
       "initial_posting_date": "2023-12-20",
       "package_ndc": "0641-6028-25",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0641-6024-01",
+        "0641-6024-10",
+        "0641-6027-01",
+        "0641-6027-25",
+        "0641-6025-01",
+        "0641-6025-10",
+        "0641-6028-01",
+        "0641-6028-10",
+        "0641-6028-25",
+        "0641-6026-01",
+        "0641-6026-05",
+        "0641-6029-01",
+        "0641-6030-01",
+        "0641-6247-01",
+        "0641-6247-25",
+        "0641-6248-01",
+        "0641-6248-10",
+        "0641-6249-01",
+        "0641-6249-10"
+      ],
       "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6028-25)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0641-6028",
+        "0641-6024",
+        "0641-6027",
+        "0641-6025",
+        "0641-6026",
+        "0641-6029",
+        "0641-6030",
+        "0641-6247",
+        "0641-6248",
+        "0641-6249"
+      ],
       "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
-      "routes": [],
+      "routes": [
+        "INTRAMUSCULAR",
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6028 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6028 25 analgesia addiction pediatric",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6028 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6028 25 fentanyl citrate analgesia addiction pediatric 0641 6028 0641 6024 0641 6027 0641 6025 0641 6026 0641 6029 0641 6030 0641 6247 0641 6248 0641 6249",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FENTANYL CITRATE"
+      ],
       "therapeutic_categories": [
         "Analgesia/Addiction",
         "Pediatric"
@@ -26764,7 +26851,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FENTANYL CITRATE"
+      ],
       "company_name": "Hikma Pharmaceuticals USA, Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -26772,16 +26861,51 @@
       "id": "c1e4095c94ae8418",
       "initial_posting_date": "2023-12-20",
       "package_ndc": "0641-6029-25",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0641-6024-01",
+        "0641-6024-10",
+        "0641-6027-01",
+        "0641-6027-25",
+        "0641-6025-01",
+        "0641-6025-10",
+        "0641-6028-01",
+        "0641-6028-10",
+        "0641-6028-25",
+        "0641-6026-01",
+        "0641-6026-05",
+        "0641-6029-01",
+        "0641-6030-01",
+        "0641-6247-01",
+        "0641-6247-25",
+        "0641-6248-01",
+        "0641-6248-10",
+        "0641-6249-01",
+        "0641-6249-10"
+      ],
       "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6029-25)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0641-6029",
+        "0641-6024",
+        "0641-6027",
+        "0641-6025",
+        "0641-6028",
+        "0641-6026",
+        "0641-6030",
+        "0641-6247",
+        "0641-6248",
+        "0641-6249"
+      ],
       "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
-      "routes": [],
+      "routes": [
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6029 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6029 25 analgesia addiction pediatric",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6029 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6029 25 fentanyl citrate analgesia addiction pediatric 0641 6029 0641 6024 0641 6027 0641 6025 0641 6028 0641 6026 0641 6030 0641 6247 0641 6248 0641 6249",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FENTANYL CITRATE"
+      ],
       "therapeutic_categories": [
         "Analgesia/Addiction",
         "Pediatric"
@@ -26790,7 +26914,9 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FENTANYL CITRATE"
+      ],
       "company_name": "Hikma Pharmaceuticals USA, Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -26798,16 +26924,51 @@
       "id": "7de1756836cc5128",
       "initial_posting_date": "2023-12-20",
       "package_ndc": "0641-6030-01",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0641-6024-01",
+        "0641-6024-10",
+        "0641-6027-01",
+        "0641-6027-25",
+        "0641-6025-01",
+        "0641-6025-10",
+        "0641-6028-01",
+        "0641-6028-10",
+        "0641-6028-25",
+        "0641-6026-01",
+        "0641-6026-05",
+        "0641-6029-01",
+        "0641-6030-01",
+        "0641-6247-01",
+        "0641-6247-25",
+        "0641-6248-01",
+        "0641-6248-10",
+        "0641-6249-01",
+        "0641-6249-10"
+      ],
       "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6030-01)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0641-6030",
+        "0641-6024",
+        "0641-6027",
+        "0641-6025",
+        "0641-6028",
+        "0641-6026",
+        "0641-6029",
+        "0641-6247",
+        "0641-6248",
+        "0641-6249"
+      ],
       "related_info": "Product temporarily on backorder. Additional lots will be available in the February 2027 timeframe.",
-      "routes": [],
+      "routes": [
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6030 01 hikma pharmaceuticals usa inc product temporarily on backorder additional lots will be available in the february 2027 timeframe 0641 6030 01 analgesia addiction pediatric",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6030 01 hikma pharmaceuticals usa inc product temporarily on backorder additional lots will be available in the february 2027 timeframe 0641 6030 01 fentanyl citrate analgesia addiction pediatric 0641 6030 0641 6024 0641 6027 0641 6025 0641 6028 0641 6026 0641 6029 0641 6247 0641 6248 0641 6249",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FENTANYL CITRATE"
+      ],
       "therapeutic_categories": [
         "Analgesia/Addiction",
         "Pediatric"
@@ -26816,7 +26977,9 @@
       "update_type": "Revised"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "FENTANYL CITRATE"
+      ],
       "company_name": "Hikma Pharmaceuticals USA, Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -26824,16 +26987,52 @@
       "id": "5c971ba2e3d35292",
       "initial_posting_date": "2023-12-20",
       "package_ndc": "0641-6247-25",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "0641-6024-01",
+        "0641-6024-10",
+        "0641-6027-01",
+        "0641-6027-25",
+        "0641-6025-01",
+        "0641-6025-10",
+        "0641-6028-01",
+        "0641-6028-10",
+        "0641-6028-25",
+        "0641-6026-01",
+        "0641-6026-05",
+        "0641-6029-01",
+        "0641-6030-01",
+        "0641-6247-01",
+        "0641-6247-25",
+        "0641-6248-01",
+        "0641-6248-10",
+        "0641-6249-01",
+        "0641-6249-10"
+      ],
       "presentation": "Fentanyl Citrate, Injection, 50 mcg/1 mL (NDC 0641-6247-25)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "0641-6247",
+        "0641-6024",
+        "0641-6027",
+        "0641-6025",
+        "0641-6028",
+        "0641-6026",
+        "0641-6029",
+        "0641-6030",
+        "0641-6248",
+        "0641-6249"
+      ],
       "related_info": "Additional lots will be scheduled for manufacturing to meet demand.  Product will be made available as it is released.",
-      "routes": [],
+      "routes": [
+        "INTRAMUSCULAR",
+        "INTRAVENOUS"
+      ],
       "rxcuis": [],
-      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6247 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6247 25 analgesia addiction pediatric",
+      "search_text": "fentanyl citrate injection current injection fentanyl citrate injection 50 mcg 1 ml ndc 0641 6247 25 hikma pharmaceuticals usa inc additional lots will be scheduled for manufacturing to meet demand product will be made available as it is released 0641 6247 25 fentanyl citrate analgesia addiction pediatric 0641 6247 0641 6024 0641 6027 0641 6025 0641 6028 0641 6026 0641 6029 0641 6030 0641 6248 0641 6249",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [],
+      "substances": [
+        "FENTANYL CITRATE"
+      ],
       "therapeutic_categories": [
         "Analgesia/Addiction",
         "Pediatric"
@@ -31342,6 +31541,49 @@
       "brand_names": [
         "KETOROLAC TROMETHAMINE"
       ],
+      "company_name": "Gland Pharma Limited",
+      "discontinued_date": null,
+      "dosage_form": "Injection",
+      "generic_name": "Ketorolac Tromethamine Injection",
+      "id": "1dc3a32cba02875c",
+      "initial_posting_date": "2018-03-23",
+      "package_ndc": "25021-700-01",
+      "package_ndcs": [
+        "25021-700-01",
+        "25021-701-01",
+        "25021-701-02"
+      ],
+      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 25021-700-01)",
+      "product_ndcs": [
+        "25021-700",
+        "25021-701"
+      ],
+      "related_info": "",
+      "routes": [
+        "INTRAMUSCULAR",
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [
+        "860092",
+        "1665459",
+        "1665461"
+      ],
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 15 mg 1 ml ndc 25021 700 01 gland pharma limited 25021 700 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 700 25021 701",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "KETOROLAC TROMETHAMINE"
+      ],
+      "therapeutic_categories": [
+        "Analgesia/Addiction"
+      ],
+      "update_date": "2026-12-10",
+      "update_type": "Reverified"
+    },
+    {
+      "brand_names": [
+        "KETOROLAC TROMETHAMINE"
+      ],
       "company_name": "Sagent Pharmaceuticals",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -31389,18 +31631,18 @@
       "discontinued_date": null,
       "dosage_form": "Injection",
       "generic_name": "Ketorolac Tromethamine Injection",
-      "id": "1dc3a32cba02875c",
+      "id": "b401d47954f60913",
       "initial_posting_date": "2018-03-23",
-      "package_ndc": "25021-700-01",
+      "package_ndc": "25021-701-01",
       "package_ndcs": [
         "25021-700-01",
         "25021-701-01",
         "25021-701-02"
       ],
-      "presentation": "Ketorolac Tromethamine, Injection, 15 mg/1 mL (NDC 25021-700-01)",
+      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-01)",
       "product_ndcs": [
-        "25021-700",
-        "25021-701"
+        "25021-701",
+        "25021-700"
       ],
       "related_info": "",
       "routes": [
@@ -31412,7 +31654,7 @@
         "1665459",
         "1665461"
       ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 15 mg 1 ml ndc 25021 700 01 gland pharma limited 25021 700 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 700 25021 701",
+      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 01 gland pharma limited 25021 701 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -31465,49 +31707,6 @@
         "Analgesia/Addiction"
       ],
       "update_date": "2026-11-06",
-      "update_type": "Reverified"
-    },
-    {
-      "brand_names": [
-        "KETOROLAC TROMETHAMINE"
-      ],
-      "company_name": "Gland Pharma Limited",
-      "discontinued_date": null,
-      "dosage_form": "Injection",
-      "generic_name": "Ketorolac Tromethamine Injection",
-      "id": "b401d47954f60913",
-      "initial_posting_date": "2018-03-23",
-      "package_ndc": "25021-701-01",
-      "package_ndcs": [
-        "25021-700-01",
-        "25021-701-01",
-        "25021-701-02"
-      ],
-      "presentation": "Ketorolac Tromethamine, Injection, 30 mg/1 mL (NDC 25021-701-01)",
-      "product_ndcs": [
-        "25021-701",
-        "25021-700"
-      ],
-      "related_info": "",
-      "routes": [
-        "INTRAMUSCULAR",
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [
-        "860092",
-        "1665459",
-        "1665461"
-      ],
-      "search_text": "ketorolac tromethamine injection current injection ketorolac tromethamine injection 30 mg 1 ml ndc 25021 701 01 gland pharma limited 25021 701 01 ketorolac tromethamine 860092 1665459 1665461 analgesia addiction 25021 701 25021 700",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "KETOROLAC TROMETHAMINE"
-      ],
-      "therapeutic_categories": [
-        "Analgesia/Addiction"
-      ],
-      "update_date": "2026-12-10",
       "update_type": "Reverified"
     },
     {
@@ -37504,9 +37703,7 @@
       "update_type": "Reverified"
     },
     {
-      "brand_names": [
-        "SAXENDA"
-      ],
+      "brand_names": [],
       "company_name": "Novo Nordisk, Inc.",
       "discontinued_date": null,
       "dosage_form": "Injection",
@@ -37514,29 +37711,16 @@
       "id": "d7c45d0f6b770182",
       "initial_posting_date": "2023-07-18",
       "package_ndc": "0169-2800-15",
-      "package_ndcs": [
-        "0169-2800-15",
-        "0169-2800-90",
-        "0169-2800-97"
-      ],
+      "package_ndcs": [],
       "presentation": "Saxenda, Injection, 6 mg/1 mL (NDC 0169-2800-15)",
-      "product_ndcs": [
-        "0169-2800"
-      ],
+      "product_ndcs": [],
       "related_info": "Product will be available until discontinuation in January 2027",
-      "routes": [
-        "SUBCUTANEOUS"
-      ],
-      "rxcuis": [
-        "1598268",
-        "2735350"
-      ],
-      "search_text": "liraglutide injection current injection saxenda injection 6 mg 1 ml ndc 0169 2800 15 novo nordisk inc product will be available until discontinuation in january 2027 0169 2800 15 saxenda 1598268 2735350 endocrinology metabolism 0169 2800",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "liraglutide injection current injection saxenda injection 6 mg 1 ml ndc 0169 2800 15 novo nordisk inc product will be available until discontinuation in january 2027 0169 2800 15 endocrinology metabolism",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
-      "substances": [
-        "LIRAGLUTIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Endocrinology/Metabolism"
       ],
@@ -40944,79 +41128,6 @@
       "discontinued_date": null,
       "dosage_form": "Capsule",
       "generic_name": "Lisdexamfetamine Dimesylate Capsule",
-      "id": "da859d7c14cd90e6",
-      "initial_posting_date": "2023-07-14",
-      "package_ndc": "57664-048-88",
-      "package_ndcs": [
-        "57664-047-88",
-        "57664-046-88",
-        "57664-048-88",
-        "57664-049-88",
-        "57664-050-88",
-        "57664-051-88",
-        "57664-052-88",
-        "57664-083-88",
-        "57664-084-88",
-        "57664-085-88",
-        "57664-086-88",
-        "57664-087-88",
-        "57664-088-88"
-      ],
-      "presentation": "Lisdexamfetamine Dimesylate, Capsule, 20 mg (NDC 57664-048-88)",
-      "product_ndcs": [
-        "57664-048",
-        "57664-047",
-        "57664-046",
-        "57664-049",
-        "57664-050",
-        "57664-051",
-        "57664-052",
-        "57664-083",
-        "57664-084",
-        "57664-085",
-        "57664-086",
-        "57664-087",
-        "57664-088"
-      ],
-      "related_info": "Estimated recovery: January 2027",
-      "routes": [
-        "ORAL"
-      ],
-      "rxcuis": [
-        "854830",
-        "854834",
-        "854838",
-        "854842",
-        "854846",
-        "854850",
-        "1593856",
-        "1871456",
-        "1871460",
-        "1871462",
-        "1871464",
-        "1871466",
-        "1871468"
-      ],
-      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 20 mg ndc 57664 048 88 sun pharmaceutical industries inc estimated recovery january 2027 57664 048 88 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 1871456 1871460 1871462 1871464 1871466 1871468 psychiatry 57664 048 57664 047 57664 046 57664 049 57664 050 57664 051 57664 052 57664 083 57664 084 57664 085 57664 086 57664 087 57664 088",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "Current",
-      "substances": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
-      "therapeutic_categories": [
-        "Psychiatry"
-      ],
-      "update_date": "2026-12-02",
-      "update_type": "Revised"
-    },
-    {
-      "brand_names": [
-        "LISDEXAMFETAMINE DIMESYLATE"
-      ],
-      "company_name": "Sun Pharmaceutical Industries, Inc.",
-      "discontinued_date": null,
-      "dosage_form": "Capsule",
-      "generic_name": "Lisdexamfetamine Dimesylate Capsule",
       "id": "3a979204f5856004",
       "initial_posting_date": "2023-07-14",
       "package_ndc": "57664-048-88",
@@ -41071,6 +41182,79 @@
         "1871468"
       ],
       "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 30 mg ndc 57664 048 88 sun pharmaceutical industries inc estimated recovery january 2027 57664 048 88 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 1871456 1871460 1871462 1871464 1871466 1871468 psychiatry 57664 048 57664 047 57664 046 57664 049 57664 050 57664 051 57664 052 57664 083 57664 084 57664 085 57664 086 57664 087 57664 088",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "Current",
+      "substances": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
+      "therapeutic_categories": [
+        "Psychiatry"
+      ],
+      "update_date": "2026-12-02",
+      "update_type": "Revised"
+    },
+    {
+      "brand_names": [
+        "LISDEXAMFETAMINE DIMESYLATE"
+      ],
+      "company_name": "Sun Pharmaceutical Industries, Inc.",
+      "discontinued_date": null,
+      "dosage_form": "Capsule",
+      "generic_name": "Lisdexamfetamine Dimesylate Capsule",
+      "id": "da859d7c14cd90e6",
+      "initial_posting_date": "2023-07-14",
+      "package_ndc": "57664-048-88",
+      "package_ndcs": [
+        "57664-047-88",
+        "57664-046-88",
+        "57664-048-88",
+        "57664-049-88",
+        "57664-050-88",
+        "57664-051-88",
+        "57664-052-88",
+        "57664-083-88",
+        "57664-084-88",
+        "57664-085-88",
+        "57664-086-88",
+        "57664-087-88",
+        "57664-088-88"
+      ],
+      "presentation": "Lisdexamfetamine Dimesylate, Capsule, 20 mg (NDC 57664-048-88)",
+      "product_ndcs": [
+        "57664-048",
+        "57664-047",
+        "57664-046",
+        "57664-049",
+        "57664-050",
+        "57664-051",
+        "57664-052",
+        "57664-083",
+        "57664-084",
+        "57664-085",
+        "57664-086",
+        "57664-087",
+        "57664-088"
+      ],
+      "related_info": "Estimated recovery: January 2027",
+      "routes": [
+        "ORAL"
+      ],
+      "rxcuis": [
+        "854830",
+        "854834",
+        "854838",
+        "854842",
+        "854846",
+        "854850",
+        "1593856",
+        "1871456",
+        "1871460",
+        "1871462",
+        "1871464",
+        "1871466",
+        "1871468"
+      ],
+      "search_text": "lisdexamfetamine dimesylate capsule current capsule lisdexamfetamine dimesylate capsule 20 mg ndc 57664 048 88 sun pharmaceutical industries inc estimated recovery january 2027 57664 048 88 lisdexamfetamine dimesylate 854830 854834 854838 854842 854846 854850 1593856 1871456 1871460 1871462 1871464 1871466 1871468 psychiatry 57664 048 57664 047 57664 046 57664 049 57664 050 57664 051 57664 052 57664 083 57664 084 57664 085 57664 086 57664 087 57664 088",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -50115,8 +50299,10 @@
         "INTRAMUSCULAR",
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "midazolam hydrochloride injection current injection midazolam hydrochloride injection 1 mg 1 ml ndc 25021 655 02 gland pharma limited estimated recovery tbd distributed by sagent pharmaceuticals 25021 655 02 midazolam anesthesia neurology 25021 655",
+      "rxcuis": [
+        "1666798"
+      ],
+      "search_text": "midazolam hydrochloride injection current injection midazolam hydrochloride injection 1 mg 1 ml ndc 25021 655 02 gland pharma limited estimated recovery tbd distributed by sagent pharmaceuticals 25021 655 02 midazolam 1666798 anesthesia neurology 25021 655",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -50152,8 +50338,10 @@
         "INTRAMUSCULAR",
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "midazolam hydrochloride injection current injection midazolam hydrochloride injection 5 mg 1 ml ndc 25021 661 10 gland pharma limited estimated recovery tbd distributed by sagent pharmaceuticals 25021 661 10 midazolam anesthesia neurology 25021 661",
+      "rxcuis": [
+        "311702"
+      ],
+      "search_text": "midazolam hydrochloride injection current injection midazolam hydrochloride injection 5 mg 1 ml ndc 25021 661 10 gland pharma limited estimated recovery tbd distributed by sagent pharmaceuticals 25021 661 10 midazolam 311702 anesthesia neurology 25021 661",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "Current",
       "substances": [
@@ -66839,8 +67027,11 @@
       "routes": [
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "caspofungin acetate injection to be discontinued injection caspofungin acetate injection 7 mg 1 ml ndc 63323 358 10 fresenius kabi usa llc discontinuation of the manufacture of the drug 63323 358 10 caspofungin acetate anti infective 63323 358 63323 356",
+      "rxcuis": [
+        "828539",
+        "828755"
+      ],
+      "search_text": "caspofungin acetate injection to be discontinued injection caspofungin acetate injection 7 mg 1 ml ndc 63323 358 10 fresenius kabi usa llc discontinuation of the manufacture of the drug 63323 358 10 caspofungin acetate 828539 828755 anti infective 63323 358 63323 356",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -67883,8 +68074,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "clindamycin hydrochloride capsule to be discontinued capsule cleocin hydrochloride capsule 75 mg ndc 0009 0331 02 pfizer inc discontinuation of the manufacture of the drug 0009 0331 02 cleocin hydrochloride anti infective 0009 0331 0009 0225 0009 0395",
+      "rxcuis": [
+        "197518",
+        "284215",
+        "309329",
+        "748746",
+        "748748",
+        "748750"
+      ],
+      "search_text": "clindamycin hydrochloride capsule to be discontinued capsule cleocin hydrochloride capsule 75 mg ndc 0009 0331 02 pfizer inc discontinuation of the manufacture of the drug 0009 0331 02 cleocin hydrochloride 197518 284215 309329 748746 748748 748750 anti infective 0009 0331 0009 0225 0009 0395",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -67922,8 +68120,15 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "clindamycin hydrochloride capsule to be discontinued capsule cleocin hydrochloride capsule 300 mg ndc 0009 0395 14 pfizer inc discontinuation of the manufacture of the drug 0009 0395 14 cleocin hydrochloride anti infective 0009 0395 0009 0331 0009 0225",
+      "rxcuis": [
+        "197518",
+        "284215",
+        "309329",
+        "748746",
+        "748748",
+        "748750"
+      ],
+      "search_text": "clindamycin hydrochloride capsule to be discontinued capsule cleocin hydrochloride capsule 300 mg ndc 0009 0395 14 pfizer inc discontinuation of the manufacture of the drug 0009 0395 14 cleocin hydrochloride 197518 284215 309329 748746 748748 748750 anti infective 0009 0395 0009 0331 0009 0225",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -71775,8 +71980,13 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "emtricitabine capsule to be discontinued capsule emtriva capsule 200 mg ndc 61958 0601 1 gilead sciences inc product expected to be available until march 2027 61958 0601 1 emtriva anti infective 61958 0601 61958 0602",
+      "rxcuis": [
+        "403875",
+        "404587",
+        "597291",
+        "616148"
+      ],
+      "search_text": "emtricitabine capsule to be discontinued capsule emtriva capsule 200 mg ndc 61958 0601 1 gilead sciences inc product expected to be available until march 2027 61958 0601 1 emtriva 403875 404587 597291 616148 anti infective 61958 0601 61958 0602",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -71812,8 +72022,13 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "emtricitabine oral solution to be discontinued oral solution emtriva oral solution 10 mg 1 ml ndc 61958 0602 1 gilead sciences inc product expected to be available until march 2027 61958 0602 1 emtriva anti infective 61958 0602 61958 0601",
+      "rxcuis": [
+        "403875",
+        "404587",
+        "597291",
+        "616148"
+      ],
+      "search_text": "emtricitabine oral solution to be discontinued oral solution emtriva oral solution 10 mg 1 ml ndc 61958 0602 1 gilead sciences inc product expected to be available until march 2027 61958 0602 1 emtriva 403875 404587 597291 616148 anti infective 61958 0602 61958 0601",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -75311,51 +75526,6 @@
         "GADOTERATE MEGLUMINE"
       ],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-05-21",
-      "dosage_form": "Injection",
-      "generic_name": "Gadoterate Meglumine Injection",
-      "id": "32b433e925aa33b2",
-      "initial_posting_date": "2026-05-21",
-      "package_ndc": "65219-082-10",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
-      "product_ndcs": [
-        "65219-082",
-        "65219-080",
-        "65219-084",
-        "65219-086"
-      ],
-      "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "therapeutic_categories": [
-        "Medical Imaging"
-      ],
-      "update_date": "2026-05-21",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-06-30",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
@@ -75394,6 +75564,51 @@
         "Medical Imaging"
       ],
       "update_date": "2026-06-30",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "discontinued_date": "2026-05-21",
+      "dosage_form": "Injection",
+      "generic_name": "Gadoterate Meglumine Injection",
+      "id": "32b433e925aa33b2",
+      "initial_posting_date": "2026-05-21",
+      "package_ndc": "65219-082-10",
+      "package_ndcs": [
+        "65219-080-01",
+        "65219-080-05",
+        "65219-082-01",
+        "65219-082-10",
+        "65219-084-01",
+        "65219-084-15",
+        "65219-086-01",
+        "65219-086-20"
+      ],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-082-10)",
+      "product_ndcs": [
+        "65219-082",
+        "65219-080",
+        "65219-084",
+        "65219-086"
+      ],
+      "related_info": "Discontinuation of the manufacture of the drug",
+      "routes": [
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [],
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 082 10 jiangsu hengrui pharmaceuticals co ltd discontinuation of the manufacture of the drug 65219 082 10 gadoterate meglumine medical imaging 65219 082 65219 080 65219 084 65219 086",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "therapeutic_categories": [
+        "Medical Imaging"
+      ],
+      "update_date": "2026-05-21",
       "update_type": "New"
     },
     {
@@ -75491,51 +75706,6 @@
         "GADOTERATE MEGLUMINE"
       ],
       "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
-      "discontinued_date": "2026-06-30",
-      "dosage_form": "Injection",
-      "generic_name": "Gadoterate Meglumine Injection",
-      "id": "3136280ceb152b3c",
-      "initial_posting_date": "2026-06-30",
-      "package_ndc": "65219-086-20",
-      "package_ndcs": [
-        "65219-080-01",
-        "65219-080-05",
-        "65219-082-01",
-        "65219-082-10",
-        "65219-084-01",
-        "65219-084-15",
-        "65219-086-01",
-        "65219-086-20"
-      ],
-      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
-      "product_ndcs": [
-        "65219-086",
-        "65219-080",
-        "65219-082",
-        "65219-084"
-      ],
-      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
-      "routes": [
-        "INTRAVENOUS"
-      ],
-      "rxcuis": [],
-      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
-      "source_url": "https://api.fda.gov/drug/shortages.json",
-      "status": "To Be Discontinued",
-      "substances": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "therapeutic_categories": [
-        "Medical Imaging"
-      ],
-      "update_date": "2026-06-30",
-      "update_type": "New"
-    },
-    {
-      "brand_names": [
-        "GADOTERATE MEGLUMINE"
-      ],
-      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
       "discontinued_date": "2026-05-21",
       "dosage_form": "Injection",
       "generic_name": "Gadoterate Meglumine Injection",
@@ -75574,6 +75744,51 @@
         "Medical Imaging"
       ],
       "update_date": "2026-05-21",
+      "update_type": "New"
+    },
+    {
+      "brand_names": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "company_name": "Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+      "discontinued_date": "2026-06-30",
+      "dosage_form": "Injection",
+      "generic_name": "Gadoterate Meglumine Injection",
+      "id": "3136280ceb152b3c",
+      "initial_posting_date": "2026-06-30",
+      "package_ndc": "65219-086-20",
+      "package_ndcs": [
+        "65219-080-01",
+        "65219-080-05",
+        "65219-082-01",
+        "65219-082-10",
+        "65219-084-01",
+        "65219-084-15",
+        "65219-086-01",
+        "65219-086-20"
+      ],
+      "presentation": "Gadoterate Meglumine, Injection, 376.9 mg/1 mL (NDC 65219-086-20)",
+      "product_ndcs": [
+        "65219-086",
+        "65219-080",
+        "65219-082",
+        "65219-084"
+      ],
+      "related_info": "Marketed by Fresenius Kabi, USA; Discontinuation of the manufacture of the drug",
+      "routes": [
+        "INTRAVENOUS"
+      ],
+      "rxcuis": [],
+      "search_text": "gadoterate meglumine injection to be discontinued injection gadoterate meglumine injection 376 9 mg 1 ml ndc 65219 086 20 jiangsu hengrui pharmaceuticals co ltd marketed by fresenius kabi usa discontinuation of the manufacture of the drug 65219 086 20 gadoterate meglumine medical imaging 65219 086 65219 080 65219 082 65219 084",
+      "source_url": "https://api.fda.gov/drug/shortages.json",
+      "status": "To Be Discontinued",
+      "substances": [
+        "GADOTERATE MEGLUMINE"
+      ],
+      "therapeutic_categories": [
+        "Medical Imaging"
+      ],
+      "update_date": "2026-06-30",
       "update_type": "New"
     },
     {
@@ -76478,8 +76693,13 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "idelalisib tablet to be discontinued tablet zydelig tablet 100 mg ndc 61958 1701 1 gilead sciences inc discontinuation in the manufacturing of the drug 61958 1701 1 zydelig oncology 61958 1701 61958 1702",
+      "rxcuis": [
+        "1544465",
+        "1544471",
+        "1544473",
+        "1544475"
+      ],
+      "search_text": "idelalisib tablet to be discontinued tablet zydelig tablet 100 mg ndc 61958 1701 1 gilead sciences inc discontinuation in the manufacturing of the drug 61958 1701 1 zydelig 1544465 1544471 1544473 1544475 oncology 61958 1701 61958 1702",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -76515,8 +76735,13 @@
       "routes": [
         "ORAL"
       ],
-      "rxcuis": [],
-      "search_text": "idelalisib tablet to be discontinued tablet zydelig tablet 150 mg ndc 61958 1702 1 gilead sciences inc discontinuation in the manufacturing of the drug 61958 1702 1 zydelig oncology 61958 1702 61958 1701",
+      "rxcuis": [
+        "1544465",
+        "1544471",
+        "1544473",
+        "1544475"
+      ],
+      "search_text": "idelalisib tablet to be discontinued tablet zydelig tablet 150 mg ndc 61958 1702 1 gilead sciences inc discontinuation in the manufacturing of the drug 61958 1702 1 zydelig 1544465 1544471 1544473 1544475 oncology 61958 1702 61958 1701",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -77837,9 +78062,7 @@
       "update_type": "New"
     },
     {
-      "brand_names": [
-        "SAXENDA"
-      ],
+      "brand_names": [],
       "company_name": "Novo Nordisk, Inc.",
       "discontinued_date": "2026-08-25",
       "dosage_form": "Injection",
@@ -77847,29 +78070,16 @@
       "id": "0c78e6f331402770",
       "initial_posting_date": "2026-08-25",
       "package_ndc": "0169-2800-15",
-      "package_ndcs": [
-        "0169-2800-15",
-        "0169-2800-90",
-        "0169-2800-97"
-      ],
+      "package_ndcs": [],
       "presentation": "Saxenda, Injection, 6 mg/1 mL (NDC 0169-2800-15)",
-      "product_ndcs": [
-        "0169-2800"
-      ],
+      "product_ndcs": [],
       "related_info": "Product will be available until discontinuation in January 2027; Discontinuation of the manufacture of the drug",
-      "routes": [
-        "SUBCUTANEOUS"
-      ],
-      "rxcuis": [
-        "1598268",
-        "2735350"
-      ],
-      "search_text": "liraglutide injection to be discontinued injection saxenda injection 6 mg 1 ml ndc 0169 2800 15 novo nordisk inc product will be available until discontinuation in january 2027 discontinuation of the manufacture of the drug 0169 2800 15 saxenda 1598268 2735350 endocrinology metabolism 0169 2800",
+      "routes": [],
+      "rxcuis": [],
+      "search_text": "liraglutide injection to be discontinued injection saxenda injection 6 mg 1 ml ndc 0169 2800 15 novo nordisk inc product will be available until discontinuation in january 2027 discontinuation of the manufacture of the drug 0169 2800 15 endocrinology metabolism",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [
-        "LIRAGLUTIDE"
-      ],
+      "substances": [],
       "therapeutic_categories": [
         "Endocrinology/Metabolism"
       ],
@@ -77898,8 +78108,10 @@
       "routes": [
         "SUBCUTANEOUS"
       ],
-      "rxcuis": [],
-      "search_text": "liraglutide injection to be discontinued injection liraglutide injection 6 mg 1 ml ndc 0480 7250 46 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0480 7250 46 liraglutide endocrinology metabolism 0480 7250",
+      "rxcuis": [
+        "2735350"
+      ],
+      "search_text": "liraglutide injection to be discontinued injection liraglutide injection 6 mg 1 ml ndc 0480 7250 46 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0480 7250 46 liraglutide 2735350 endocrinology metabolism 0480 7250",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -79273,8 +79485,10 @@
       "routes": [
         "TOPICAL"
       ],
-      "rxcuis": [],
-      "search_text": "mupirocin ointment to be discontinued ointment mupirocin ointment 20 mg 1 g ndc 0093 1010 42 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 1010 42 mupirocin anti infective 0093 1010",
+      "rxcuis": [
+        "106346"
+      ],
+      "search_text": "mupirocin ointment to be discontinued ointment mupirocin ointment 20 mg 1 g ndc 0093 1010 42 teva pharmaceuticals usa inc discontinuation of the manufacture of the drug 0093 1010 42 mupirocin 106346 anti infective 0093 1010",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -79807,7 +80021,9 @@
       "update_type": "New"
     },
     {
-      "brand_names": [],
+      "brand_names": [
+        "RECTIV"
+      ],
       "company_name": "AbbVie Inc.",
       "discontinued_date": "2026-04-14",
       "dosage_form": "Ointment",
@@ -79815,16 +80031,25 @@
       "id": "ce396294290d3516",
       "initial_posting_date": "2026-04-14",
       "package_ndc": "58914-301-80",
-      "package_ndcs": [],
+      "package_ndcs": [
+        "58914-301-80",
+        "58914-301-85"
+      ],
       "presentation": "Rectiv, Ointment, 0.4% (NDC 58914-301-80)",
-      "product_ndcs": [],
+      "product_ndcs": [
+        "58914-301"
+      ],
       "related_info": "Discontinuation of the manufacture of the drug",
-      "routes": [],
+      "routes": [
+        "RECTAL"
+      ],
       "rxcuis": [],
-      "search_text": "nitroglycerin ointment to be discontinued ointment rectiv ointment 0 4 ndc 58914 301 80 abbvie inc discontinuation of the manufacture of the drug 58914 301 80 analgesia addiction",
+      "search_text": "nitroglycerin ointment to be discontinued ointment rectiv ointment 0 4 ndc 58914 301 80 abbvie inc discontinuation of the manufacture of the drug 58914 301 80 rectiv analgesia addiction 58914 301",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
-      "substances": [],
+      "substances": [
+        "NITROGLYCERIN"
+      ],
       "therapeutic_categories": [
         "Analgesia/Addiction"
       ],
@@ -79906,8 +80131,11 @@
       "routes": [
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "oxaliplatin injection to be discontinued injection oxaliplatin injection 5 mg 1 ml ndc 25021 233 10 jiangsu hengrui pharmaceuticals co ltd marketed by sagent pharmaceuticals discontinuation of the manufacture of the drug 25021 233 10 oxaliplatin oncology 25021 233",
+      "rxcuis": [
+        "1736776",
+        "1736781"
+      ],
+      "search_text": "oxaliplatin injection to be discontinued injection oxaliplatin injection 5 mg 1 ml ndc 25021 233 10 jiangsu hengrui pharmaceuticals co ltd marketed by sagent pharmaceuticals discontinuation of the manufacture of the drug 25021 233 10 oxaliplatin 1736776 1736781 oncology 25021 233",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -79942,8 +80170,11 @@
       "routes": [
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "oxaliplatin injection to be discontinued injection oxaliplatin injection 5 mg 1 ml ndc 25021 233 20 jiangsu hengrui pharmaceuticals co ltd marketed by sagent pharmaceuticals discontinuation of the manufacture of the drug 25021 233 20 oxaliplatin oncology 25021 233",
+      "rxcuis": [
+        "1736776",
+        "1736781"
+      ],
+      "search_text": "oxaliplatin injection to be discontinued injection oxaliplatin injection 5 mg 1 ml ndc 25021 233 20 jiangsu hengrui pharmaceuticals co ltd marketed by sagent pharmaceuticals discontinuation of the manufacture of the drug 25021 233 20 oxaliplatin 1736776 1736781 oncology 25021 233",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -82386,8 +82617,10 @@
         "INTRAMUSCULAR",
         "INTRAVENOUS"
       ],
-      "rxcuis": [],
-      "search_text": "tobramycin sulfate injection to be discontinued injection tobramycin sulfate injection 80 mg 2 ml 40 mg ml 2 ml multiple dose glass fliptop vial ndc 0409 3578 01 hospira inc a pfizer company discontinuation of the manufacture of the drug 0409 3578 01 tobramycin anti infective 0409 3578",
+      "rxcuis": [
+        "597823"
+      ],
+      "search_text": "tobramycin sulfate injection to be discontinued injection tobramycin sulfate injection 80 mg 2 ml 40 mg ml 2 ml multiple dose glass fliptop vial ndc 0409 3578 01 hospira inc a pfizer company discontinuation of the manufacture of the drug 0409 3578 01 tobramycin 597823 anti infective 0409 3578",
       "source_url": "https://api.fda.gov/drug/shortages.json",
       "status": "To Be Discontinued",
       "substances": [
@@ -85381,7 +85614,7 @@
     "api_url": "https://api.fda.gov/drug/shortages.json",
     "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
     "docs_url": "https://open.fda.gov/apis/drug/drugshortages/",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "license_url": "https://open.fda.gov/license/",
     "name": "openFDA Drug Shortages",
     "terms_url": "https://open.fda.gov/terms/"
