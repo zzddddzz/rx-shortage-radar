@@ -187,12 +187,24 @@ function setQuery(value) {
   state.selectedId = null;
   elements.searchInput.value = value;
   const url = new URL(window.location.href);
+  url.searchParams.delete("group");
   if (value) {
     url.searchParams.set("q", value);
   } else {
     url.searchParams.delete("q");
   }
   window.history.replaceState({}, "", url);
+}
+
+function setGroupLink(id) {
+  const url = new URL(window.location.href);
+  if (id) {
+    url.searchParams.set("group", id);
+  } else {
+    url.searchParams.delete("group");
+  }
+  window.history.replaceState({}, "", url);
+  return url.href;
 }
 
 function resetRxNormState() {
@@ -273,6 +285,7 @@ function renderTabs() {
     button.addEventListener("click", () => {
       state.status = status;
       state.selectedId = null;
+      setGroupLink(null);
       render();
     });
     return button;
@@ -410,6 +423,7 @@ function renderResults(records) {
     button.setAttribute("aria-pressed", String(record.id === state.selectedId));
     button.addEventListener("click", () => {
       state.selectedId = record.id;
+      setGroupLink(record.id);
       render();
     });
 
@@ -448,10 +462,25 @@ function renderDetail(record) {
     return;
   }
   const content = makeElement("div");
+  const copyLink = makeElement("button", "", "Copy link");
+  copyLink.type = "button";
+  const feedback = makeElement("span");
+  feedback.setAttribute("role", "status");
+  copyLink.addEventListener("click", async () => {
+    const link = setGroupLink(record.id);
+    try {
+      await navigator.clipboard.writeText(link);
+      feedback.textContent = "Link copied.";
+    } catch {
+      feedback.textContent = "Copy the link from the address bar.";
+    }
+  });
   content.append(
     makeElement("h2", "detail-title", record.generic_name || "Unnamed drug"),
     makeElement("p", "detail-subtitle", record.presentation || record.related_info || "FDA shortage record"),
     makeElement("span", pillClass(record.status), record.status || "Unknown"),
+    copyLink,
+    feedback,
   );
 
   const fields = makeElement("dl", "field-list");
@@ -485,10 +514,9 @@ function render() {
 
 async function init() {
   const params = new URLSearchParams(window.location.search);
-  const initialQuery = params.get("q") || "";
-  if (initialQuery) {
-    setQuery(initialQuery);
-  }
+  state.query = params.get("q") || "";
+  elements.searchInput.value = state.query;
+  state.selectedId = params.get("group");
   elements.searchInput.addEventListener("input", (event) => {
     setQuery(event.target.value);
     resetRxNormState();
